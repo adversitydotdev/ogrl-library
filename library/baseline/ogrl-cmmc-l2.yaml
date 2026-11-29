@@ -2,7 +2,7 @@ type: baseline
 id: baseline--ogrl-cmmc-l2
 spec_version: "0.2.0"
 created: "2026-11-21T00:00:00Z"
-modified: "2026-11-21T00:00:00Z"
+modified: "2026-11-29T00:00:00Z"
 name: OGRL CMMC Level 2 Baseline
 control_refs:
   - control--ogrl-ac-01
@@ -792,7 +792,8 @@ parameter_bindings:
     monitoring_frequency: at least daily
   control--ogrl-gv-12:
     remediation_sla: >-
-      30 days for high severity and 90 days for others unless a
+      15 days for critical, 30 days for high, 90 days for medium,
+      and low severity per documented risk assessment, unless a
       documented risk acceptance applies; CMMC POA&M items within
       180 days of the Conditional status date
     review_frequency: monthly
