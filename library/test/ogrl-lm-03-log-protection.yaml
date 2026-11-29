@@ -1,0 +1,17 @@
+type: test
+id: test--ogrl-lm-03-log-protection
+spec_version: "0.2.0"
+created: "2026-11-29T00:00:00Z"
+modified: "2026-11-29T00:00:00Z"
+name: Verify Audit Log Immutability and Access
+control_ref: control--ogrl-lm-03
+description: >
+  Confirm audit logs are stored in an append-only or immutable
+  store, read access is limited to authorized roles, and tamper
+  attempts generate alerts.
+interval: daily
+method: automated
+objective_refs:
+  - "requirement--nist-sp-800-171-r2-3-3-8#obj.b"
+  - "requirement--nist-sp-800-171-r2-3-3-9#obj.b"
+required: false

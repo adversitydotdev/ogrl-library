@@ -1,0 +1,15 @@
+type: test
+id: test--ogrl-cr-04-media-sanitization
+spec_version: "0.2.0"
+created: "2026-11-29T00:00:00Z"
+modified: "2026-11-29T00:00:00Z"
+name: Verify Media Sanitization Before Disposal
+control_ref: control--ogrl-cr-04
+description: >
+  Sample disposed or repurposed media and confirm sanitization
+  methods match policy and disposal certificates or logs exist.
+interval: quarterly
+method: automated
+objective_refs:
+  - "requirement--nist-sp-800-171-r2-3-8-3#obj.b"
+required: false

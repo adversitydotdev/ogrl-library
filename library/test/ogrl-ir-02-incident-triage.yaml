@@ -1,0 +1,16 @@
+type: test
+id: test--ogrl-ir-02-incident-triage
+spec_version: "0.2.0"
+created: "2026-11-29T00:00:00Z"
+modified: "2026-11-29T00:00:00Z"
+name: Verify Incident Triage and Handling
+control_ref: control--ogrl-ir-02
+description: >
+  Review recent suspected incidents to confirm triage began within
+  the configured SLA and confirmed incidents progressed through
+  containment, eradication, and recovery.
+interval: quarterly
+method: manual
+objective_refs:
+  - "requirement--nist-sp-800-171-r2-3-6-1#obj.b"
+required: false

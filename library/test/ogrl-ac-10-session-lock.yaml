@@ -1,0 +1,19 @@
+type: test
+id: test--ogrl-ac-10-session-lock
+spec_version: "0.2.0"
+created: "2026-11-29T00:00:00Z"
+modified: "2026-11-29T00:00:00Z"
+name: Verify Session Lock and Termination
+control_ref: control--ogrl-ac-10
+description: >
+  Inspect workstation and application session settings to confirm
+  idle sessions lock after the configured timeout, conceal prior
+  screen content, and terminate when inactivity or maximum session
+  duration thresholds are reached.
+interval: daily
+method: automated
+objective_refs:
+  - "requirement--nist-sp-800-171-r2-3-1-10#obj.b"
+  - "requirement--nist-sp-800-171-r2-3-1-11#obj.b"
+  - "requirement--nist-sp-800-171-r2-3-13-9#obj.b"
+required: false

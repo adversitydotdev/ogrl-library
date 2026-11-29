@@ -1,0 +1,19 @@
+type: test
+id: test--ogrl-ac-11-remote-access
+spec_version: "0.2.0"
+created: "2026-11-29T00:00:00Z"
+modified: "2026-11-29T00:00:00Z"
+name: Verify Remote Access Authorization
+control_ref: control--ogrl-ac-11
+description: >
+  Review remote access documentation and live configuration to
+  confirm each production path is authorized, authenticated, and
+  routed through approved remote access gateways.
+interval: daily
+method: automated
+objective_refs:
+  - "requirement--nist-sp-800-171-r2-3-1-12#obj.b"
+  - "requirement--nist-sp-800-171-r2-3-1-13#obj.b"
+  - "requirement--nist-sp-800-171-r2-3-1-14#obj.b"
+  - "requirement--nist-sp-800-171-r2-3-1-15#obj.b"
+required: false

@@ -1,0 +1,17 @@
+type: test
+id: test--ogrl-ac-12-information-flow
+spec_version: "0.2.0"
+created: "2026-11-29T00:00:00Z"
+modified: "2026-11-29T00:00:00Z"
+name: Verify Tenant Information Flow Isolation
+control_ref: control--ogrl-ac-12
+description: >
+  Examine application and infrastructure controls that scope data
+  access to the requesting customer tenant and confirm isolation
+  tests run on each release.
+interval: daily
+method: automated
+objective_refs:
+  - "requirement--nist-sp-800-171-r2-3-1-3#obj.b"
+  - "requirement--nist-sp-800-171-r2-3-13-4#obj.a"
+required: false

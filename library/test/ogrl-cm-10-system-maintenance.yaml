@@ -1,0 +1,17 @@
+type: test
+id: test--ogrl-cm-10-system-maintenance
+spec_version: "0.2.0"
+created: "2026-11-29T00:00:00Z"
+modified: "2026-11-29T00:00:00Z"
+name: Verify Approved Maintenance Procedures
+control_ref: control--ogrl-cm-10
+description: >
+  Review maintenance tickets and tool inventories to confirm
+  scheduled maintenance is approved, recorded, and performed only
+  with authorized tools, techniques, and personnel.
+interval: quarterly
+method: manual
+objective_refs:
+  - "requirement--nist-sp-800-171-r2-3-7-1#obj.a"
+  - "requirement--nist-sp-800-171-r2-3-7-2#obj.b"
+required: false

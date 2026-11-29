@@ -1,0 +1,15 @@
+type: test
+id: test--ogrl-sd-01-secure-sdlc
+spec_version: "0.2.0"
+created: "2026-11-29T00:00:00Z"
+modified: "2026-11-29T00:00:00Z"
+name: Verify Secure Development Lifecycle Documentation
+control_ref: control--ogrl-sd-01
+description: >
+  Confirm a documented secure development lifecycle defines security
+  activities, roles, and design requirements for each SDLC phase.
+interval: quarterly
+method: manual
+objective_refs:
+  - "requirement--nist-sp-800-171-r2-3-13-2#obj.b"
+required: false

@@ -1,0 +1,16 @@
+type: test
+id: test--ogrl-hr-07-awareness-training
+spec_version: "0.2.0"
+created: "2026-11-29T00:00:00Z"
+modified: "2026-11-29T00:00:00Z"
+name: Verify Security Awareness Training Completion
+control_ref: control--ogrl-hr-07
+description: >
+  Confirm all personnel completed security and privacy awareness
+  training at onboarding and on the recurring schedule, with
+  phishing simulation results tracked.
+interval: quarterly
+method: manual
+objective_refs:
+  - "requirement--nist-sp-800-171-r2-3-2-1#obj.b"
+required: false

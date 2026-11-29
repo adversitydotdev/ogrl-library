@@ -1,0 +1,16 @@
+type: test
+id: test--ogrl-ps-11-media-transport
+spec_version: "0.2.0"
+created: "2026-11-29T00:00:00Z"
+modified: "2026-11-29T00:00:00Z"
+name: Verify CUI Media Transport Safeguards
+control_ref: control--ogrl-ps-11
+description: >
+  Review CUI media shipments to confirm encryption or physical
+  safeguards, authorized carriers, and end-to-end transport logs.
+interval: quarterly
+method: manual
+objective_refs:
+  - "requirement--nist-sp-800-171-r2-3-8-5#obj.b"
+  - "requirement--nist-sp-800-171-r2-3-8-6#obj.a"
+required: false

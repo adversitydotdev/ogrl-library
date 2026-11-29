@@ -1,0 +1,16 @@
+type: test
+id: test--ogrl-cr-02-key-management
+spec_version: "0.2.0"
+created: "2026-11-29T00:00:00Z"
+modified: "2026-11-29T00:00:00Z"
+name: Verify Cryptographic Key Lifecycle
+control_ref: control--ogrl-cr-02
+description: >
+  Inspect the key management service to confirm encryption keys
+  protecting CUI have restricted access, rotate on schedule, and
+  record administrative actions.
+interval: daily
+method: automated
+objective_refs:
+  - "requirement--nist-sp-800-171-r2-3-13-10#obj.b"
+required: false

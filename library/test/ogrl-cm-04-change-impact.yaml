@@ -1,0 +1,15 @@
+type: test
+id: test--ogrl-cm-04-change-impact
+spec_version: "0.2.0"
+created: "2026-11-29T00:00:00Z"
+modified: "2026-11-29T00:00:00Z"
+name: Verify Security Impact Analysis of Changes
+control_ref: control--ogrl-cm-04
+description: >
+  Sample significant changes and confirm a documented security
+  impact analysis was completed and approved before deployment.
+interval: quarterly
+method: manual
+objective_refs:
+  - "requirement--nist-sp-800-171-r2-3-4-4#obj.a"
+required: false

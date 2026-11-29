@@ -1,0 +1,16 @@
+type: test
+id: test--ogrl-ps-04-physical-monitoring
+spec_version: "0.2.0"
+created: "2026-11-29T00:00:00Z"
+modified: "2026-11-29T00:00:00Z"
+name: Verify Physical Access Log Review
+control_ref: control--ogrl-ps-04
+description: >
+  Confirm physical access monitoring is active at entry points and
+  access logs are reviewed on the configured cadence with escalation
+  for anomalies.
+interval: monthly
+method: manual
+objective_refs:
+  - "requirement--nist-sp-800-171-r2-3-10-2#obj.b"
+required: false

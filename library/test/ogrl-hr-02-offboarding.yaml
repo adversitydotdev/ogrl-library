@@ -1,0 +1,16 @@
+type: test
+id: test--ogrl-hr-02-offboarding
+spec_version: "0.2.0"
+created: "2026-11-29T00:00:00Z"
+modified: "2026-11-29T00:00:00Z"
+name: Verify Personnel Offboarding Checklist Completion
+control_ref: control--ogrl-hr-02
+description: >
+  Review recent terminations and transfers to confirm offboarding
+  checklists completed within SLA and access was revalidated for
+  internal moves.
+interval: quarterly
+method: manual
+objective_refs:
+  - "requirement--nist-sp-800-171-r2-3-9-2#obj.b"
+required: false

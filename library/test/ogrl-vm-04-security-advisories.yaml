@@ -1,0 +1,16 @@
+type: test
+id: test--ogrl-vm-04-security-advisories
+spec_version: "0.2.0"
+created: "2026-11-29T00:00:00Z"
+modified: "2026-11-29T00:00:00Z"
+name: Verify Security Advisory Triage
+control_ref: control--ogrl-vm-04
+description: >
+  Review security advisory intake records to confirm advisories
+  affecting in-scope technology are triaged within the configured
+  SLA and drive required actions.
+interval: daily
+method: automated
+objective_refs:
+  - "requirement--nist-sp-800-171-r2-3-14-3#obj.b"
+required: false

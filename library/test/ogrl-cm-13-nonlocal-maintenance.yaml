@@ -1,0 +1,16 @@
+type: test
+id: test--ogrl-cm-13-nonlocal-maintenance
+spec_version: "0.2.0"
+created: "2026-11-29T00:00:00Z"
+modified: "2026-11-29T00:00:00Z"
+name: Verify Nonlocal Maintenance Session Controls
+control_ref: control--ogrl-cm-13
+description: >
+  Review remote maintenance sessions to confirm they use approved
+  tools, require MFA, are logged, and close when work completes or
+  idle timeout is reached.
+interval: quarterly
+method: automated
+objective_refs:
+  - "requirement--nist-sp-800-171-r2-3-7-5#obj.b"
+required: false

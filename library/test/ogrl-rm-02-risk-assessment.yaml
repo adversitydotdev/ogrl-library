@@ -1,0 +1,16 @@
+type: test
+id: test--ogrl-rm-02-risk-assessment
+spec_version: "0.2.0"
+created: "2026-11-29T00:00:00Z"
+modified: "2026-11-29T00:00:00Z"
+name: Verify Periodic Risk Assessment Execution
+control_ref: control--ogrl-rm-02
+description: >
+  Review the latest risk assessment to confirm threats and
+  vulnerabilities for in-scope systems were rated on schedule and
+  recorded in the risk register.
+interval: quarterly
+method: manual
+objective_refs:
+  - "requirement--nist-sp-800-171-r2-3-11-1#obj.b"
+required: false

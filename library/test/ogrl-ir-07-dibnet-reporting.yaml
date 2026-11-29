@@ -1,0 +1,17 @@
+type: test
+id: test--ogrl-ir-07-dibnet-reporting
+spec_version: "0.2.0"
+created: "2026-11-29T00:00:00Z"
+modified: "2026-11-29T00:00:00Z"
+name: Verify DoD DIBNet Incident Reporting
+control_ref: control--ogrl-ir-07
+description: >
+  Confirm qualifying incidents were reported to DoD via DIBNet
+  within 72 hours, malware submissions and forensic preservation met
+  contract requirements, and designated roles hold current
+  certificates.
+interval: quarterly
+method: manual
+objective_refs:
+  - "requirement--nist-sp-800-171-r2-3-6-2#obj.b"
+required: false

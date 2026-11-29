@@ -1,0 +1,16 @@
+type: test
+id: test--ogrl-ac-21-admin-separation
+spec_version: "0.2.0"
+created: "2026-11-29T00:00:00Z"
+modified: "2026-11-29T00:00:00Z"
+name: Verify Administrative Interface Separation
+control_ref: control--ogrl-ac-21
+description: >
+  Inspect administrative consoles and end-user interfaces to confirm
+  system management functions are not available from ordinary user
+  workflows without a separate privileged path.
+interval: daily
+method: automated
+objective_refs:
+  - "requirement--nist-sp-800-171-r2-3-13-3#obj.b"
+required: false

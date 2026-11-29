@@ -1,0 +1,20 @@
+type: test
+id: test--ogrl-ac-07-privileged-access
+spec_version: "0.2.0"
+created: "2026-11-29T00:00:00Z"
+modified: "2026-11-29T00:00:00Z"
+name: Verify Privileged Access Roster and Reconciliation
+control_ref: control--ogrl-ac-07
+description: >
+  Confirm administrative access is limited to an approved privileged
+  roster, privileged accounts are separated from everyday use,
+  privileged role grants trigger alerts, and roster reconciliation
+  removes unapproved assignments on the configured cadence.
+interval: daily
+method: automated
+objective_refs:
+  - "requirement--nist-sp-800-171-r2-3-1-5#obj.b"
+  - "requirement--nist-sp-800-171-r2-3-1-6#obj.b"
+  - "requirement--nist-sp-800-171-r2-3-1-7#obj.b"
+  - "requirement--nist-sp-800-171-r2-3-1-15#obj.b"
+required: false

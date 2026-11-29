@@ -1,0 +1,17 @@
+type: test
+id: test--ogrl-am-01-asset-inventory
+spec_version: "0.2.0"
+created: "2026-11-29T00:00:00Z"
+modified: "2026-11-29T00:00:00Z"
+name: Verify System Component Inventory Accuracy
+control_ref: control--ogrl-am-01
+description: >
+  Reconcile the authoritative component inventory against live
+  cloud, endpoint, and application discovery sources and confirm
+  required attributes and ownership are present for every in-scope
+  asset.
+interval: daily
+method: manual
+objective_refs:
+  - "requirement--nist-sp-800-171-r2-3-4-1#obj.b"
+required: false
