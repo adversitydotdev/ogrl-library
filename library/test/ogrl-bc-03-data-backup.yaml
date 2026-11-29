@@ -1,0 +1,16 @@
+type: test
+id: test--ogrl-bc-03-data-backup
+spec_version: "0.2.0"
+created: "2026-11-29T00:00:00Z"
+modified: "2026-11-29T00:00:00Z"
+name: Verify Backup Coverage and Integrity
+control_ref: control--ogrl-bc-03
+description: >
+  Verify automated backups cover the configured scope, backup jobs
+  complete successfully, integrity checks pass, and alerts fire on
+  failures.
+interval: daily
+method: manual
+objective_refs:
+  - "requirement--nist-sp-800-171-r2-3-8-9#obj.a"
+required: false

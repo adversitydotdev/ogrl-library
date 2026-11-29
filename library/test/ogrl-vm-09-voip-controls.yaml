@@ -1,0 +1,15 @@
+type: test
+id: test--ogrl-vm-09-voip-controls
+spec_version: "0.2.0"
+created: "2026-11-29T00:00:00Z"
+modified: "2026-11-29T00:00:00Z"
+name: Verify VoIP Service Restrictions
+control_ref: control--ogrl-vm-09
+description: >
+  Confirm VoIP is limited to approved services with secure
+  configuration, logging enabled, and periodic configuration review.
+interval: daily
+method: automated
+objective_refs:
+  - "requirement--nist-sp-800-171-r2-3-13-14#obj.b"
+required: false

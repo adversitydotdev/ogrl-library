@@ -1,0 +1,17 @@
+type: test
+id: test--ogrl-cm-02-config-baseline
+spec_version: "0.2.0"
+created: "2026-11-29T00:00:00Z"
+modified: "2026-11-29T00:00:00Z"
+name: Verify Hardened Configuration Baselines
+control_ref: control--ogrl-cm-02
+description: >
+  Confirm hardened configuration baselines exist for each in-scope
+  component class, are version controlled, and new deployments are
+  built only from approved baseline artifacts.
+interval: quarterly
+method: manual
+objective_refs:
+  - "requirement--nist-sp-800-171-r2-3-4-1#obj.b"
+  - "requirement--nist-sp-800-171-r2-3-4-2#obj.b"
+required: false

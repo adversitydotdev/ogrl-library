@@ -1,0 +1,17 @@
+type: test
+id: test--ogrl-lm-08-log-correlation
+spec_version: "0.2.0"
+created: "2026-11-29T00:00:00Z"
+modified: "2026-11-29T00:00:00Z"
+name: Verify Centralized Audit Correlation
+control_ref: control--ogrl-lm-08
+description: >
+  Confirm audit records from in-scope systems feed a central
+  correlation platform that supports search, reporting, and ties to
+  incident response workflows.
+interval: daily
+method: automated
+objective_refs:
+  - "requirement--nist-sp-800-171-r2-3-3-5#obj.b"
+  - "requirement--nist-sp-800-171-r2-3-3-6#obj.b"
+required: false

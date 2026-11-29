@@ -1,0 +1,15 @@
+type: test
+id: test--ogrl-ps-12-alternate-work-sites
+spec_version: "0.2.0"
+created: "2026-11-29T00:00:00Z"
+modified: "2026-11-29T00:00:00Z"
+name: Verify Alternate Work Site Safeguards
+control_ref: control--ogrl-ps-12
+description: >
+  Verify alternate work site policy defines allowed locations and
+  safeguards, and confirm assessments show remote workers meet them.
+interval: daily
+method: manual
+objective_refs:
+  - "requirement--nist-sp-800-171-r2-3-10-6#obj.b"
+required: false

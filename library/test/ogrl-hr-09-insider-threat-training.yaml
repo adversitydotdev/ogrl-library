@@ -1,0 +1,15 @@
+type: test
+id: test--ogrl-hr-09-insider-threat-training
+spec_version: "0.2.0"
+created: "2026-11-29T00:00:00Z"
+modified: "2026-11-29T00:00:00Z"
+name: Verify Insider Threat Awareness Training
+control_ref: control--ogrl-hr-09
+description: >
+  Confirm managers and employees completed insider threat awareness
+  training on the configured onboarding and annual schedule.
+interval: quarterly
+method: manual
+objective_refs:
+  - "requirement--nist-sp-800-171-r2-3-2-3#obj.b"
+required: false

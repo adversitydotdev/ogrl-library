@@ -1,0 +1,17 @@
+type: test
+id: test--ogrl-vm-06-managed-endpoints
+spec_version: "0.2.0"
+created: "2026-11-29T00:00:00Z"
+modified: "2026-11-29T00:00:00Z"
+name: Verify Managed Device Security Requirements
+control_ref: control--ogrl-vm-06
+description: >
+  Verify only managed devices meeting encryption, patch,
+  screen-lock, and remote-wipe requirements can access company
+  systems and that lost devices are revoked promptly.
+interval: daily
+method: automated
+objective_refs:
+  - "requirement--nist-sp-800-171-r2-3-1-18#obj.b"
+  - "requirement--nist-sp-800-171-r2-3-1-19#obj.b"
+required: false

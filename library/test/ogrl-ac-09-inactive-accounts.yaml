@@ -1,0 +1,16 @@
+type: test
+id: test--ogrl-ac-09-inactive-accounts
+spec_version: "0.2.0"
+created: "2026-11-29T00:00:00Z"
+modified: "2026-11-29T00:00:00Z"
+name: Verify Inactive Account Disablement
+control_ref: control--ogrl-ac-09
+description: >
+  Query identity directories for accounts that exceed the configured
+  inactivity period, expired temporary accounts, and orphaned
+  service principals, and confirm each is disabled.
+interval: daily
+method: automated
+objective_refs:
+  - "requirement--nist-sp-800-171-r2-3-5-6#obj.b"
+required: false

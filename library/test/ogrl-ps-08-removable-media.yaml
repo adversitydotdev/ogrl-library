@@ -1,0 +1,18 @@
+type: test
+id: test--ogrl-ps-08-removable-media
+spec_version: "0.2.0"
+created: "2026-11-29T00:00:00Z"
+modified: "2026-11-29T00:00:00Z"
+name: Verify Removable Media Restrictions
+control_ref: control--ogrl-ps-08
+description: >
+  Verify endpoint and media policies block unapproved removable
+  media by default and exceptions are documented and reviewed on
+  schedule.
+interval: daily
+method: manual
+objective_refs:
+  - "requirement--nist-sp-800-171-r2-3-1-21#obj.b"
+  - "requirement--nist-sp-800-171-r2-3-8-7#obj.a"
+  - "requirement--nist-sp-800-171-r2-3-8-8#obj.a"
+required: false

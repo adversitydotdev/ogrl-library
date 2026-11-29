@@ -1,0 +1,16 @@
+type: test
+id: test--ogrl-vm-02-flaw-remediation
+spec_version: "0.2.0"
+created: "2026-11-29T00:00:00Z"
+modified: "2026-11-29T00:00:00Z"
+name: Verify Timely Security Patching
+control_ref: control--ogrl-vm-02
+description: >
+  Sample systems with open vulnerabilities and confirm security
+  updates were applied within tiered remediation SLAs after testing.
+interval: daily
+method: automated
+objective_refs:
+  - "requirement--nist-sp-800-171-r2-3-11-3#obj.b"
+  - "requirement--nist-sp-800-171-r2-3-14-1#obj.b"
+required: false

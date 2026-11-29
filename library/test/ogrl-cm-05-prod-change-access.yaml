@@ -1,0 +1,17 @@
+type: test
+id: test--ogrl-cm-05-prod-change-access
+spec_version: "0.2.0"
+created: "2026-11-29T00:00:00Z"
+modified: "2026-11-29T00:00:00Z"
+name: Verify Restricted Production Change Access
+control_ref: control--ogrl-cm-05
+description: >
+  Inspect production change mechanisms to confirm only the
+  deployment pipeline and an approved set of break-glass identities
+  can modify production, with access reviewed on the configured
+  cadence.
+interval: daily
+method: automated
+objective_refs:
+  - "requirement--nist-sp-800-171-r2-3-4-5#obj.b"
+required: false

@@ -1,0 +1,16 @@
+type: test
+id: test--ogrl-gv-08-system-description
+spec_version: "0.2.0"
+created: "2026-11-29T00:00:00Z"
+modified: "2026-11-29T00:00:00Z"
+name: Verify System Security Plan Currency
+control_ref: control--ogrl-gv-08
+description: >
+  Confirm a current system description or security plan exists for
+  each in-scope system, is approved, and was reviewed within the
+  configured frequency.
+interval: quarterly
+method: manual
+objective_refs:
+  - "requirement--nist-sp-800-171-r2-3-12-4#obj.b"
+required: false

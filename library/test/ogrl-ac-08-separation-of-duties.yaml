@@ -1,0 +1,16 @@
+type: test
+id: test--ogrl-ac-08-separation-of-duties
+spec_version: "0.2.0"
+created: "2026-11-29T00:00:00Z"
+modified: "2026-11-29T00:00:00Z"
+name: Verify Separation of Duties Enforcement
+control_ref: control--ogrl-ac-08
+description: >
+  Review access assignments and workflow configuration to confirm
+  conflicting duties are documented and no single account can
+  complete a conflicting pair of transactions without separation.
+interval: daily
+method: manual
+objective_refs:
+  - "requirement--nist-sp-800-171-r2-3-1-4#obj.b"
+required: false

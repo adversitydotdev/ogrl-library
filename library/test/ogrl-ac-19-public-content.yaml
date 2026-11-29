@@ -1,0 +1,17 @@
+type: test
+id: test--ogrl-ac-19-public-content
+spec_version: "0.2.0"
+created: "2026-11-29T00:00:00Z"
+modified: "2026-11-29T00:00:00Z"
+name: Verify Public Content Review Controls
+control_ref: control--ogrl-ac-19
+description: >
+  Review publishing roles, approval workflow, and periodic public
+  content scans to confirm only authorized publishers can post,
+  content is reviewed before publication, and public sites are
+  checked for inadvertent CUI on the configured cadence.
+interval: quarterly
+method: manual
+objective_refs:
+  - "requirement--nist-sp-800-171-r2-3-1-22#obj.b"
+required: false

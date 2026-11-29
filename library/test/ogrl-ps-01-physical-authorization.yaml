@@ -1,0 +1,16 @@
+type: test
+id: test--ogrl-ps-01-physical-authorization
+spec_version: "0.2.0"
+created: "2026-11-29T00:00:00Z"
+modified: "2026-11-29T00:00:00Z"
+name: Verify Physical Access Authorization List
+control_ref: control--ogrl-ps-01
+description: >
+  Review the physical access authorization list for controlled
+  facilities and confirm it is reconciled on schedule with removals
+  for personnel who no longer require access.
+interval: quarterly
+method: manual
+objective_refs:
+  - "requirement--nist-sp-800-171-r2-3-10-1#obj.b"
+required: false

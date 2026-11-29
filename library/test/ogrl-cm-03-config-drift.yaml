@@ -1,0 +1,16 @@
+type: test
+id: test--ogrl-cm-03-config-drift
+spec_version: "0.2.0"
+created: "2026-11-29T00:00:00Z"
+modified: "2026-11-29T00:00:00Z"
+name: Verify Configuration Drift Detection
+control_ref: control--ogrl-cm-03
+description: >
+  Review drift detection findings for in-scope production components
+  and confirm each reported deviation is remediated or formally
+  accepted.
+interval: daily
+method: automated
+objective_refs:
+  - "requirement--nist-sp-800-171-r2-3-4-2#obj.b"
+required: false

@@ -1,0 +1,17 @@
+type: test
+id: test--ogrl-ac-20-auth-mechanisms
+spec_version: "0.2.0"
+created: "2026-11-29T00:00:00Z"
+modified: "2026-11-29T00:00:00Z"
+name: Verify Replay-Resistant Authentication
+control_ref: control--ogrl-ac-20
+description: >
+  Confirm network authentication mechanisms for in-scope accounts
+  use replay-resistant protocols and that authenticator entry is
+  obscured on interactive sign-in interfaces.
+interval: daily
+method: automated
+objective_refs:
+  - "requirement--nist-sp-800-171-r2-3-5-11#obj.a"
+  - "requirement--nist-sp-800-171-r2-3-5-4#obj.a"
+required: false

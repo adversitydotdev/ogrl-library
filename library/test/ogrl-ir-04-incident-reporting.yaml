@@ -1,0 +1,16 @@
+type: test
+id: test--ogrl-ir-04-incident-reporting
+spec_version: "0.2.0"
+created: "2026-11-29T00:00:00Z"
+modified: "2026-11-29T00:00:00Z"
+name: Verify Incident Reporting Timeliness
+control_ref: control--ogrl-ir-04
+description: >
+  Verify internal incident reports were filed within the configured
+  window and customer or authority notifications occurred for
+  confirmed incidents per policy.
+interval: quarterly
+method: manual
+objective_refs:
+  - "requirement--nist-sp-800-171-r2-3-6-2#obj.b"
+required: false

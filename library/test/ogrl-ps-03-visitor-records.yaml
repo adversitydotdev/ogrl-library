@@ -1,0 +1,17 @@
+type: test
+id: test--ogrl-ps-03-visitor-records
+spec_version: "0.2.0"
+created: "2026-11-29T00:00:00Z"
+modified: "2026-11-29T00:00:00Z"
+name: Verify Visitor Escort and Logging
+control_ref: control--ogrl-ps-03
+description: >
+  Sample visitor logs to confirm each visitor is recorded, escorted
+  in non-public areas, and logs are reviewed for anomalies on
+  schedule.
+interval: monthly
+method: manual
+objective_refs:
+  - "requirement--nist-sp-800-171-r2-3-10-3#obj.b"
+  - "requirement--nist-sp-800-171-r2-3-10-4#obj.a"
+required: false

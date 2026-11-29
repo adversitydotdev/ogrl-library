@@ -1,0 +1,16 @@
+type: test
+id: test--ogrl-hr-08-role-training
+spec_version: "0.2.0"
+created: "2026-11-29T00:00:00Z"
+modified: "2026-11-29T00:00:00Z"
+name: Verify Role-Based Security Training
+control_ref: control--ogrl-hr-08
+description: >
+  Verify personnel in privileged and security-relevant roles
+  completed role-based training within the required window and
+  annually thereafter.
+interval: quarterly
+method: manual
+objective_refs:
+  - "requirement--nist-sp-800-171-r2-3-2-2#obj.b"
+required: false
