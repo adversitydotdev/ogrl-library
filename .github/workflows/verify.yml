@@ -34,3 +34,5 @@ jobs:
         run: ogrl fmt library --check
       - name: Print projection digest
         run: ogrl bundle digest library
+      - name: Check OGRL to NIST family crosswalk (README)
+        run: python3 scripts/crosswalk --check
