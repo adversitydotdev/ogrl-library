@@ -1,0 +1,15 @@
+type: mapping
+id: mapping--ogrl-hr-07_to_nist-sp-800-171-r2-3-2-2
+spec_version: "0.2.0"
+created: "2026-11-30T00:00:00Z"
+modified: "2026-11-30T00:00:00Z"
+confidence: high
+rationale: functional
+relationship: intersects-with
+review_status: reviewed
+source_ref: control--ogrl-hr-07
+summary: >
+  Defines security roles, access provisioning, and offboarding
+  workflows that establish information security-related duties and
+  assignments.
+target_ref: requirement--nist-sp-800-171-r2-3-2-2

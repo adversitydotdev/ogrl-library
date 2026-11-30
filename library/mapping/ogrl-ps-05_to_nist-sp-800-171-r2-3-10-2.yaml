@@ -2,14 +2,17 @@ type: mapping
 id: mapping--ogrl-ps-05_to_nist-sp-800-171-r2-3-10-2
 spec_version: "0.2.0"
 created: "2026-11-21T00:00:00Z"
-modified: "2026-11-21T00:00:00Z"
+modified: "2026-11-30T00:00:00Z"
+combined_with_refs:
+  - mapping--ogrl-ps-02_to_nist-sp-800-171-r2-3-10-2
+  - mapping--ogrl-ps-04_to_nist-sp-800-171-r2-3-10-2
 confidence: medium
 rationale: functional
 relationship: subset-of
 review_status: reviewed
 source_ref: control--ogrl-ps-05
 summary: >
-  Protects and monitors environmental and power support
-  infrastructure in organization-operated facilities, but not
-  facility entry protection or monitoring.
+  Physical access authorizations, visitor control, and escort
+  procedures protect physical facilities and support alternate work
+  sites.
 target_ref: requirement--nist-sp-800-171-r2-3-10-2
