@@ -2,14 +2,15 @@ type: mapping
 id: mapping--ogrl-lm-01_to_nist-sp-800-171-r2-3-3-3
 spec_version: "0.2.0"
 created: "2026-11-21T00:00:00Z"
-modified: "2026-11-21T00:00:00Z"
+modified: "2026-11-30T00:00:00Z"
+combined_with_refs:
+  - mapping--ogrl-lm-04_to_nist-sp-800-171-r2-3-3-3
 confidence: medium
 rationale: functional
 relationship: intersects-with
 review_status: reviewed
 source_ref: control--ogrl-lm-01
 summary: >
-  Reviews logging coverage on a defined cadence, but does not
-  explicitly require logged event types to be updated from that
-  review.
+  Logging coverage reviews update required event types and logging
+  configuration.
 target_ref: requirement--nist-sp-800-171-r2-3-3-3

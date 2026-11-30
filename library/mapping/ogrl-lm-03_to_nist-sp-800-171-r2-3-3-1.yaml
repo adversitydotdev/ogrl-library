@@ -1,0 +1,14 @@
+type: mapping
+id: mapping--ogrl-lm-03_to_nist-sp-800-171-r2-3-3-1
+spec_version: "0.2.0"
+created: "2026-11-30T00:00:00Z"
+modified: "2026-11-30T00:00:00Z"
+confidence: medium
+rationale: functional
+relationship: intersects-with
+review_status: reviewed
+source_ref: control--ogrl-lm-03
+summary: >
+  Protects audit information integrity and defines required audit
+  record content for centralized logging.
+target_ref: requirement--nist-sp-800-171-r2-3-3-1

@@ -2,13 +2,16 @@ type: mapping
 id: mapping--ogrl-ac-14_to_nist-sp-800-171-r2-3-5-9
 spec_version: "0.2.0"
 created: "2026-11-21T00:00:00Z"
-modified: "2026-11-21T00:00:00Z"
+modified: "2026-11-30T00:00:00Z"
+combined_with_refs:
+  - mapping--ogrl-ac-06_to_nist-sp-800-171-r2-3-5-9
 confidence: medium
 rationale: functional
 relationship: intersects-with
 review_status: reviewed
 source_ref: control--ogrl-ac-14
-summary: >-
-  Requires a new password after account recovery; forced change of
-  other temporary or initial passwords is not stated.
+summary: >
+  Password policies and multi-factor authentication for
+  external-facing services obscure feedback of authentication
+  information.
 target_ref: requirement--nist-sp-800-171-r2-3-5-9

@@ -2,13 +2,15 @@ type: mapping
 id: mapping--ogrl-ps-03_to_nist-sp-800-171-r2-3-10-4
 spec_version: "0.2.0"
 created: "2026-11-21T00:00:00Z"
-modified: "2026-11-21T00:00:00Z"
+modified: "2026-11-30T00:00:00Z"
+combined_with_refs:
+  - mapping--ogrl-ps-02_to_nist-sp-800-171-r2-3-10-4
 confidence: high
 rationale: functional
 relationship: intersects-with
 review_status: reviewed
 source_ref: control--ogrl-ps-03
 summary: >
-  Visitor records with arrival and departure times form the visitor
-  portion of the physical access audit log.
+  Maintaining physical access records and limiting key storage to
+  authorized custodians support physical access audit.
 target_ref: requirement--nist-sp-800-171-r2-3-10-4
