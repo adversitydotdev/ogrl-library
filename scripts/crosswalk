@@ -1,0 +1,170 @@
+#!/usr/bin/env python3
+"""Generate OGRL standard control family to NIST crosswalk from library/mapping/."""
+
+from __future__ import annotations
+
+import argparse
+import re
+import sys
+from collections import defaultdict
+from pathlib import Path
+
+REPO_ROOT = Path(__file__).resolve().parent.parent
+MAPPING_DIR = REPO_ROOT / "library" / "mapping"
+README_PATH = REPO_ROOT / "README.md"
+
+MARKER_START = "<!-- family-crosswalk:start -->"
+MARKER_END = "<!-- family-crosswalk:end -->"
+
+OGRL_FAMILY_DOMAIN: dict[str, str] = {
+    "gv": "Governance, policies, roles, oversight, compliance calendar",
+    "rm": "Risk assessment and risk treatment",
+    "am": "Asset, system, and data ownership",
+    "hr": "Workforce lifecycle, hiring, termination, responsibility",
+    "ac": "Identity, access control, least privilege, reviews, revocation",
+    "cm": "Change and configuration management",
+    "sd": "Secure development and release engineering",
+    "lm": "Logging, monitoring, alerting, time synchronization",
+    "ir": "Incident response, forensics, notification",
+    "vm": "Vulnerability scanning, patching, endpoint hardening",
+    "cr": "Cryptography, data retention, disposal",
+    "tp": "Third-party vendors and subservice organizations",
+    "bc": "Backup, disaster recovery, capacity",
+    "ps": "Physical security, facilities, media",
+    "pr": "Privacy: notice, consent, data subject rights, disclosure, PII quality",
+}
+
+SOURCE_REF_RE = re.compile(r"^source_ref:\s*control--ogrl-([a-z]+)-\d+", re.MULTILINE)
+TARGET_53_RE = re.compile(
+    r"^target_ref:\s*requirement--nist-sp-800-53-r5-([a-z]+)-", re.MULTILINE
+)
+TARGET_171_RE = re.compile(
+    r"^target_ref:\s*requirement--nist-sp-800-171-r2-(\d+)-(\d+)-", re.MULTILINE
+)
+
+
+def _format_family_counts(counts: dict[str, int]) -> str:
+    if not counts:
+        return ""
+    parts = [f"`{family}` ({count})" for family, count in sorted(counts.items())]
+    return ", ".join(parts)
+
+
+def _sort_171_keys(key: str) -> tuple[int, ...]:
+    return tuple(int(part) for part in key.split("."))
+
+
+def _format_171_counts(counts: dict[str, int]) -> str:
+    if not counts:
+        return ""
+    parts = [
+        f"`{family}` ({count})"
+        for family, count in sorted(counts.items(), key=lambda item: _sort_171_keys(item[0]))
+    ]
+    return ", ".join(parts)
+
+
+def collect_crosswalk() -> tuple[dict[str, dict[str, int]], dict[str, dict[str, int]]]:
+    counts_53: dict[str, dict[str, int]] = defaultdict(lambda: defaultdict(int))
+    counts_171: dict[str, dict[str, int]] = defaultdict(lambda: defaultdict(int))
+
+    for path in sorted(MAPPING_DIR.glob("ogrl-*.yaml")):
+        text = path.read_text(encoding="utf-8")
+        source_match = SOURCE_REF_RE.search(text)
+        if source_match is None:
+            continue
+        ogrl_family = source_match.group(1)
+        for match in TARGET_53_RE.finditer(text):
+            counts_53[ogrl_family][match.group(1)] += 1
+        for match in TARGET_171_RE.finditer(text):
+            family = f"{match.group(1)}.{match.group(2)}"
+            counts_171[ogrl_family][family] += 1
+
+    return counts_53, counts_171
+
+
+def render_markdown(
+    counts_53: dict[str, dict[str, int]], counts_171: dict[str, dict[str, int]]
+) -> str:
+    families = sorted(set(counts_53) | set(counts_171))
+    lines = [
+        "## OGRL to NIST family crosswalk",
+        "",
+        "Standard OGRL control families reuse some NIST SP 800-53 family abbreviations "
+        "with broader or different meanings. This table is generated from reviewed "
+        "`control → requirement` mappings under `library/mapping/`. Regenerate it with "
+        "`scripts/crosswalk`.",
+        "",
+        "Note: OGRL `ps` is **physical** security (facilities, media). It maps to NIST "
+        "**PE** (physical and environmental protection), not NIST **PS** (personnel "
+        "security).",
+        "",
+        "| OGRL `family` | OGRL domain | NIST SP 800-53 Rev 5 families (mapping count) | "
+        "NIST SP 800-171 Rev 2 families (mapping count) |",
+        "| --- | --- | --- | --- |",
+    ]
+    for family in families:
+        domain = OGRL_FAMILY_DOMAIN.get(family, "")
+        if family not in OGRL_FAMILY_DOMAIN:
+            raise ValueError(f"Unknown OGRL family code in mappings: {family}")
+        row_53 = _format_family_counts(counts_53[family]) or "(none)"
+        row_171 = _format_171_counts(counts_171[family]) or "(none)"
+        lines.append(
+            f"| `{family}` | {domain} | {row_53} | {row_171} |"
+        )
+    lines.append("")
+    return "\n".join(lines)
+
+
+def patch_readme(body: str) -> str:
+    readme = README_PATH.read_text(encoding="utf-8")
+    if MARKER_START not in readme or MARKER_END not in readme:
+        raise ValueError(
+            f"README.md must contain {MARKER_START} and {MARKER_END} markers"
+        )
+    start = readme.index(MARKER_START)
+    end = readme.index(MARKER_END)
+    end_block = end + len(MARKER_END)
+    return readme[:start] + MARKER_START + "\n" + body + MARKER_END + readme[end_block:]
+
+
+def main() -> int:
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument(
+        "--check",
+        action="store_true",
+        help="Exit non-zero if README crosswalk section is out of date",
+    )
+    parser.add_argument(
+        "--write",
+        action="store_true",
+        help="Replace the marked crosswalk section in README.md",
+    )
+    args = parser.parse_args()
+
+    counts_53, counts_171 = collect_crosswalk()
+    markdown = render_markdown(counts_53, counts_171)
+
+    if args.write:
+        README_PATH.write_text(patch_readme(markdown), encoding="utf-8")
+        return 0
+
+    if args.check:
+        readme = README_PATH.read_text(encoding="utf-8")
+        start = readme.index(MARKER_START) + len(MARKER_START)
+        end = readme.index(MARKER_END)
+        current = readme[start:end].strip()
+        if current != markdown.strip():
+            print(
+                "README family crosswalk is out of date; run: scripts/crosswalk --write",
+                file=sys.stderr,
+            )
+            return 1
+        return 0
+
+    print(markdown, end="")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())
