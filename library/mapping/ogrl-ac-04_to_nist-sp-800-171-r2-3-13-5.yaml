@@ -2,13 +2,13 @@ type: mapping
 id: mapping--ogrl-ac-04_to_nist-sp-800-171-r2-3-13-5
 spec_version: "0.2.0"
 created: "2026-11-21T00:00:00Z"
-modified: "2026-11-21T00:00:00Z"
+modified: "2026-11-30T00:00:00Z"
 confidence: medium
 rationale: functional
-relationship: intersects-with
+relationship: superset-of
 review_status: reviewed
 source_ref: control--ogrl-ac-04
-summary: >-
-  Default-deny boundaries restrict exposure; placing public
-  components in separate subnetworks is not required.
+summary: >
+  Default-deny network boundaries and segmentation restrict public
+  component exposure at managed interfaces.
 target_ref: requirement--nist-sp-800-171-r2-3-13-5

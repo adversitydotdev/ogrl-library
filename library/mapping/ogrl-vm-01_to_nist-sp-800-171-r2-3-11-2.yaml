@@ -2,14 +2,13 @@ type: mapping
 id: mapping--ogrl-vm-01_to_nist-sp-800-171-r2-3-11-2
 spec_version: "0.2.0"
 created: "2026-11-21T00:00:00Z"
-modified: "2026-11-21T00:00:00Z"
+modified: "2026-11-30T00:00:00Z"
 confidence: medium
 rationale: functional
-relationship: intersects-with
+relationship: superset-of
 review_status: reviewed
 source_ref: control--ogrl-vm-01
 summary: >
-  Scheduled and per-release scanning meets the periodic scan
-  objectives; scanning when new vulnerabilities emerge depends on
-  the cadence value.
+  Scheduled and event-triggered vulnerability scans identify
+  vulnerabilities on in-scope systems.
 target_ref: requirement--nist-sp-800-171-r2-3-11-2

@@ -2,13 +2,16 @@ type: mapping
 id: mapping--ogrl-ac-13_to_nist-sp-800-171-r2-3-5-2
 spec_version: "0.2.0"
 created: "2026-11-21T00:00:00Z"
-modified: "2026-11-21T00:00:00Z"
+modified: "2026-11-30T00:00:00Z"
+combined_with_refs:
+  - mapping--ogrl-ac-05_to_nist-sp-800-171-r2-3-5-2
 confidence: high
 rationale: functional
 relationship: intersects-with
 review_status: reviewed
 source_ref: control--ogrl-ac-13
-summary: >-
-  SSO authenticates users before access to in-scope systems; process
-  and device authentication is not covered.
+summary: >
+  Unique user identification and authentication strength
+  requirements authenticate (or verify the identity of) users,
+  processes, and devices before allowing access.
 target_ref: requirement--nist-sp-800-171-r2-3-5-2
