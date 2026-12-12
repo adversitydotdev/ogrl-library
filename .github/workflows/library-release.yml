@@ -1,0 +1,43 @@
+name: Library release
+
+on:
+  push:
+    tags:
+      - "library-v*"
+
+permissions:
+  contents: read
+
+env:
+  OGRL_RS_VERSION: v0.4.0
+
+jobs:
+  publish:
+    name: Deploy catalog site
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Tag matches package version
+        shell: bash
+        run: |
+          TAG_VERSION="${GITHUB_REF_NAME#library-v}"
+          PKG_VERSION="$(python3 -c "import json; print(json.load(open('package.json'))['version'])")"
+          echo "Tag: library-v${TAG_VERSION}"
+          echo "package.json: ${PKG_VERSION}"
+          test "$TAG_VERSION" = "$PKG_VERSION"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - uses: pnpm/action-setup@v4
+        with:
+          version: 10.33.0
+      - run: pnpm install
+      - name: Generated outputs are current
+        run: |
+          if [ -x scripts/build-wizard ]; then scripts/build-wizard --check; fi
+          python3 scripts/crosswalk --check
+      - name: Deploy catalog site (ogrl.adversity.dev)
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+        run: pnpm deploy

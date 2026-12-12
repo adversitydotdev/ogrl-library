@@ -1,0 +1,12 @@
+{
+  "name": "ogrl-library",
+  "version": "0.4.1",
+  "private": true,
+  "type": "module",
+  "description": "Authoritative shared OGRL standard library (frameworks, controls, mappings, baselines).",
+  "scripts": {
+    "generate": "node scripts/generate.mjs",
+    "deploy": "node scripts/deploy.mjs"
+  },
+  "packageManager": "pnpm@10.33.0"
+}
