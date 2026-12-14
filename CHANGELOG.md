@@ -1,5 +1,23 @@
 # Changelog
 
+## [0.5.0](https://github.com/adversitydotdev/ogrl-library/compare/0.4.1...0.5.0) (2026-12-14)
+
+
+### Features
+
+* add optional library tests for CMMC L2 baseline controls ([#9](https://github.com/adversitydotdev/ogrl-library/issues/9)) ([4c0fefa](https://github.com/adversitydotdev/ogrl-library/commit/4c0fefa652912d44e95f0b4eed7686aba5dff345))
+* conform library IDs to RFC 0001 §6.3 ([#1](https://github.com/adversitydotdev/ogrl-library/issues/1)) ([15b505b](https://github.com/adversitydotdev/ogrl-library/commit/15b505bbff70b03ab182e3174a3630a22915e80d))
+* generate OGRL to NIST family crosswalk in README ([#10](https://github.com/adversitydotdev/ogrl-library/issues/10)) ([eb996e1](https://github.com/adversitydotdev/ogrl-library/commit/eb996e195e2fb5926aac96a2f51317f9dcda3899))
+* release-please automation for library-v tags and deploy ([#12](https://github.com/adversitydotdev/ogrl-library/issues/12)) ([94d5e98](https://github.com/adversitydotdev/ogrl-library/commit/94d5e988401d6455f2712a85474644d8af83df93))
+
+
+### Bug Fixes
+
+* add CMMC L2 combined coverage mappings for 48 practices ([#7](https://github.com/adversitydotdev/ogrl-library/issues/7)) ([#11](https://github.com/adversitydotdev/ogrl-library/issues/11)) ([aad4ad9](https://github.com/adversitydotdev/ogrl-library/commit/aad4ad93b8160f74ff152a4f7bbcae51ac7e7834))
+* align gv-12 remediation SLA tiers with vm-01 in CMMC L2 baseline ([#4](https://github.com/adversitydotdev/ogrl-library/issues/4)) ([#8](https://github.com/adversitydotdev/ogrl-library/issues/8)) ([41ed4cd](https://github.com/adversitydotdev/ogrl-library/commit/41ed4cd9566d3e0f9bc476b372c04bf9777cfa76))
+
+## Changelog
+
 All notable changes to `bundle--ogrl-library` are documented in this file.
 
 ## Unreleased
