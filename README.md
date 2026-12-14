@@ -53,15 +53,15 @@ Note: OGRL `ps` is **physical** security (facilities, media). It maps to NIST **
 
 | OGRL `family` | OGRL domain | NIST SP 800-53 Rev 5 families (mapping count) | NIST SP 800-171 Rev 2 families (mapping count) |
 | --- | --- | --- | --- |
-| `ac` | Identity, access control, least privilege, reviews, revocation | `ac` (17), `ia` (6), `sc` (2) | `3.1` (22), `3.3` (1), `3.5` (13), `3.9` (1), `3.13` (7) |
-| `am` | Asset, system, and data ownership | `cm` (1), `ra` (1) | `3.4` (1) |
+| `ac` | Identity, access control, least privilege, reviews, revocation | `ac` (17), `ia` (6), `sc` (2) | `3.1` (23), `3.3` (2), `3.5` (13), `3.9` (1), `3.13` (8) |
+| `am` | Asset, system, and data ownership | `cm` (1), `ra` (1) | `3.4` (1), `3.5` (1) |
 | `bc` | Backup, disaster recovery, capacity | `cp` (6), `ra` (1), `sc` (1) | `3.8` (1) |
-| `cm` | Change and configuration management | `cm` (6), `ma` (1) | `3.4` (10), `3.7` (6) |
+| `cm` | Change and configuration management | `cm` (6), `ma` (1) | `3.4` (12), `3.7` (6) |
 | `cr` | Cryptography, data retention, disposal | `cp` (1), `sc` (3), `si` (1) | `3.1` (2), `3.8` (1), `3.13` (5) |
 | `gv` | Governance, policies, roles, oversight, compliance calendar | `ca` (2), `pl` (1), `pm` (2) | `3.2` (1), `3.12` (4) |
-| `hr` | Workforce lifecycle, hiring, termination, responsibility | `at` (3), `ps` (6) | `3.2` (3), `3.9` (2) |
+| `hr` | Workforce lifecycle, hiring, termination, responsibility | `at` (3), `ps` (6) | `3.2` (4), `3.9` (2) |
 | `ir` | Incident response, forensics, notification | `ir` (3) | `3.6` (6) |
-| `lm` | Logging, monitoring, alerting, time synchronization | `au` (2) | `3.1` (1), `3.3` (10), `3.13` (1), `3.14` (3) |
+| `lm` | Logging, monitoring, alerting, time synchronization | `au` (2) | `3.1` (1), `3.3` (12), `3.13` (2), `3.14` (3) |
 | `pr` | Privacy: notice, consent, data subject rights, disclosure, PII quality | `ac` (1), `pm` (4), `pt` (4), `si` (2) | (none) |
 | `ps` | Physical security, facilities, media | `ac` (1), `mp` (1), `pe` (8), `sc` (1) | `3.1` (1), `3.8` (7), `3.10` (10) |
 | `rm` | Risk assessment and risk treatment | `ra` (1) | `3.11` (1) |

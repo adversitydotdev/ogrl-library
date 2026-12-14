@@ -1,0 +1,19 @@
+name: Library release
+
+# Tags created by GITHUB_TOKEN (release-please) do not trigger push workflows.
+# Deploy runs from release-please.yml; this workflow is for manual re-runs only.
+
+on:
+  workflow_dispatch:
+    inputs:
+      ref:
+        description: Git ref to deploy (e.g. library-v0.5.0)
+        required: true
+        type: string
+
+jobs:
+  publish:
+    uses: ./.github/workflows/library-publish.yml
+    with:
+      ref: ${{ inputs.ref }}
+    secrets: inherit
