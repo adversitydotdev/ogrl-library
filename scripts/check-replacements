@@ -1,0 +1,50 @@
+#!/usr/bin/env python3
+"""Check `replacements` in library/bundle.yaml (RFC 0001 section 6.5).
+
+Each entry's `id` is absent from the library, `replaced_by` is present and has the
+same type, `since` is a version, and no entry points at another retired id.
+"""
+
+import pathlib
+import re
+import sys
+
+import yaml
+
+ROOT = pathlib.Path(__file__).resolve().parent.parent / "library"
+
+
+def main() -> int:
+    manifest = yaml.safe_load((ROOT / "bundle.yaml").read_text())
+    ids = {}
+    for path in ROOT.rglob("*.yaml"):
+        if path.name != "bundle.yaml":
+            obj = yaml.safe_load(path.read_text())
+            ids[obj["id"]] = obj["type"]
+    entries = manifest.get("replacements") or []
+    retired = {e.get("id") for e in entries}
+    errors = []
+    for n, e in enumerate(entries):
+        old, new, since = e.get("id"), e.get("replaced_by"), e.get("since")
+        where = f"replacements[{n}] ({old})"
+        if old in ids:
+            errors.append(f"{where}: id is still in the library")
+        if new not in ids:
+            errors.append(f"{where}: replaced_by {new} is not in the library")
+        elif old and old.split("--")[0] != ids[new]:
+            errors.append(f"{where}: replaced_by {new} is a {ids[new]}, not a {old.split('--')[0]}")
+        if new in retired:
+            errors.append(f"{where}: replaced_by {new} is itself retired; point at its successor")
+        if not re.fullmatch(r"\d+\.\d+\.\d+", str(since or "")):
+            errors.append(f"{where}: since must be a version, not {since!r}")
+    if len(retired) != len(entries):
+        errors.append("replacements lists an id more than once")
+    for error in errors:
+        print(f"error: {error}", file=sys.stderr)
+    if not errors:
+        print(f"ok: {len(entries)} replacements resolve")
+    return 1 if errors else 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())
