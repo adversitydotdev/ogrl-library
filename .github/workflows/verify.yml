@@ -45,3 +45,52 @@ jobs:
         run: uv run --no-project --with pyyaml python scripts/check-replacements
       - name: Check OGRL to NIST family crosswalk (README)
         run: python3 scripts/crosswalk --check
+
+  # A library change can break integrations whose templates name its ids (RFC 0005 s8).
+  # Install every first-party integration from the registry, the version the registry
+  # would offer for this library, and enable each template against this tree, so a
+  # rename fails here (including on the release PR) rather than after it ships.
+  integrations:
+    name: First-party integrations install against this library
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@1.89.0  # Fathom builds ogrl-rs from git
+      - uses: astral-sh/setup-uv@v6
+        with:
+          enable-cache: true
+          cache-dependency-glob: .fathom/uv.lock
+      - uses: actions/checkout@v4
+        with:
+          repository: adversitydotdev/fathom
+          path: .fathom
+      - uses: actions/checkout@v4
+        with:
+          repository: adversitydotdev/fathom-integrations
+          path: .registry
+      - name: Download each offered release and check it installs
+        run: |
+          set -euo pipefail
+          mkdir -p dist
+          cd .fathom
+          uv run --locked --no-dev python - ../.registry ../library ../dist <<'PY'
+          import hashlib, pathlib, sys, urllib.request, yaml
+          from fathom.operations.sources import satisfies
+          registry, library, dist = map(pathlib.Path, sys.argv[1:])
+          version = str(yaml.safe_load((library / "bundle.yaml").read_text())["version"])
+          for index in sorted((registry / "index").glob("*.yaml")):
+              entry = yaml.safe_load(index.read_text())
+              offer = next((v for v in entry["versions"] if satisfies(version, v.get("library"))), None)
+              if offer is None:
+                  print(f"{entry['id']}: no release targets library {version}; skipped")
+                  continue
+              data = urllib.request.urlopen(offer["url"], timeout=60).read()
+              if hashlib.sha256(data).hexdigest() != offer["digest"]:
+                  sys.exit(f"{entry['id']} {offer['version']}: digest mismatch")
+              (dist / pathlib.Path(offer["url"]).name).write_bytes(data)
+              print(f"{entry['id']} {offer['version']} downloaded for library {version}")
+          PY
+          for file in ../dist/*.tar.gz; do
+            uv run --locked --no-dev python -m fathom.integrations.check "$file" --library ../library
+          done
+
