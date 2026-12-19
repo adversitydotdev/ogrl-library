@@ -40,5 +40,8 @@ jobs:
         run: ogrl fmt library --check
       - name: Print projection digest
         run: ogrl bundle digest library
+      - uses: astral-sh/setup-uv@v6
+      - name: Check replaced IDs (RFC 0001 §6.5)
+        run: uv run --no-project --with pyyaml python scripts/check-replacements
       - name: Check OGRL to NIST family crosswalk (README)
         run: python3 scripts/crosswalk --check

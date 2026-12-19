@@ -4,4 +4,2141 @@ spec_version: "0.2.0"
 created: "2026-10-22T11:30:00Z"
 modified: "2026-11-22T00:00:00Z"
 name: OGRL Control Library
+replacements:
+  - id: control--ogrl-au-01
+    replaced_by: control--ogrl-lm-01
+    since: "0.3.0"
+  - id: control--ogrl-au-02
+    replaced_by: control--ogrl-lm-02
+    since: "0.3.0"
+  - id: control--ogrl-ia-01
+    replaced_by: control--ogrl-ac-05
+    since: "0.3.0"
+  - id: control--ogrl-ia-02
+    replaced_by: control--ogrl-ac-06
+    since: "0.3.0"
+  - id: control--ogrl-ra-01
+    replaced_by: control--ogrl-vm-01
+    since: "0.3.0"
+  - id: control--ogrl-sc-01
+    replaced_by: control--ogrl-cr-01
+    since: "0.3.0"
+  - id: mapping--ogrl-ac-01-to-800-171-03-01-01
+    replaced_by: mapping--ogrl-ac-01_to_nist-sp-800-171-r3-03-01-01
+    since: "0.5.0"
+  - id: mapping--ogrl-ac-01-to-800-171r2-3-1-1
+    replaced_by: mapping--ogrl-ac-01_to_nist-sp-800-171-r2-3-1-1
+    since: "0.5.0"
+  - id: mapping--ogrl-ac-01-to-800-171r2-3-9-2
+    replaced_by: mapping--ogrl-ac-01_to_nist-sp-800-171-r2-3-9-2
+    since: "0.5.0"
+  - id: mapping--ogrl-ac-01-to-800-53-ac-2-e
+    replaced_by: mapping--ogrl-ac-01_to_nist-sp-800-53-r5-ac-2_part_e
+    since: "0.5.0"
+  - id: mapping--ogrl-ac-01-to-800-53-ac-2-h-2
+    replaced_by: mapping--ogrl-ac-01_to_nist-sp-800-53-r5-ac-2_part_h-2
+    since: "0.5.0"
+  - id: mapping--ogrl-ac-01-to-iso27001-a-5-16
+    replaced_by: mapping--ogrl-ac-01_to_iso-iec-27001-2022-a-5-16
+    since: "0.5.0"
+  - id: mapping--ogrl-ac-01-to-soc2-cc6-2
+    replaced_by: mapping--ogrl-ac-01_to_soc2-tsc-2017-cc6.2
+    since: "0.5.0"
+  - id: mapping--ogrl-ac-01-to-soc2-cc6-3
+    replaced_by: mapping--ogrl-ac-01_to_soc2-tsc-2017-cc6.3
+    since: "0.5.0"
+  - id: mapping--ogrl-ac-02-to-800-171-03-01-01
+    replaced_by: mapping--ogrl-ac-02_to_nist-sp-800-171-r3-03-01-01
+    since: "0.5.0"
+  - id: mapping--ogrl-ac-02-to-800-53-ac-2-j
+    replaced_by: mapping--ogrl-ac-02_to_nist-sp-800-53-r5-ac-2_part_j
+    since: "0.5.0"
+  - id: mapping--ogrl-ac-02-to-iso27001-a-5-18
+    replaced_by: mapping--ogrl-ac-02_to_iso-iec-27001-2022-a-5-18
+    since: "0.5.0"
+  - id: mapping--ogrl-ac-02-to-soc2-cc6-2
+    replaced_by: mapping--ogrl-ac-02_to_soc2-tsc-2017-cc6.2
+    since: "0.5.0"
+  - id: mapping--ogrl-ac-02-to-soc2-cc6-3
+    replaced_by: mapping--ogrl-ac-02_to_soc2-tsc-2017-cc6.3
+    since: "0.5.0"
+  - id: mapping--ogrl-ac-03-to-800-171-03-01-05
+    replaced_by: mapping--ogrl-ac-03_to_nist-sp-800-171-r3-03-01-05
+    since: "0.5.0"
+  - id: mapping--ogrl-ac-03-to-800-171r2-3-1-2
+    replaced_by: mapping--ogrl-ac-03_to_nist-sp-800-171-r2-3-1-2
+    since: "0.5.0"
+  - id: mapping--ogrl-ac-03-to-800-171r2-3-1-5
+    replaced_by: mapping--ogrl-ac-03_to_nist-sp-800-171-r2-3-1-5
+    since: "0.5.0"
+  - id: mapping--ogrl-ac-03-to-800-53-ac-3
+    replaced_by: mapping--ogrl-ac-03_to_nist-sp-800-53-r5-ac-3
+    since: "0.5.0"
+  - id: mapping--ogrl-ac-03-to-800-53-ac-6
+    replaced_by: mapping--ogrl-ac-03_to_nist-sp-800-53-r5-ac-6
+    since: "0.5.0"
+  - id: mapping--ogrl-ac-03-to-iso27001-a-5-15
+    replaced_by: mapping--ogrl-ac-03_to_iso-iec-27001-2022-a-5-15
+    since: "0.5.0"
+  - id: mapping--ogrl-ac-03-to-soc2-cc6-1
+    replaced_by: mapping--ogrl-ac-03_to_soc2-tsc-2017-cc6.1
+    since: "0.5.0"
+  - id: mapping--ogrl-ac-03-to-soc2-cc6-3
+    replaced_by: mapping--ogrl-ac-03_to_soc2-tsc-2017-cc6.3
+    since: "0.5.0"
+  - id: mapping--ogrl-ac-04-to-800-171r2-3-13-1
+    replaced_by: mapping--ogrl-ac-04_to_nist-sp-800-171-r2-3-13-1
+    since: "0.5.0"
+  - id: mapping--ogrl-ac-04-to-800-171r2-3-13-5
+    replaced_by: mapping--ogrl-ac-04_to_nist-sp-800-171-r2-3-13-5
+    since: "0.5.0"
+  - id: mapping--ogrl-ac-04-to-800-171r2-3-13-6
+    replaced_by: mapping--ogrl-ac-04_to_nist-sp-800-171-r2-3-13-6
+    since: "0.5.0"
+  - id: mapping--ogrl-ac-04-to-soc2-cc6-1
+    replaced_by: mapping--ogrl-ac-04_to_soc2-tsc-2017-cc6.1
+    since: "0.5.0"
+  - id: mapping--ogrl-ac-04-to-soc2-cc6-6
+    replaced_by: mapping--ogrl-ac-04_to_soc2-tsc-2017-cc6.6
+    since: "0.5.0"
+  - id: mapping--ogrl-ac-05-to-800-171-03-05-03
+    replaced_by: mapping--ogrl-ac-05_to_nist-sp-800-171-r3-03-05-03
+    since: "0.5.0"
+  - id: mapping--ogrl-ac-05-to-800-171r2-3-5-2
+    replaced_by: mapping--ogrl-ac-05_to_nist-sp-800-171-r2-3-5-2
+    since: "0.5.0"
+  - id: mapping--ogrl-ac-05-to-800-171r2-3-5-3
+    replaced_by: mapping--ogrl-ac-05_to_nist-sp-800-171-r2-3-5-3
+    since: "0.5.0"
+  - id: mapping--ogrl-ac-05-to-800-53-ia-2
+    replaced_by: mapping--ogrl-ac-05_to_nist-sp-800-53-r5-ia-2
+    since: "0.5.0"
+  - id: mapping--ogrl-ac-05-to-iso27001-a-8-5
+    replaced_by: mapping--ogrl-ac-05_to_iso-iec-27001-2022-a-8-5
+    since: "0.5.0"
+  - id: mapping--ogrl-ac-05-to-soc2-cc6-1
+    replaced_by: mapping--ogrl-ac-05_to_soc2-tsc-2017-cc6.1
+    since: "0.5.0"
+  - id: mapping--ogrl-ac-06-to-800-171r2-3-5-9
+    replaced_by: mapping--ogrl-ac-06_to_nist-sp-800-171-r2-3-5-9
+    since: "0.5.0"
+  - id: mapping--ogrl-ac-06-to-800-53-ia-5-f
+    replaced_by: mapping--ogrl-ac-06_to_nist-sp-800-53-r5-ia-5_part_f
+    since: "0.5.0"
+  - id: mapping--ogrl-ac-06-to-iso27001-a-5-17
+    replaced_by: mapping--ogrl-ac-06_to_iso-iec-27001-2022-a-5-17
+    since: "0.5.0"
+  - id: mapping--ogrl-ac-06-to-soc2-cc6-1
+    replaced_by: mapping--ogrl-ac-06_to_soc2-tsc-2017-cc6.1
+    since: "0.5.0"
+  - id: mapping--ogrl-ac-07-to-800-171r2-3-1-15
+    replaced_by: mapping--ogrl-ac-07_to_nist-sp-800-171-r2-3-1-15
+    since: "0.5.0"
+  - id: mapping--ogrl-ac-07-to-800-171r2-3-1-5
+    replaced_by: mapping--ogrl-ac-07_to_nist-sp-800-171-r2-3-1-5
+    since: "0.5.0"
+  - id: mapping--ogrl-ac-07-to-800-171r2-3-1-6
+    replaced_by: mapping--ogrl-ac-07_to_nist-sp-800-171-r2-3-1-6
+    since: "0.5.0"
+  - id: mapping--ogrl-ac-07-to-800-171r2-3-1-7
+    replaced_by: mapping--ogrl-ac-07_to_nist-sp-800-171-r2-3-1-7
+    since: "0.5.0"
+  - id: mapping--ogrl-ac-07-to-800-53-ac-2-7
+    replaced_by: mapping--ogrl-ac-07_to_nist-sp-800-53-r5-ac-2-7
+    since: "0.5.0"
+  - id: mapping--ogrl-ac-07-to-800-53-ac-6-1
+    replaced_by: mapping--ogrl-ac-07_to_nist-sp-800-53-r5-ac-6-1
+    since: "0.5.0"
+  - id: mapping--ogrl-ac-07-to-800-53-ac-6-2
+    replaced_by: mapping--ogrl-ac-07_to_nist-sp-800-53-r5-ac-6-2
+    since: "0.5.0"
+  - id: mapping--ogrl-ac-07-to-800-53-ac-6-5
+    replaced_by: mapping--ogrl-ac-07_to_nist-sp-800-53-r5-ac-6-5
+    since: "0.5.0"
+  - id: mapping--ogrl-ac-07-to-800-53-ac-6-7
+    replaced_by: mapping--ogrl-ac-07_to_nist-sp-800-53-r5-ac-6-7
+    since: "0.5.0"
+  - id: mapping--ogrl-ac-07-to-soc2-cc6-1
+    replaced_by: mapping--ogrl-ac-07_to_soc2-tsc-2017-cc6.1
+    since: "0.5.0"
+  - id: mapping--ogrl-ac-07-to-soc2-cc6-3
+    replaced_by: mapping--ogrl-ac-07_to_soc2-tsc-2017-cc6.3
+    since: "0.5.0"
+  - id: mapping--ogrl-ac-08-to-800-171r2-3-1-4
+    replaced_by: mapping--ogrl-ac-08_to_nist-sp-800-171-r2-3-1-4
+    since: "0.5.0"
+  - id: mapping--ogrl-ac-08-to-800-53-ac-5
+    replaced_by: mapping--ogrl-ac-08_to_nist-sp-800-53-r5-ac-5
+    since: "0.5.0"
+  - id: mapping--ogrl-ac-08-to-soc2-cc5-1
+    replaced_by: mapping--ogrl-ac-08_to_soc2-tsc-2017-cc5.1
+    since: "0.5.0"
+  - id: mapping--ogrl-ac-08-to-soc2-cc6-3
+    replaced_by: mapping--ogrl-ac-08_to_soc2-tsc-2017-cc6.3
+    since: "0.5.0"
+  - id: mapping--ogrl-ac-09-to-800-171r2-3-5-6
+    replaced_by: mapping--ogrl-ac-09_to_nist-sp-800-171-r2-3-5-6
+    since: "0.5.0"
+  - id: mapping--ogrl-ac-09-to-800-53-ac-2-2
+    replaced_by: mapping--ogrl-ac-09_to_nist-sp-800-53-r5-ac-2-2
+    since: "0.5.0"
+  - id: mapping--ogrl-ac-09-to-800-53-ac-2-3
+    replaced_by: mapping--ogrl-ac-09_to_nist-sp-800-53-r5-ac-2-3
+    since: "0.5.0"
+  - id: mapping--ogrl-ac-09-to-soc2-cc6-2
+    replaced_by: mapping--ogrl-ac-09_to_soc2-tsc-2017-cc6.2
+    since: "0.5.0"
+  - id: mapping--ogrl-ac-10-to-800-171r2-3-1-10
+    replaced_by: mapping--ogrl-ac-10_to_nist-sp-800-171-r2-3-1-10
+    since: "0.5.0"
+  - id: mapping--ogrl-ac-10-to-800-171r2-3-1-11
+    replaced_by: mapping--ogrl-ac-10_to_nist-sp-800-171-r2-3-1-11
+    since: "0.5.0"
+  - id: mapping--ogrl-ac-10-to-800-171r2-3-13-9
+    replaced_by: mapping--ogrl-ac-10_to_nist-sp-800-171-r2-3-13-9
+    since: "0.5.0"
+  - id: mapping--ogrl-ac-10-to-800-53-ac-11
+    replaced_by: mapping--ogrl-ac-10_to_nist-sp-800-53-r5-ac-11
+    since: "0.5.0"
+  - id: mapping--ogrl-ac-10-to-800-53-ac-12
+    replaced_by: mapping--ogrl-ac-10_to_nist-sp-800-53-r5-ac-12
+    since: "0.5.0"
+  - id: mapping--ogrl-ac-10-to-soc2-cc6-1
+    replaced_by: mapping--ogrl-ac-10_to_soc2-tsc-2017-cc6.1
+    since: "0.5.0"
+  - id: mapping--ogrl-ac-11-to-800-171r2-3-1-12
+    replaced_by: mapping--ogrl-ac-11_to_nist-sp-800-171-r2-3-1-12
+    since: "0.5.0"
+  - id: mapping--ogrl-ac-11-to-800-171r2-3-1-13
+    replaced_by: mapping--ogrl-ac-11_to_nist-sp-800-171-r2-3-1-13
+    since: "0.5.0"
+  - id: mapping--ogrl-ac-11-to-800-171r2-3-1-14
+    replaced_by: mapping--ogrl-ac-11_to_nist-sp-800-171-r2-3-1-14
+    since: "0.5.0"
+  - id: mapping--ogrl-ac-11-to-800-171r2-3-1-15
+    replaced_by: mapping--ogrl-ac-11_to_nist-sp-800-171-r2-3-1-15
+    since: "0.5.0"
+  - id: mapping--ogrl-ac-11-to-800-53-ac-17
+    replaced_by: mapping--ogrl-ac-11_to_nist-sp-800-53-r5-ac-17
+    since: "0.5.0"
+  - id: mapping--ogrl-ac-11-to-soc2-cc6-1
+    replaced_by: mapping--ogrl-ac-11_to_soc2-tsc-2017-cc6.1
+    since: "0.5.0"
+  - id: mapping--ogrl-ac-11-to-soc2-cc6-6
+    replaced_by: mapping--ogrl-ac-11_to_soc2-tsc-2017-cc6.6
+    since: "0.5.0"
+  - id: mapping--ogrl-ac-12-to-800-171r2-3-1-3
+    replaced_by: mapping--ogrl-ac-12_to_nist-sp-800-171-r2-3-1-3
+    since: "0.5.0"
+  - id: mapping--ogrl-ac-12-to-800-171r2-3-13-4
+    replaced_by: mapping--ogrl-ac-12_to_nist-sp-800-171-r2-3-13-4
+    since: "0.5.0"
+  - id: mapping--ogrl-ac-12-to-800-53-ac-4
+    replaced_by: mapping--ogrl-ac-12_to_nist-sp-800-53-r5-ac-4
+    since: "0.5.0"
+  - id: mapping--ogrl-ac-12-to-soc2-c1-1
+    replaced_by: mapping--ogrl-ac-12_to_soc2-tsc-2017-c1.1
+    since: "0.5.0"
+  - id: mapping--ogrl-ac-12-to-soc2-cc6-1
+    replaced_by: mapping--ogrl-ac-12_to_soc2-tsc-2017-cc6.1
+    since: "0.5.0"
+  - id: mapping--ogrl-ac-13-to-800-171r2-3-1-1
+    replaced_by: mapping--ogrl-ac-13_to_nist-sp-800-171-r2-3-1-1
+    since: "0.5.0"
+  - id: mapping--ogrl-ac-13-to-800-171r2-3-3-2
+    replaced_by: mapping--ogrl-ac-13_to_nist-sp-800-171-r2-3-3-2
+    since: "0.5.0"
+  - id: mapping--ogrl-ac-13-to-800-171r2-3-5-1
+    replaced_by: mapping--ogrl-ac-13_to_nist-sp-800-171-r2-3-5-1
+    since: "0.5.0"
+  - id: mapping--ogrl-ac-13-to-800-171r2-3-5-2
+    replaced_by: mapping--ogrl-ac-13_to_nist-sp-800-171-r2-3-5-2
+    since: "0.5.0"
+  - id: mapping--ogrl-ac-13-to-800-171r2-3-5-5
+    replaced_by: mapping--ogrl-ac-13_to_nist-sp-800-171-r2-3-5-5
+    since: "0.5.0"
+  - id: mapping--ogrl-ac-13-to-800-53-ia-2
+    replaced_by: mapping--ogrl-ac-13_to_nist-sp-800-53-r5-ia-2
+    since: "0.5.0"
+  - id: mapping--ogrl-ac-13-to-800-53-ia-4-b
+    replaced_by: mapping--ogrl-ac-13_to_nist-sp-800-53-r5-ia-4_part_b
+    since: "0.5.0"
+  - id: mapping--ogrl-ac-13-to-800-53-ia-4-c
+    replaced_by: mapping--ogrl-ac-13_to_nist-sp-800-53-r5-ia-4_part_c
+    since: "0.5.0"
+  - id: mapping--ogrl-ac-13-to-800-53-ia-4-d
+    replaced_by: mapping--ogrl-ac-13_to_nist-sp-800-53-r5-ia-4_part_d
+    since: "0.5.0"
+  - id: mapping--ogrl-ac-13-to-soc2-cc6-1
+    replaced_by: mapping--ogrl-ac-13_to_soc2-tsc-2017-cc6.1
+    since: "0.5.0"
+  - id: mapping--ogrl-ac-13-to-soc2-cc6-2
+    replaced_by: mapping--ogrl-ac-13_to_soc2-tsc-2017-cc6.2
+    since: "0.5.0"
+  - id: mapping--ogrl-ac-14-to-800-171r2-3-1-8
+    replaced_by: mapping--ogrl-ac-14_to_nist-sp-800-171-r2-3-1-8
+    since: "0.5.0"
+  - id: mapping--ogrl-ac-14-to-800-171r2-3-5-10
+    replaced_by: mapping--ogrl-ac-14_to_nist-sp-800-171-r2-3-5-10
+    since: "0.5.0"
+  - id: mapping--ogrl-ac-14-to-800-171r2-3-5-7
+    replaced_by: mapping--ogrl-ac-14_to_nist-sp-800-171-r2-3-5-7
+    since: "0.5.0"
+  - id: mapping--ogrl-ac-14-to-800-171r2-3-5-8
+    replaced_by: mapping--ogrl-ac-14_to_nist-sp-800-171-r2-3-5-8
+    since: "0.5.0"
+  - id: mapping--ogrl-ac-14-to-800-171r2-3-5-9
+    replaced_by: mapping--ogrl-ac-14_to_nist-sp-800-171-r2-3-5-9
+    since: "0.5.0"
+  - id: mapping--ogrl-ac-14-to-800-53-ac-7
+    replaced_by: mapping--ogrl-ac-14_to_nist-sp-800-53-r5-ac-7
+    since: "0.5.0"
+  - id: mapping--ogrl-ac-14-to-800-53-ia-5-1
+    replaced_by: mapping--ogrl-ac-14_to_nist-sp-800-53-r5-ia-5-1
+    since: "0.5.0"
+  - id: mapping--ogrl-ac-14-to-soc2-cc6-1
+    replaced_by: mapping--ogrl-ac-14_to_soc2-tsc-2017-cc6.1
+    since: "0.5.0"
+  - id: mapping--ogrl-ac-15-to-800-53-ia-8
+    replaced_by: mapping--ogrl-ac-15_to_nist-sp-800-53-r5-ia-8
+    since: "0.5.0"
+  - id: mapping--ogrl-ac-15-to-soc2-cc6-1
+    replaced_by: mapping--ogrl-ac-15_to_soc2-tsc-2017-cc6.1
+    since: "0.5.0"
+  - id: mapping--ogrl-ac-16-to-800-171r2-3-1-9
+    replaced_by: mapping--ogrl-ac-16_to_nist-sp-800-171-r2-3-1-9
+    since: "0.5.0"
+  - id: mapping--ogrl-ac-16-to-800-53-ac-8-a
+    replaced_by: mapping--ogrl-ac-16_to_nist-sp-800-53-r5-ac-8_part_a
+    since: "0.5.0"
+  - id: mapping--ogrl-ac-16-to-800-53-ac-8-b
+    replaced_by: mapping--ogrl-ac-16_to_nist-sp-800-53-r5-ac-8_part_b
+    since: "0.5.0"
+  - id: mapping--ogrl-ac-17-to-800-171r2-3-1-16
+    replaced_by: mapping--ogrl-ac-17_to_nist-sp-800-171-r2-3-1-16
+    since: "0.5.0"
+  - id: mapping--ogrl-ac-17-to-800-171r2-3-1-17
+    replaced_by: mapping--ogrl-ac-17_to_nist-sp-800-171-r2-3-1-17
+    since: "0.5.0"
+  - id: mapping--ogrl-ac-17-to-800-53-ac-18-1
+    replaced_by: mapping--ogrl-ac-17_to_nist-sp-800-53-r5-ac-18-1
+    since: "0.5.0"
+  - id: mapping--ogrl-ac-17-to-800-53-ac-18-a
+    replaced_by: mapping--ogrl-ac-17_to_nist-sp-800-53-r5-ac-18_part_a
+    since: "0.5.0"
+  - id: mapping--ogrl-ac-17-to-800-53-ac-18-b
+    replaced_by: mapping--ogrl-ac-17_to_nist-sp-800-53-r5-ac-18_part_b
+    since: "0.5.0"
+  - id: mapping--ogrl-ac-18-to-800-171r2-3-1-20
+    replaced_by: mapping--ogrl-ac-18_to_nist-sp-800-171-r2-3-1-20
+    since: "0.5.0"
+  - id: mapping--ogrl-ac-18-to-800-53-ac-20-1
+    replaced_by: mapping--ogrl-ac-18_to_nist-sp-800-53-r5-ac-20-1
+    since: "0.5.0"
+  - id: mapping--ogrl-ac-18-to-800-53-ac-20-a
+    replaced_by: mapping--ogrl-ac-18_to_nist-sp-800-53-r5-ac-20_part_a
+    since: "0.5.0"
+  - id: mapping--ogrl-ac-18-to-800-53-ac-20-b
+    replaced_by: mapping--ogrl-ac-18_to_nist-sp-800-53-r5-ac-20_part_b
+    since: "0.5.0"
+  - id: mapping--ogrl-ac-19-to-800-171r2-3-1-22
+    replaced_by: mapping--ogrl-ac-19_to_nist-sp-800-171-r2-3-1-22
+    since: "0.5.0"
+  - id: mapping--ogrl-ac-19-to-800-53-ac-22-a
+    replaced_by: mapping--ogrl-ac-19_to_nist-sp-800-53-r5-ac-22_part_a
+    since: "0.5.0"
+  - id: mapping--ogrl-ac-19-to-800-53-ac-22-b
+    replaced_by: mapping--ogrl-ac-19_to_nist-sp-800-53-r5-ac-22_part_b
+    since: "0.5.0"
+  - id: mapping--ogrl-ac-19-to-800-53-ac-22-c
+    replaced_by: mapping--ogrl-ac-19_to_nist-sp-800-53-r5-ac-22_part_c
+    since: "0.5.0"
+  - id: mapping--ogrl-ac-19-to-800-53-ac-22-d
+    replaced_by: mapping--ogrl-ac-19_to_nist-sp-800-53-r5-ac-22_part_d
+    since: "0.5.0"
+  - id: mapping--ogrl-ac-20-to-800-171r2-3-5-11
+    replaced_by: mapping--ogrl-ac-20_to_nist-sp-800-171-r2-3-5-11
+    since: "0.5.0"
+  - id: mapping--ogrl-ac-20-to-800-171r2-3-5-4
+    replaced_by: mapping--ogrl-ac-20_to_nist-sp-800-171-r2-3-5-4
+    since: "0.5.0"
+  - id: mapping--ogrl-ac-20-to-800-53-ia-2-8
+    replaced_by: mapping--ogrl-ac-20_to_nist-sp-800-53-r5-ia-2-8
+    since: "0.5.0"
+  - id: mapping--ogrl-ac-20-to-800-53-ia-6
+    replaced_by: mapping--ogrl-ac-20_to_nist-sp-800-53-r5-ia-6
+    since: "0.5.0"
+  - id: mapping--ogrl-ac-21-to-800-171r2-3-13-3
+    replaced_by: mapping--ogrl-ac-21_to_nist-sp-800-171-r2-3-13-3
+    since: "0.5.0"
+  - id: mapping--ogrl-ac-21-to-800-53-sc-2
+    replaced_by: mapping--ogrl-ac-21_to_nist-sp-800-53-r5-sc-2
+    since: "0.5.0"
+  - id: mapping--ogrl-ac-22-to-800-171r2-3-13-7
+    replaced_by: mapping--ogrl-ac-22_to_nist-sp-800-171-r2-3-13-7
+    since: "0.5.0"
+  - id: mapping--ogrl-ac-22-to-800-53-sc-7-7
+    replaced_by: mapping--ogrl-ac-22_to_nist-sp-800-53-r5-sc-7-7
+    since: "0.5.0"
+  - id: mapping--ogrl-am-01-to-800-171r2-3-4-1
+    replaced_by: mapping--ogrl-am-01_to_nist-sp-800-171-r2-3-4-1
+    since: "0.5.0"
+  - id: mapping--ogrl-am-01-to-800-53-cm-8
+    replaced_by: mapping--ogrl-am-01_to_nist-sp-800-53-r5-cm-8
+    since: "0.5.0"
+  - id: mapping--ogrl-am-01-to-soc2-cc3-2
+    replaced_by: mapping--ogrl-am-01_to_soc2-tsc-2017-cc3.2
+    since: "0.5.0"
+  - id: mapping--ogrl-am-01-to-soc2-cc6-1
+    replaced_by: mapping--ogrl-am-01_to_soc2-tsc-2017-cc6.1
+    since: "0.5.0"
+  - id: mapping--ogrl-am-02-to-800-53-ra-2
+    replaced_by: mapping--ogrl-am-02_to_nist-sp-800-53-r5-ra-2
+    since: "0.5.0"
+  - id: mapping--ogrl-am-02-to-soc2-c1-1
+    replaced_by: mapping--ogrl-am-02_to_soc2-tsc-2017-c1.1
+    since: "0.5.0"
+  - id: mapping--ogrl-am-02-to-soc2-cc6-1
+    replaced_by: mapping--ogrl-am-02_to_soc2-tsc-2017-cc6.1
+    since: "0.5.0"
+  - id: mapping--ogrl-au-01-to-800-171-03-03-01
+    replaced_by: mapping--ogrl-lm-01_to_nist-sp-800-171-r3-03-03-01
+    since: "0.3.0"
+  - id: mapping--ogrl-au-01-to-800-53-au-11
+    replaced_by: mapping--ogrl-lm-01_to_nist-sp-800-53-r5-au-11
+    since: "0.3.0"
+  - id: mapping--ogrl-au-01-to-800-53-au-2-a
+    replaced_by: mapping--ogrl-lm-01_to_nist-sp-800-53-r5-au-2_part_a
+    since: "0.3.0"
+  - id: mapping--ogrl-au-01-to-800-53-au-2-e
+    replaced_by: mapping--ogrl-lm-01_to_nist-sp-800-53-r5-au-2_part_e
+    since: "0.3.0"
+  - id: mapping--ogrl-au-01-to-iso27001-a-8-15
+    replaced_by: mapping--ogrl-lm-01_to_iso-iec-27001-2022-a-8-15
+    since: "0.3.0"
+  - id: mapping--ogrl-au-01-to-soc2-cc7-2
+    replaced_by: mapping--ogrl-lm-01_to_soc2-tsc-2017-cc7.2
+    since: "0.3.0"
+  - id: mapping--ogrl-au-02-to-800-53-si-4-a-1
+    replaced_by: mapping--ogrl-lm-02_to_nist-sp-800-53-r5-si-4_part_a-1
+    since: "0.3.0"
+  - id: mapping--ogrl-au-02-to-800-53-si-4-b
+    replaced_by: mapping--ogrl-lm-02_to_nist-sp-800-53-r5-si-4_part_b
+    since: "0.3.0"
+  - id: mapping--ogrl-au-02-to-800-53-si-4-g
+    replaced_by: mapping--ogrl-lm-02_to_nist-sp-800-53-r5-si-4_part_g
+    since: "0.3.0"
+  - id: mapping--ogrl-au-02-to-soc2-cc7-2
+    replaced_by: mapping--ogrl-lm-02_to_soc2-tsc-2017-cc7.2
+    since: "0.3.0"
+  - id: mapping--ogrl-bc-01-to-800-53-cp-2-a
+    replaced_by: mapping--ogrl-bc-01_to_nist-sp-800-53-r5-cp-2_part_a
+    since: "0.5.0"
+  - id: mapping--ogrl-bc-01-to-800-53-cp-2-d
+    replaced_by: mapping--ogrl-bc-01_to_nist-sp-800-53-r5-cp-2_part_d
+    since: "0.5.0"
+  - id: mapping--ogrl-bc-01-to-800-53-cp-2-e
+    replaced_by: mapping--ogrl-bc-01_to_nist-sp-800-53-r5-cp-2_part_e
+    since: "0.5.0"
+  - id: mapping--ogrl-bc-01-to-800-53-cp-2-f
+    replaced_by: mapping--ogrl-bc-01_to_nist-sp-800-53-r5-cp-2_part_f
+    since: "0.5.0"
+  - id: mapping--ogrl-bc-01-to-soc2-a1-2
+    replaced_by: mapping--ogrl-bc-01_to_soc2-tsc-2017-a1.2
+    since: "0.5.0"
+  - id: mapping--ogrl-bc-01-to-soc2-cc7-5
+    replaced_by: mapping--ogrl-bc-01_to_soc2-tsc-2017-cc7.5
+    since: "0.5.0"
+  - id: mapping--ogrl-bc-01-to-soc2-cc9-1
+    replaced_by: mapping--ogrl-bc-01_to_soc2-tsc-2017-cc9.1
+    since: "0.5.0"
+  - id: mapping--ogrl-bc-02-to-800-53-cp-4
+    replaced_by: mapping--ogrl-bc-02_to_nist-sp-800-53-r5-cp-4
+    since: "0.5.0"
+  - id: mapping--ogrl-bc-02-to-soc2-a1-3
+    replaced_by: mapping--ogrl-bc-02_to_soc2-tsc-2017-a1.3
+    since: "0.5.0"
+  - id: mapping--ogrl-bc-03-to-800-171r2-3-8-9
+    replaced_by: mapping--ogrl-bc-03_to_nist-sp-800-171-r2-3-8-9
+    since: "0.5.0"
+  - id: mapping--ogrl-bc-03-to-800-53-cp-9-a
+    replaced_by: mapping--ogrl-bc-03_to_nist-sp-800-53-r5-cp-9_part_a
+    since: "0.5.0"
+  - id: mapping--ogrl-bc-03-to-800-53-cp-9-b
+    replaced_by: mapping--ogrl-bc-03_to_nist-sp-800-53-r5-cp-9_part_b
+    since: "0.5.0"
+  - id: mapping--ogrl-bc-03-to-800-53-cp-9-d
+    replaced_by: mapping--ogrl-bc-03_to_nist-sp-800-53-r5-cp-9_part_d
+    since: "0.5.0"
+  - id: mapping--ogrl-bc-03-to-soc2-a1-2
+    replaced_by: mapping--ogrl-bc-03_to_soc2-tsc-2017-a1.2
+    since: "0.5.0"
+  - id: mapping--ogrl-bc-03-to-soc2-cc7-5
+    replaced_by: mapping--ogrl-bc-03_to_soc2-tsc-2017-cc7.5
+    since: "0.5.0"
+  - id: mapping--ogrl-bc-04-to-800-53-cp-9-1
+    replaced_by: mapping--ogrl-bc-04_to_nist-sp-800-53-r5-cp-9-1
+    since: "0.5.0"
+  - id: mapping--ogrl-bc-04-to-soc2-a1-2
+    replaced_by: mapping--ogrl-bc-04_to_soc2-tsc-2017-a1.2
+    since: "0.5.0"
+  - id: mapping--ogrl-bc-04-to-soc2-a1-3
+    replaced_by: mapping--ogrl-bc-04_to_soc2-tsc-2017-a1.3
+    since: "0.5.0"
+  - id: mapping--ogrl-bc-05-to-800-53-cp-6
+    replaced_by: mapping--ogrl-bc-05_to_nist-sp-800-53-r5-cp-6
+    since: "0.5.0"
+  - id: mapping--ogrl-bc-05-to-800-53-cp-7-a
+    replaced_by: mapping--ogrl-bc-05_to_nist-sp-800-53-r5-cp-7_part_a
+    since: "0.5.0"
+  - id: mapping--ogrl-bc-05-to-800-53-cp-7-c
+    replaced_by: mapping--ogrl-bc-05_to_nist-sp-800-53-r5-cp-7_part_c
+    since: "0.5.0"
+  - id: mapping--ogrl-bc-05-to-soc2-a1-2
+    replaced_by: mapping--ogrl-bc-05_to_soc2-tsc-2017-a1.2
+    since: "0.5.0"
+  - id: mapping--ogrl-bc-06-to-800-53-cp-10
+    replaced_by: mapping--ogrl-bc-06_to_nist-sp-800-53-r5-cp-10
+    since: "0.5.0"
+  - id: mapping--ogrl-bc-06-to-soc2-a1-2
+    replaced_by: mapping--ogrl-bc-06_to_soc2-tsc-2017-a1.2
+    since: "0.5.0"
+  - id: mapping--ogrl-bc-06-to-soc2-cc7-5
+    replaced_by: mapping--ogrl-bc-06_to_soc2-tsc-2017-cc7.5
+    since: "0.5.0"
+  - id: mapping--ogrl-bc-07-to-800-53-cp-2-8
+    replaced_by: mapping--ogrl-bc-07_to_nist-sp-800-53-r5-cp-2-8
+    since: "0.5.0"
+  - id: mapping--ogrl-bc-07-to-800-53-ra-9
+    replaced_by: mapping--ogrl-bc-07_to_nist-sp-800-53-r5-ra-9
+    since: "0.5.0"
+  - id: mapping--ogrl-bc-07-to-soc2-a1-2
+    replaced_by: mapping--ogrl-bc-07_to_soc2-tsc-2017-a1.2
+    since: "0.5.0"
+  - id: mapping--ogrl-bc-07-to-soc2-cc9-1
+    replaced_by: mapping--ogrl-bc-07_to_soc2-tsc-2017-cc9.1
+    since: "0.5.0"
+  - id: mapping--ogrl-bc-08-to-800-53-cp-2-2
+    replaced_by: mapping--ogrl-bc-08_to_nist-sp-800-53-r5-cp-2-2
+    since: "0.5.0"
+  - id: mapping--ogrl-bc-08-to-soc2-a1-1
+    replaced_by: mapping--ogrl-bc-08_to_soc2-tsc-2017-a1.1
+    since: "0.5.0"
+  - id: mapping--ogrl-bc-09-to-800-53-sc-5
+    replaced_by: mapping--ogrl-bc-09_to_nist-sp-800-53-r5-sc-5
+    since: "0.5.0"
+  - id: mapping--ogrl-bc-09-to-soc2-a1-1
+    replaced_by: mapping--ogrl-bc-09_to_soc2-tsc-2017-a1.1
+    since: "0.5.0"
+  - id: mapping--ogrl-bc-09-to-soc2-cc6-6
+    replaced_by: mapping--ogrl-bc-09_to_soc2-tsc-2017-cc6.6
+    since: "0.5.0"
+  - id: mapping--ogrl-cm-01-to-800-171-03-04-03
+    replaced_by: mapping--ogrl-cm-01_to_nist-sp-800-171-r3-03-04-03
+    since: "0.5.0"
+  - id: mapping--ogrl-cm-01-to-800-171r2-3-4-3
+    replaced_by: mapping--ogrl-cm-01_to_nist-sp-800-171-r2-3-4-3
+    since: "0.5.0"
+  - id: mapping--ogrl-cm-01-to-800-53-cm-3-e
+    replaced_by: mapping--ogrl-cm-01_to_nist-sp-800-53-r5-cm-3_part_e
+    since: "0.5.0"
+  - id: mapping--ogrl-cm-01-to-800-53-cm-3-g
+    replaced_by: mapping--ogrl-cm-01_to_nist-sp-800-53-r5-cm-3_part_g
+    since: "0.5.0"
+  - id: mapping--ogrl-cm-01-to-iso27001-a-8-32
+    replaced_by: mapping--ogrl-cm-01_to_iso-iec-27001-2022-a-8-32
+    since: "0.5.0"
+  - id: mapping--ogrl-cm-01-to-soc2-cc8-1
+    replaced_by: mapping--ogrl-cm-01_to_soc2-tsc-2017-cc8.1
+    since: "0.5.0"
+  - id: mapping--ogrl-cm-02-to-800-171r2-3-4-1
+    replaced_by: mapping--ogrl-cm-02_to_nist-sp-800-171-r2-3-4-1
+    since: "0.5.0"
+  - id: mapping--ogrl-cm-02-to-800-171r2-3-4-2
+    replaced_by: mapping--ogrl-cm-02_to_nist-sp-800-171-r2-3-4-2
+    since: "0.5.0"
+  - id: mapping--ogrl-cm-02-to-800-53-cm-2-a
+    replaced_by: mapping--ogrl-cm-02_to_nist-sp-800-53-r5-cm-2_part_a
+    since: "0.5.0"
+  - id: mapping--ogrl-cm-02-to-800-53-cm-2-b-1
+    replaced_by: mapping--ogrl-cm-02_to_nist-sp-800-53-r5-cm-2_part_b-1
+    since: "0.5.0"
+  - id: mapping--ogrl-cm-02-to-800-53-cm-2-b-3
+    replaced_by: mapping--ogrl-cm-02_to_nist-sp-800-53-r5-cm-2_part_b-3
+    since: "0.5.0"
+  - id: mapping--ogrl-cm-02-to-800-53-cm-6-a
+    replaced_by: mapping--ogrl-cm-02_to_nist-sp-800-53-r5-cm-6_part_a
+    since: "0.5.0"
+  - id: mapping--ogrl-cm-02-to-800-53-cm-6-b
+    replaced_by: mapping--ogrl-cm-02_to_nist-sp-800-53-r5-cm-6_part_b
+    since: "0.5.0"
+  - id: mapping--ogrl-cm-02-to-800-53-cm-6-c
+    replaced_by: mapping--ogrl-cm-02_to_nist-sp-800-53-r5-cm-6_part_c
+    since: "0.5.0"
+  - id: mapping--ogrl-cm-02-to-soc2-cc5-2
+    replaced_by: mapping--ogrl-cm-02_to_soc2-tsc-2017-cc5.2
+    since: "0.5.0"
+  - id: mapping--ogrl-cm-02-to-soc2-cc7-1
+    replaced_by: mapping--ogrl-cm-02_to_soc2-tsc-2017-cc7.1
+    since: "0.5.0"
+  - id: mapping--ogrl-cm-03-to-800-171r2-3-4-2
+    replaced_by: mapping--ogrl-cm-03_to_nist-sp-800-171-r2-3-4-2
+    since: "0.5.0"
+  - id: mapping--ogrl-cm-03-to-800-53-cm-2-2
+    replaced_by: mapping--ogrl-cm-03_to_nist-sp-800-53-r5-cm-2-2
+    since: "0.5.0"
+  - id: mapping--ogrl-cm-03-to-800-53-cm-6-1
+    replaced_by: mapping--ogrl-cm-03_to_nist-sp-800-53-r5-cm-6-1
+    since: "0.5.0"
+  - id: mapping--ogrl-cm-03-to-800-53-cm-6-d
+    replaced_by: mapping--ogrl-cm-03_to_nist-sp-800-53-r5-cm-6_part_d
+    since: "0.5.0"
+  - id: mapping--ogrl-cm-03-to-soc2-cc7-1
+    replaced_by: mapping--ogrl-cm-03_to_soc2-tsc-2017-cc7.1
+    since: "0.5.0"
+  - id: mapping--ogrl-cm-03-to-soc2-cc8-1
+    replaced_by: mapping--ogrl-cm-03_to_soc2-tsc-2017-cc8.1
+    since: "0.5.0"
+  - id: mapping--ogrl-cm-04-to-800-171r2-3-4-4
+    replaced_by: mapping--ogrl-cm-04_to_nist-sp-800-171-r2-3-4-4
+    since: "0.5.0"
+  - id: mapping--ogrl-cm-04-to-800-53-cm-4
+    replaced_by: mapping--ogrl-cm-04_to_nist-sp-800-53-r5-cm-4
+    since: "0.5.0"
+  - id: mapping--ogrl-cm-04-to-soc2-cc3-4
+    replaced_by: mapping--ogrl-cm-04_to_soc2-tsc-2017-cc3.4
+    since: "0.5.0"
+  - id: mapping--ogrl-cm-04-to-soc2-cc8-1
+    replaced_by: mapping--ogrl-cm-04_to_soc2-tsc-2017-cc8.1
+    since: "0.5.0"
+  - id: mapping--ogrl-cm-05-to-800-171r2-3-4-5
+    replaced_by: mapping--ogrl-cm-05_to_nist-sp-800-171-r2-3-4-5
+    since: "0.5.0"
+  - id: mapping--ogrl-cm-05-to-800-53-cm-5
+    replaced_by: mapping--ogrl-cm-05_to_nist-sp-800-53-r5-cm-5
+    since: "0.5.0"
+  - id: mapping--ogrl-cm-05-to-soc2-cc6-1
+    replaced_by: mapping--ogrl-cm-05_to_soc2-tsc-2017-cc6.1
+    since: "0.5.0"
+  - id: mapping--ogrl-cm-05-to-soc2-cc8-1
+    replaced_by: mapping--ogrl-cm-05_to_soc2-tsc-2017-cc8.1
+    since: "0.5.0"
+  - id: mapping--ogrl-cm-06-to-800-53-cm-3-b
+    replaced_by: mapping--ogrl-cm-06_to_nist-sp-800-53-r5-cm-3_part_b
+    since: "0.5.0"
+  - id: mapping--ogrl-cm-06-to-800-53-cm-3-c
+    replaced_by: mapping--ogrl-cm-06_to_nist-sp-800-53-r5-cm-3_part_c
+    since: "0.5.0"
+  - id: mapping--ogrl-cm-06-to-soc2-cc8-1
+    replaced_by: mapping--ogrl-cm-06_to_soc2-tsc-2017-cc8.1
+    since: "0.5.0"
+  - id: mapping--ogrl-cm-07-to-800-53-cm-3-2
+    replaced_by: mapping--ogrl-cm-07_to_nist-sp-800-53-r5-cm-3-2
+    since: "0.5.0"
+  - id: mapping--ogrl-cm-07-to-800-53-cm-4-1
+    replaced_by: mapping--ogrl-cm-07_to_nist-sp-800-53-r5-cm-4-1
+    since: "0.5.0"
+  - id: mapping--ogrl-cm-07-to-soc2-cc8-1
+    replaced_by: mapping--ogrl-cm-07_to_soc2-tsc-2017-cc8.1
+    since: "0.5.0"
+  - id: mapping--ogrl-cm-08-to-800-171r2-3-4-6
+    replaced_by: mapping--ogrl-cm-08_to_nist-sp-800-171-r2-3-4-6
+    since: "0.5.0"
+  - id: mapping--ogrl-cm-08-to-800-171r2-3-4-7
+    replaced_by: mapping--ogrl-cm-08_to_nist-sp-800-171-r2-3-4-7
+    since: "0.5.0"
+  - id: mapping--ogrl-cm-08-to-800-171r2-3-4-8
+    replaced_by: mapping--ogrl-cm-08_to_nist-sp-800-171-r2-3-4-8
+    since: "0.5.0"
+  - id: mapping--ogrl-cm-08-to-800-171r2-3-4-9
+    replaced_by: mapping--ogrl-cm-08_to_nist-sp-800-171-r2-3-4-9
+    since: "0.5.0"
+  - id: mapping--ogrl-cm-08-to-800-53-cm-11-b
+    replaced_by: mapping--ogrl-cm-08_to_nist-sp-800-53-r5-cm-11_part_b
+    since: "0.5.0"
+  - id: mapping--ogrl-cm-08-to-800-53-cm-11-c
+    replaced_by: mapping--ogrl-cm-08_to_nist-sp-800-53-r5-cm-11_part_c
+    since: "0.5.0"
+  - id: mapping--ogrl-cm-08-to-800-53-cm-7-a
+    replaced_by: mapping--ogrl-cm-08_to_nist-sp-800-53-r5-cm-7_part_a
+    since: "0.5.0"
+  - id: mapping--ogrl-cm-08-to-800-53-cm-7-b
+    replaced_by: mapping--ogrl-cm-08_to_nist-sp-800-53-r5-cm-7_part_b
+    since: "0.5.0"
+  - id: mapping--ogrl-cm-08-to-soc2-cc6-8
+    replaced_by: mapping--ogrl-cm-08_to_soc2-tsc-2017-cc6.8
+    since: "0.5.0"
+  - id: mapping--ogrl-cm-09-to-800-53-si-7-a
+    replaced_by: mapping--ogrl-cm-09_to_nist-sp-800-53-r5-si-7_part_a
+    since: "0.5.0"
+  - id: mapping--ogrl-cm-09-to-800-53-si-7-b
+    replaced_by: mapping--ogrl-cm-09_to_nist-sp-800-53-r5-si-7_part_b
+    since: "0.5.0"
+  - id: mapping--ogrl-cm-09-to-soc2-cc6-8
+    replaced_by: mapping--ogrl-cm-09_to_soc2-tsc-2017-cc6.8
+    since: "0.5.0"
+  - id: mapping--ogrl-cm-10-to-800-171r2-3-7-1
+    replaced_by: mapping--ogrl-cm-10_to_nist-sp-800-171-r2-3-7-1
+    since: "0.5.0"
+  - id: mapping--ogrl-cm-10-to-800-171r2-3-7-2
+    replaced_by: mapping--ogrl-cm-10_to_nist-sp-800-171-r2-3-7-2
+    since: "0.5.0"
+  - id: mapping--ogrl-cm-10-to-800-53-ma-2-a
+    replaced_by: mapping--ogrl-cm-10_to_nist-sp-800-53-r5-ma-2_part_a
+    since: "0.5.0"
+  - id: mapping--ogrl-cm-10-to-800-53-ma-2-b
+    replaced_by: mapping--ogrl-cm-10_to_nist-sp-800-53-r5-ma-2_part_b
+    since: "0.5.0"
+  - id: mapping--ogrl-cm-10-to-800-53-ma-2-f
+    replaced_by: mapping--ogrl-cm-10_to_nist-sp-800-53-r5-ma-2_part_f
+    since: "0.5.0"
+  - id: mapping--ogrl-cm-10-to-800-53-ma-3-a
+    replaced_by: mapping--ogrl-cm-10_to_nist-sp-800-53-r5-ma-3_part_a
+    since: "0.5.0"
+  - id: mapping--ogrl-cm-10-to-800-53-ma-3-b
+    replaced_by: mapping--ogrl-cm-10_to_nist-sp-800-53-r5-ma-3_part_b
+    since: "0.5.0"
+  - id: mapping--ogrl-cm-11-to-800-171r2-3-7-3
+    replaced_by: mapping--ogrl-cm-11_to_nist-sp-800-171-r2-3-7-3
+    since: "0.5.0"
+  - id: mapping--ogrl-cm-11-to-800-53-ma-2-d
+    replaced_by: mapping--ogrl-cm-11_to_nist-sp-800-53-r5-ma-2_part_d
+    since: "0.5.0"
+  - id: mapping--ogrl-cm-12-to-800-171r2-3-7-4
+    replaced_by: mapping--ogrl-cm-12_to_nist-sp-800-171-r2-3-7-4
+    since: "0.5.0"
+  - id: mapping--ogrl-cm-12-to-800-53-ma-3-2
+    replaced_by: mapping--ogrl-cm-12_to_nist-sp-800-53-r5-ma-3-2
+    since: "0.5.0"
+  - id: mapping--ogrl-cm-13-to-800-171r2-3-7-5
+    replaced_by: mapping--ogrl-cm-13_to_nist-sp-800-171-r2-3-7-5
+    since: "0.5.0"
+  - id: mapping--ogrl-cm-13-to-800-53-ma-4-a
+    replaced_by: mapping--ogrl-cm-13_to_nist-sp-800-53-r5-ma-4_part_a
+    since: "0.5.0"
+  - id: mapping--ogrl-cm-13-to-800-53-ma-4-b
+    replaced_by: mapping--ogrl-cm-13_to_nist-sp-800-53-r5-ma-4_part_b
+    since: "0.5.0"
+  - id: mapping--ogrl-cm-13-to-800-53-ma-4-c
+    replaced_by: mapping--ogrl-cm-13_to_nist-sp-800-53-r5-ma-4_part_c
+    since: "0.5.0"
+  - id: mapping--ogrl-cm-13-to-800-53-ma-4-d
+    replaced_by: mapping--ogrl-cm-13_to_nist-sp-800-53-r5-ma-4_part_d
+    since: "0.5.0"
+  - id: mapping--ogrl-cm-13-to-800-53-ma-4-e
+    replaced_by: mapping--ogrl-cm-13_to_nist-sp-800-53-r5-ma-4_part_e
+    since: "0.5.0"
+  - id: mapping--ogrl-cm-14-to-800-171r2-3-7-6
+    replaced_by: mapping--ogrl-cm-14_to_nist-sp-800-171-r2-3-7-6
+    since: "0.5.0"
+  - id: mapping--ogrl-cm-14-to-800-53-ma-5-a
+    replaced_by: mapping--ogrl-cm-14_to_nist-sp-800-53-r5-ma-5_part_a
+    since: "0.5.0"
+  - id: mapping--ogrl-cm-14-to-800-53-ma-5-b
+    replaced_by: mapping--ogrl-cm-14_to_nist-sp-800-53-r5-ma-5_part_b
+    since: "0.5.0"
+  - id: mapping--ogrl-cm-14-to-800-53-ma-5-c
+    replaced_by: mapping--ogrl-cm-14_to_nist-sp-800-53-r5-ma-5_part_c
+    since: "0.5.0"
+  - id: mapping--ogrl-cr-01-to-800-171-03-13-08
+    replaced_by: mapping--ogrl-cr-01_to_nist-sp-800-171-r3-03-13-08
+    since: "0.5.0"
+  - id: mapping--ogrl-cr-01-to-800-171r2-3-1-13
+    replaced_by: mapping--ogrl-cr-01_to_nist-sp-800-171-r2-3-1-13
+    since: "0.5.0"
+  - id: mapping--ogrl-cr-01-to-800-171r2-3-1-19
+    replaced_by: mapping--ogrl-cr-01_to_nist-sp-800-171-r2-3-1-19
+    since: "0.5.0"
+  - id: mapping--ogrl-cr-01-to-800-171r2-3-13-15
+    replaced_by: mapping--ogrl-cr-01_to_nist-sp-800-171-r2-3-13-15
+    since: "0.5.0"
+  - id: mapping--ogrl-cr-01-to-800-171r2-3-13-16
+    replaced_by: mapping--ogrl-cr-01_to_nist-sp-800-171-r2-3-13-16
+    since: "0.5.0"
+  - id: mapping--ogrl-cr-01-to-800-171r2-3-13-8
+    replaced_by: mapping--ogrl-cr-01_to_nist-sp-800-171-r2-3-13-8
+    since: "0.5.0"
+  - id: mapping--ogrl-cr-01-to-800-53-sc-28
+    replaced_by: mapping--ogrl-cr-01_to_nist-sp-800-53-r5-sc-28
+    since: "0.5.0"
+  - id: mapping--ogrl-cr-01-to-800-53-sc-8
+    replaced_by: mapping--ogrl-cr-01_to_nist-sp-800-53-r5-sc-8
+    since: "0.5.0"
+  - id: mapping--ogrl-cr-01-to-iso27001-a-8-24
+    replaced_by: mapping--ogrl-cr-01_to_iso-iec-27001-2022-a-8-24
+    since: "0.5.0"
+  - id: mapping--ogrl-cr-01-to-soc2-cc6-1
+    replaced_by: mapping--ogrl-cr-01_to_soc2-tsc-2017-cc6.1
+    since: "0.5.0"
+  - id: mapping--ogrl-cr-01-to-soc2-cc6-7
+    replaced_by: mapping--ogrl-cr-01_to_soc2-tsc-2017-cc6.7
+    since: "0.5.0"
+  - id: mapping--ogrl-cr-02-to-800-171r2-3-13-10
+    replaced_by: mapping--ogrl-cr-02_to_nist-sp-800-171-r2-3-13-10
+    since: "0.5.0"
+  - id: mapping--ogrl-cr-02-to-800-53-sc-12
+    replaced_by: mapping--ogrl-cr-02_to_nist-sp-800-53-r5-sc-12
+    since: "0.5.0"
+  - id: mapping--ogrl-cr-02-to-soc2-cc6-1
+    replaced_by: mapping--ogrl-cr-02_to_soc2-tsc-2017-cc6.1
+    since: "0.5.0"
+  - id: mapping--ogrl-cr-03-to-800-53-si-12
+    replaced_by: mapping--ogrl-cr-03_to_nist-sp-800-53-r5-si-12
+    since: "0.5.0"
+  - id: mapping--ogrl-cr-03-to-soc2-c1-2
+    replaced_by: mapping--ogrl-cr-03_to_soc2-tsc-2017-c1.2
+    since: "0.5.0"
+  - id: mapping--ogrl-cr-03-to-soc2-cc6-5
+    replaced_by: mapping--ogrl-cr-03_to_soc2-tsc-2017-cc6.5
+    since: "0.5.0"
+  - id: mapping--ogrl-cr-03-to-soc2-p4-2
+    replaced_by: mapping--ogrl-cr-03_to_soc2-tsc-2017-p4.2
+    since: "0.5.0"
+  - id: mapping--ogrl-cr-04-to-800-171r2-3-8-3
+    replaced_by: mapping--ogrl-cr-04_to_nist-sp-800-171-r2-3-8-3
+    since: "0.5.0"
+  - id: mapping--ogrl-cr-04-to-800-53-mp-6-a
+    replaced_by: mapping--ogrl-cr-04_to_nist-sp-800-53-r5-mp-6_part_a
+    since: "0.5.0"
+  - id: mapping--ogrl-cr-04-to-800-53-mp-6-b
+    replaced_by: mapping--ogrl-cr-04_to_nist-sp-800-53-r5-mp-6_part_b
+    since: "0.5.0"
+  - id: mapping--ogrl-cr-04-to-soc2-c1-2
+    replaced_by: mapping--ogrl-cr-04_to_soc2-tsc-2017-c1.2
+    since: "0.5.0"
+  - id: mapping--ogrl-cr-04-to-soc2-cc6-5
+    replaced_by: mapping--ogrl-cr-04_to_soc2-tsc-2017-cc6.5
+    since: "0.5.0"
+  - id: mapping--ogrl-cr-04-to-soc2-p4-3
+    replaced_by: mapping--ogrl-cr-04_to_soc2-tsc-2017-p4.3
+    since: "0.5.0"
+  - id: mapping--ogrl-cr-05-to-800-53-cp-9
+    replaced_by: mapping--ogrl-cr-05_to_nist-sp-800-53-r5-cp-9
+    since: "0.5.0"
+  - id: mapping--ogrl-cr-05-to-800-53-si-7-a
+    replaced_by: mapping--ogrl-cr-05_to_nist-sp-800-53-r5-si-7_part_a
+    since: "0.5.0"
+  - id: mapping--ogrl-cr-05-to-800-53-si-7-b
+    replaced_by: mapping--ogrl-cr-05_to_nist-sp-800-53-r5-si-7_part_b
+    since: "0.5.0"
+  - id: mapping--ogrl-cr-05-to-soc2-pi1-5
+    replaced_by: mapping--ogrl-cr-05_to_soc2-tsc-2017-pi1.5
+    since: "0.5.0"
+  - id: mapping--ogrl-cr-06-to-800-171r2-3-13-11
+    replaced_by: mapping--ogrl-cr-06_to_nist-sp-800-171-r2-3-13-11
+    since: "0.5.0"
+  - id: mapping--ogrl-cr-06-to-800-53-sc-13-a
+    replaced_by: mapping--ogrl-cr-06_to_nist-sp-800-53-r5-sc-13_part_a
+    since: "0.5.0"
+  - id: mapping--ogrl-cr-06-to-800-53-sc-13-b
+    replaced_by: mapping--ogrl-cr-06_to_nist-sp-800-53-r5-sc-13_part_b
+    since: "0.5.0"
+  - id: mapping--ogrl-gv-01-to-800-53-pm-1-a
+    replaced_by: mapping--ogrl-gv-01_to_nist-sp-800-53-r5-pm-1_part_a
+    since: "0.5.0"
+  - id: mapping--ogrl-gv-01-to-800-53-pm-1-b
+    replaced_by: mapping--ogrl-gv-01_to_nist-sp-800-53-r5-pm-1_part_b
+    since: "0.5.0"
+  - id: mapping--ogrl-gv-01-to-800-53-pm-1-c
+    replaced_by: mapping--ogrl-gv-01_to_nist-sp-800-53-r5-pm-1_part_c
+    since: "0.5.0"
+  - id: mapping--ogrl-gv-01-to-soc2-cc2-2
+    replaced_by: mapping--ogrl-gv-01_to_soc2-tsc-2017-cc2.2
+    since: "0.5.0"
+  - id: mapping--ogrl-gv-01-to-soc2-cc5-1
+    replaced_by: mapping--ogrl-gv-01_to_soc2-tsc-2017-cc5.1
+    since: "0.5.0"
+  - id: mapping--ogrl-gv-01-to-soc2-cc5-3
+    replaced_by: mapping--ogrl-gv-01_to_soc2-tsc-2017-cc5.3
+    since: "0.5.0"
+  - id: mapping--ogrl-gv-02-to-800-53-pm-2
+    replaced_by: mapping--ogrl-gv-02_to_nist-sp-800-53-r5-pm-2
+    since: "0.5.0"
+  - id: mapping--ogrl-gv-02-to-soc2-cc1-3
+    replaced_by: mapping--ogrl-gv-02_to_soc2-tsc-2017-cc1.3
+    since: "0.5.0"
+  - id: mapping--ogrl-gv-02-to-soc2-cc1-5
+    replaced_by: mapping--ogrl-gv-02_to_soc2-tsc-2017-cc1.5
+    since: "0.5.0"
+  - id: mapping--ogrl-gv-03-to-soc2-cc1-2
+    replaced_by: mapping--ogrl-gv-03_to_soc2-tsc-2017-cc1.2
+    since: "0.5.0"
+  - id: mapping--ogrl-gv-03-to-soc2-cc2-2
+    replaced_by: mapping--ogrl-gv-03_to_soc2-tsc-2017-cc2.2
+    since: "0.5.0"
+  - id: mapping--ogrl-gv-04-to-soc2-cc1-1
+    replaced_by: mapping--ogrl-gv-04_to_soc2-tsc-2017-cc1.1
+    since: "0.5.0"
+  - id: mapping--ogrl-gv-04-to-soc2-cc1-5
+    replaced_by: mapping--ogrl-gv-04_to_soc2-tsc-2017-cc1.5
+    since: "0.5.0"
+  - id: mapping--ogrl-gv-05-to-soc2-cc1-1
+    replaced_by: mapping--ogrl-gv-05_to_soc2-tsc-2017-cc1.1
+    since: "0.5.0"
+  - id: mapping--ogrl-gv-05-to-soc2-cc2-2
+    replaced_by: mapping--ogrl-gv-05_to_soc2-tsc-2017-cc2.2
+    since: "0.5.0"
+  - id: mapping--ogrl-gv-06-to-800-53-pm-6
+    replaced_by: mapping--ogrl-gv-06_to_nist-sp-800-53-r5-pm-6
+    since: "0.5.0"
+  - id: mapping--ogrl-gv-06-to-soc2-cc3-1
+    replaced_by: mapping--ogrl-gv-06_to_soc2-tsc-2017-cc3.1
+    since: "0.5.0"
+  - id: mapping--ogrl-gv-06-to-soc2-cc4-1
+    replaced_by: mapping--ogrl-gv-06_to_soc2-tsc-2017-cc4.1
+    since: "0.5.0"
+  - id: mapping--ogrl-gv-07-to-soc2-cc2-3
+    replaced_by: mapping--ogrl-gv-07_to_soc2-tsc-2017-cc2.3
+    since: "0.5.0"
+  - id: mapping--ogrl-gv-08-to-800-171r2-3-12-4
+    replaced_by: mapping--ogrl-gv-08_to_nist-sp-800-171-r2-3-12-4
+    since: "0.5.0"
+  - id: mapping--ogrl-gv-08-to-800-53-pl-2-a
+    replaced_by: mapping--ogrl-gv-08_to_nist-sp-800-53-r5-pl-2_part_a
+    since: "0.5.0"
+  - id: mapping--ogrl-gv-08-to-800-53-pl-2-b
+    replaced_by: mapping--ogrl-gv-08_to_nist-sp-800-53-r5-pl-2_part_b
+    since: "0.5.0"
+  - id: mapping--ogrl-gv-08-to-800-53-pl-2-c
+    replaced_by: mapping--ogrl-gv-08_to_nist-sp-800-53-r5-pl-2_part_c
+    since: "0.5.0"
+  - id: mapping--ogrl-gv-08-to-800-53-pl-2-d
+    replaced_by: mapping--ogrl-gv-08_to_nist-sp-800-53-r5-pl-2_part_d
+    since: "0.5.0"
+  - id: mapping--ogrl-gv-08-to-800-53-pl-2-e
+    replaced_by: mapping--ogrl-gv-08_to_nist-sp-800-53-r5-pl-2_part_e
+    since: "0.5.0"
+  - id: mapping--ogrl-gv-08-to-soc2-cc2-1
+    replaced_by: mapping--ogrl-gv-08_to_soc2-tsc-2017-cc2.1
+    since: "0.5.0"
+  - id: mapping--ogrl-gv-08-to-soc2-cc2-3
+    replaced_by: mapping--ogrl-gv-08_to_soc2-tsc-2017-cc2.3
+    since: "0.5.0"
+  - id: mapping--ogrl-gv-09-to-800-171r2-3-2-1
+    replaced_by: mapping--ogrl-gv-09_to_nist-sp-800-171-r2-3-2-1
+    since: "0.5.0"
+  - id: mapping--ogrl-gv-09-to-800-53-pl-4
+    replaced_by: mapping--ogrl-gv-09_to_nist-sp-800-53-r5-pl-4
+    since: "0.5.0"
+  - id: mapping--ogrl-gv-09-to-soc2-cc1-1
+    replaced_by: mapping--ogrl-gv-09_to_soc2-tsc-2017-cc1.1
+    since: "0.5.0"
+  - id: mapping--ogrl-gv-09-to-soc2-cc2-2
+    replaced_by: mapping--ogrl-gv-09_to_soc2-tsc-2017-cc2.2
+    since: "0.5.0"
+  - id: mapping--ogrl-gv-09-to-soc2-cc5-3
+    replaced_by: mapping--ogrl-gv-09_to_soc2-tsc-2017-cc5.3
+    since: "0.5.0"
+  - id: mapping--ogrl-gv-10-to-800-171r2-3-12-1
+    replaced_by: mapping--ogrl-gv-10_to_nist-sp-800-171-r2-3-12-1
+    since: "0.5.0"
+  - id: mapping--ogrl-gv-10-to-800-53-ca-2
+    replaced_by: mapping--ogrl-gv-10_to_nist-sp-800-53-r5-ca-2
+    since: "0.5.0"
+  - id: mapping--ogrl-gv-10-to-soc2-cc4-1
+    replaced_by: mapping--ogrl-gv-10_to_soc2-tsc-2017-cc4.1
+    since: "0.5.0"
+  - id: mapping--ogrl-gv-10-to-soc2-cc5-1
+    replaced_by: mapping--ogrl-gv-10_to_soc2-tsc-2017-cc5.1
+    since: "0.5.0"
+  - id: mapping--ogrl-gv-11-to-800-171r2-3-12-3
+    replaced_by: mapping--ogrl-gv-11_to_nist-sp-800-171-r2-3-12-3
+    since: "0.5.0"
+  - id: mapping--ogrl-gv-11-to-800-53-ca-7-a
+    replaced_by: mapping--ogrl-gv-11_to_nist-sp-800-53-r5-ca-7_part_a
+    since: "0.5.0"
+  - id: mapping--ogrl-gv-11-to-800-53-ca-7-d
+    replaced_by: mapping--ogrl-gv-11_to_nist-sp-800-53-r5-ca-7_part_d
+    since: "0.5.0"
+  - id: mapping--ogrl-gv-11-to-800-53-ca-7-f
+    replaced_by: mapping--ogrl-gv-11_to_nist-sp-800-53-r5-ca-7_part_f
+    since: "0.5.0"
+  - id: mapping--ogrl-gv-11-to-800-53-ca-7-g
+    replaced_by: mapping--ogrl-gv-11_to_nist-sp-800-53-r5-ca-7_part_g
+    since: "0.5.0"
+  - id: mapping--ogrl-gv-11-to-soc2-cc4-1
+    replaced_by: mapping--ogrl-gv-11_to_soc2-tsc-2017-cc4.1
+    since: "0.5.0"
+  - id: mapping--ogrl-gv-11-to-soc2-cc7-1
+    replaced_by: mapping--ogrl-gv-11_to_soc2-tsc-2017-cc7.1
+    since: "0.5.0"
+  - id: mapping--ogrl-gv-12-to-800-171r2-3-12-2
+    replaced_by: mapping--ogrl-gv-12_to_nist-sp-800-171-r2-3-12-2
+    since: "0.5.0"
+  - id: mapping--ogrl-gv-12-to-800-53-ca-5
+    replaced_by: mapping--ogrl-gv-12_to_nist-sp-800-53-r5-ca-5
+    since: "0.5.0"
+  - id: mapping--ogrl-gv-12-to-soc2-cc4-2
+    replaced_by: mapping--ogrl-gv-12_to_soc2-tsc-2017-cc4.2
+    since: "0.5.0"
+  - id: mapping--ogrl-hr-01-to-800-171r2-3-9-1
+    replaced_by: mapping--ogrl-hr-01_to_nist-sp-800-171-r2-3-9-1
+    since: "0.5.0"
+  - id: mapping--ogrl-hr-01-to-800-53-ps-3
+    replaced_by: mapping--ogrl-hr-01_to_nist-sp-800-53-r5-ps-3
+    since: "0.5.0"
+  - id: mapping--ogrl-hr-01-to-soc2-cc1-1
+    replaced_by: mapping--ogrl-hr-01_to_soc2-tsc-2017-cc1.1
+    since: "0.5.0"
+  - id: mapping--ogrl-hr-01-to-soc2-cc1-4
+    replaced_by: mapping--ogrl-hr-01_to_soc2-tsc-2017-cc1.4
+    since: "0.5.0"
+  - id: mapping--ogrl-hr-02-to-800-171r2-3-9-2
+    replaced_by: mapping--ogrl-hr-02_to_nist-sp-800-171-r2-3-9-2
+    since: "0.5.0"
+  - id: mapping--ogrl-hr-02-to-800-53-ps-4
+    replaced_by: mapping--ogrl-hr-02_to_nist-sp-800-53-r5-ps-4
+    since: "0.5.0"
+  - id: mapping--ogrl-hr-02-to-800-53-ps-5-a
+    replaced_by: mapping--ogrl-hr-02_to_nist-sp-800-53-r5-ps-5_part_a
+    since: "0.5.0"
+  - id: mapping--ogrl-hr-02-to-800-53-ps-5-c
+    replaced_by: mapping--ogrl-hr-02_to_nist-sp-800-53-r5-ps-5_part_c
+    since: "0.5.0"
+  - id: mapping--ogrl-hr-02-to-soc2-cc6-2
+    replaced_by: mapping--ogrl-hr-02_to_soc2-tsc-2017-cc6.2
+    since: "0.5.0"
+  - id: mapping--ogrl-hr-02-to-soc2-cc6-5
+    replaced_by: mapping--ogrl-hr-02_to_soc2-tsc-2017-cc6.5
+    since: "0.5.0"
+  - id: mapping--ogrl-hr-03-to-800-53-ps-6
+    replaced_by: mapping--ogrl-hr-03_to_nist-sp-800-53-r5-ps-6
+    since: "0.5.0"
+  - id: mapping--ogrl-hr-03-to-soc2-c1-1
+    replaced_by: mapping--ogrl-hr-03_to_soc2-tsc-2017-c1.1
+    since: "0.5.0"
+  - id: mapping--ogrl-hr-03-to-soc2-cc1-1
+    replaced_by: mapping--ogrl-hr-03_to_soc2-tsc-2017-cc1.1
+    since: "0.5.0"
+  - id: mapping--ogrl-hr-04-to-800-53-ps-7
+    replaced_by: mapping--ogrl-hr-04_to_nist-sp-800-53-r5-ps-7
+    since: "0.5.0"
+  - id: mapping--ogrl-hr-04-to-soc2-cc1-4
+    replaced_by: mapping--ogrl-hr-04_to_soc2-tsc-2017-cc1.4
+    since: "0.5.0"
+  - id: mapping--ogrl-hr-04-to-soc2-cc9-2
+    replaced_by: mapping--ogrl-hr-04_to_soc2-tsc-2017-cc9.2
+    since: "0.5.0"
+  - id: mapping--ogrl-hr-05-to-800-53-ps-8
+    replaced_by: mapping--ogrl-hr-05_to_nist-sp-800-53-r5-ps-8
+    since: "0.5.0"
+  - id: mapping--ogrl-hr-05-to-soc2-cc1-1
+    replaced_by: mapping--ogrl-hr-05_to_soc2-tsc-2017-cc1.1
+    since: "0.5.0"
+  - id: mapping--ogrl-hr-05-to-soc2-cc1-5
+    replaced_by: mapping--ogrl-hr-05_to_soc2-tsc-2017-cc1.5
+    since: "0.5.0"
+  - id: mapping--ogrl-hr-06-to-800-53-ps-9
+    replaced_by: mapping--ogrl-hr-06_to_nist-sp-800-53-r5-ps-9
+    since: "0.5.0"
+  - id: mapping--ogrl-hr-06-to-soc2-cc1-3
+    replaced_by: mapping--ogrl-hr-06_to_soc2-tsc-2017-cc1.3
+    since: "0.5.0"
+  - id: mapping--ogrl-hr-06-to-soc2-cc1-4
+    replaced_by: mapping--ogrl-hr-06_to_soc2-tsc-2017-cc1.4
+    since: "0.5.0"
+  - id: mapping--ogrl-hr-07-to-800-171r2-3-2-1
+    replaced_by: mapping--ogrl-hr-07_to_nist-sp-800-171-r2-3-2-1
+    since: "0.5.0"
+  - id: mapping--ogrl-hr-07-to-800-53-at-2-1
+    replaced_by: mapping--ogrl-hr-07_to_nist-sp-800-53-r5-at-2-1
+    since: "0.5.0"
+  - id: mapping--ogrl-hr-07-to-800-53-at-2-a-1
+    replaced_by: mapping--ogrl-hr-07_to_nist-sp-800-53-r5-at-2_part_a-1
+    since: "0.5.0"
+  - id: mapping--ogrl-hr-07-to-800-53-at-2-b
+    replaced_by: mapping--ogrl-hr-07_to_nist-sp-800-53-r5-at-2_part_b
+    since: "0.5.0"
+  - id: mapping--ogrl-hr-07-to-800-53-at-2-c
+    replaced_by: mapping--ogrl-hr-07_to_nist-sp-800-53-r5-at-2_part_c
+    since: "0.5.0"
+  - id: mapping--ogrl-hr-07-to-800-53-at-2-d
+    replaced_by: mapping--ogrl-hr-07_to_nist-sp-800-53-r5-at-2_part_d
+    since: "0.5.0"
+  - id: mapping--ogrl-hr-07-to-soc2-cc1-4
+    replaced_by: mapping--ogrl-hr-07_to_soc2-tsc-2017-cc1.4
+    since: "0.5.0"
+  - id: mapping--ogrl-hr-07-to-soc2-cc2-2
+    replaced_by: mapping--ogrl-hr-07_to_soc2-tsc-2017-cc2.2
+    since: "0.5.0"
+  - id: mapping--ogrl-hr-08-to-800-171r2-3-2-2
+    replaced_by: mapping--ogrl-hr-08_to_nist-sp-800-171-r2-3-2-2
+    since: "0.5.0"
+  - id: mapping--ogrl-hr-08-to-800-53-at-3
+    replaced_by: mapping--ogrl-hr-08_to_nist-sp-800-53-r5-at-3
+    since: "0.5.0"
+  - id: mapping--ogrl-hr-08-to-soc2-cc1-4
+    replaced_by: mapping--ogrl-hr-08_to_soc2-tsc-2017-cc1.4
+    since: "0.5.0"
+  - id: mapping--ogrl-hr-08-to-soc2-cc2-2
+    replaced_by: mapping--ogrl-hr-08_to_soc2-tsc-2017-cc2.2
+    since: "0.5.0"
+  - id: mapping--ogrl-hr-09-to-800-171r2-3-2-3
+    replaced_by: mapping--ogrl-hr-09_to_nist-sp-800-171-r2-3-2-3
+    since: "0.5.0"
+  - id: mapping--ogrl-hr-09-to-800-53-at-2-2
+    replaced_by: mapping--ogrl-hr-09_to_nist-sp-800-53-r5-at-2-2
+    since: "0.5.0"
+  - id: mapping--ogrl-ia-01-to-800-171-03-05-03
+    replaced_by: mapping--ogrl-ac-05_to_nist-sp-800-171-r3-03-05-03
+    since: "0.3.0"
+  - id: mapping--ogrl-ia-01-to-800-53-ia-2
+    replaced_by: mapping--ogrl-ac-05_to_nist-sp-800-53-r5-ia-2
+    since: "0.3.0"
+  - id: mapping--ogrl-ia-01-to-iso27001-a-8-5
+    replaced_by: mapping--ogrl-ac-05_to_iso-iec-27001-2022-a-8-5
+    since: "0.3.0"
+  - id: mapping--ogrl-ia-01-to-soc2-cc6-1
+    replaced_by: mapping--ogrl-ac-05_to_soc2-tsc-2017-cc6.1
+    since: "0.3.0"
+  - id: mapping--ogrl-ia-02-to-800-53-ia-5-f
+    replaced_by: mapping--ogrl-ac-06_to_nist-sp-800-53-r5-ia-5_part_f
+    since: "0.3.0"
+  - id: mapping--ogrl-ia-02-to-iso27001-a-5-17
+    replaced_by: mapping--ogrl-ac-06_to_iso-iec-27001-2022-a-5-17
+    since: "0.3.0"
+  - id: mapping--ogrl-ir-01-to-800-171-03-06-03
+    replaced_by: mapping--ogrl-ir-01_to_nist-sp-800-171-r3-03-06-03
+    since: "0.5.0"
+  - id: mapping--ogrl-ir-01-to-800-171r2-3-6-1
+    replaced_by: mapping--ogrl-ir-01_to_nist-sp-800-171-r2-3-6-1
+    since: "0.5.0"
+  - id: mapping--ogrl-ir-01-to-800-171r2-3-6-3
+    replaced_by: mapping--ogrl-ir-01_to_nist-sp-800-171-r2-3-6-3
+    since: "0.5.0"
+  - id: mapping--ogrl-ir-01-to-800-53-ir-3
+    replaced_by: mapping--ogrl-ir-01_to_nist-sp-800-53-r5-ir-3
+    since: "0.5.0"
+  - id: mapping--ogrl-ir-01-to-soc2-cc7-3
+    replaced_by: mapping--ogrl-ir-01_to_soc2-tsc-2017-cc7.3
+    since: "0.5.0"
+  - id: mapping--ogrl-ir-01-to-soc2-cc7-4
+    replaced_by: mapping--ogrl-ir-01_to_soc2-tsc-2017-cc7.4
+    since: "0.5.0"
+  - id: mapping--ogrl-ir-02-to-800-171r2-3-6-1
+    replaced_by: mapping--ogrl-ir-02_to_nist-sp-800-171-r2-3-6-1
+    since: "0.5.0"
+  - id: mapping--ogrl-ir-02-to-800-53-ir-4-a
+    replaced_by: mapping--ogrl-ir-02_to_nist-sp-800-53-r5-ir-4_part_a
+    since: "0.5.0"
+  - id: mapping--ogrl-ir-02-to-800-53-ir-4-d
+    replaced_by: mapping--ogrl-ir-02_to_nist-sp-800-53-r5-ir-4_part_d
+    since: "0.5.0"
+  - id: mapping--ogrl-ir-02-to-soc2-cc7-3
+    replaced_by: mapping--ogrl-ir-02_to_soc2-tsc-2017-cc7.3
+    since: "0.5.0"
+  - id: mapping--ogrl-ir-02-to-soc2-cc7-4
+    replaced_by: mapping--ogrl-ir-02_to_soc2-tsc-2017-cc7.4
+    since: "0.5.0"
+  - id: mapping--ogrl-ir-03-to-800-171r2-3-6-2
+    replaced_by: mapping--ogrl-ir-03_to_nist-sp-800-171-r2-3-6-2
+    since: "0.5.0"
+  - id: mapping--ogrl-ir-03-to-800-53-ir-5
+    replaced_by: mapping--ogrl-ir-03_to_nist-sp-800-53-r5-ir-5
+    since: "0.5.0"
+  - id: mapping--ogrl-ir-03-to-soc2-cc7-3
+    replaced_by: mapping--ogrl-ir-03_to_soc2-tsc-2017-cc7.3
+    since: "0.5.0"
+  - id: mapping--ogrl-ir-03-to-soc2-cc7-4
+    replaced_by: mapping--ogrl-ir-03_to_soc2-tsc-2017-cc7.4
+    since: "0.5.0"
+  - id: mapping--ogrl-ir-04-to-800-171r2-3-6-2
+    replaced_by: mapping--ogrl-ir-04_to_nist-sp-800-171-r2-3-6-2
+    since: "0.5.0"
+  - id: mapping--ogrl-ir-04-to-800-53-ir-6-a
+    replaced_by: mapping--ogrl-ir-04_to_nist-sp-800-53-r5-ir-6_part_a
+    since: "0.5.0"
+  - id: mapping--ogrl-ir-04-to-800-53-ir-6-b
+    replaced_by: mapping--ogrl-ir-04_to_nist-sp-800-53-r5-ir-6_part_b
+    since: "0.5.0"
+  - id: mapping--ogrl-ir-04-to-soc2-cc2-3
+    replaced_by: mapping--ogrl-ir-04_to_soc2-tsc-2017-cc2.3
+    since: "0.5.0"
+  - id: mapping--ogrl-ir-04-to-soc2-cc7-4
+    replaced_by: mapping--ogrl-ir-04_to_soc2-tsc-2017-cc7.4
+    since: "0.5.0"
+  - id: mapping--ogrl-ir-05-to-800-53-ir-4-c
+    replaced_by: mapping--ogrl-ir-05_to_nist-sp-800-53-r5-ir-4_part_c
+    since: "0.5.0"
+  - id: mapping--ogrl-ir-05-to-soc2-cc7-5
+    replaced_by: mapping--ogrl-ir-05_to_soc2-tsc-2017-cc7.5
+    since: "0.5.0"
+  - id: mapping--ogrl-ir-06-to-800-53-ir-8-1
+    replaced_by: mapping--ogrl-ir-06_to_nist-sp-800-53-r5-ir-8-1
+    since: "0.5.0"
+  - id: mapping--ogrl-ir-06-to-soc2-p6-3
+    replaced_by: mapping--ogrl-ir-06_to_soc2-tsc-2017-p6.3
+    since: "0.5.0"
+  - id: mapping--ogrl-ir-06-to-soc2-p6-6
+    replaced_by: mapping--ogrl-ir-06_to_soc2-tsc-2017-p6.6
+    since: "0.5.0"
+  - id: mapping--ogrl-ir-07-to-800-171r2-3-6-2
+    replaced_by: mapping--ogrl-ir-07_to_nist-sp-800-171-r2-3-6-2
+    since: "0.5.0"
+  - id: mapping--ogrl-ir-07-to-800-53-ir-6-b
+    replaced_by: mapping--ogrl-ir-07_to_nist-sp-800-53-r5-ir-6_part_b
+    since: "0.5.0"
+  - id: mapping--ogrl-lm-01-to-800-171-03-03-01
+    replaced_by: mapping--ogrl-lm-01_to_nist-sp-800-171-r3-03-03-01
+    since: "0.5.0"
+  - id: mapping--ogrl-lm-01-to-800-171r2-3-1-7
+    replaced_by: mapping--ogrl-lm-01_to_nist-sp-800-171-r2-3-1-7
+    since: "0.5.0"
+  - id: mapping--ogrl-lm-01-to-800-171r2-3-3-1
+    replaced_by: mapping--ogrl-lm-01_to_nist-sp-800-171-r2-3-3-1
+    since: "0.5.0"
+  - id: mapping--ogrl-lm-01-to-800-171r2-3-3-2
+    replaced_by: mapping--ogrl-lm-01_to_nist-sp-800-171-r2-3-3-2
+    since: "0.5.0"
+  - id: mapping--ogrl-lm-01-to-800-171r2-3-3-3
+    replaced_by: mapping--ogrl-lm-01_to_nist-sp-800-171-r2-3-3-3
+    since: "0.5.0"
+  - id: mapping--ogrl-lm-01-to-800-53-au-11
+    replaced_by: mapping--ogrl-lm-01_to_nist-sp-800-53-r5-au-11
+    since: "0.5.0"
+  - id: mapping--ogrl-lm-01-to-800-53-au-2-a
+    replaced_by: mapping--ogrl-lm-01_to_nist-sp-800-53-r5-au-2_part_a
+    since: "0.5.0"
+  - id: mapping--ogrl-lm-01-to-800-53-au-2-e
+    replaced_by: mapping--ogrl-lm-01_to_nist-sp-800-53-r5-au-2_part_e
+    since: "0.5.0"
+  - id: mapping--ogrl-lm-01-to-iso27001-a-8-15
+    replaced_by: mapping--ogrl-lm-01_to_iso-iec-27001-2022-a-8-15
+    since: "0.5.0"
+  - id: mapping--ogrl-lm-01-to-soc2-cc7-2
+    replaced_by: mapping--ogrl-lm-01_to_soc2-tsc-2017-cc7.2
+    since: "0.5.0"
+  - id: mapping--ogrl-lm-02-to-800-171r2-3-13-1
+    replaced_by: mapping--ogrl-lm-02_to_nist-sp-800-171-r2-3-13-1
+    since: "0.5.0"
+  - id: mapping--ogrl-lm-02-to-800-171r2-3-14-6
+    replaced_by: mapping--ogrl-lm-02_to_nist-sp-800-171-r2-3-14-6
+    since: "0.5.0"
+  - id: mapping--ogrl-lm-02-to-800-171r2-3-14-7
+    replaced_by: mapping--ogrl-lm-02_to_nist-sp-800-171-r2-3-14-7
+    since: "0.5.0"
+  - id: mapping--ogrl-lm-02-to-800-53-si-4-a-1
+    replaced_by: mapping--ogrl-lm-02_to_nist-sp-800-53-r5-si-4_part_a-1
+    since: "0.5.0"
+  - id: mapping--ogrl-lm-02-to-800-53-si-4-b
+    replaced_by: mapping--ogrl-lm-02_to_nist-sp-800-53-r5-si-4_part_b
+    since: "0.5.0"
+  - id: mapping--ogrl-lm-02-to-800-53-si-4-g
+    replaced_by: mapping--ogrl-lm-02_to_nist-sp-800-53-r5-si-4_part_g
+    since: "0.5.0"
+  - id: mapping--ogrl-lm-02-to-soc2-cc7-2
+    replaced_by: mapping--ogrl-lm-02_to_soc2-tsc-2017-cc7.2
+    since: "0.5.0"
+  - id: mapping--ogrl-lm-03-to-800-171r2-3-3-8
+    replaced_by: mapping--ogrl-lm-03_to_nist-sp-800-171-r2-3-3-8
+    since: "0.5.0"
+  - id: mapping--ogrl-lm-03-to-800-171r2-3-3-9
+    replaced_by: mapping--ogrl-lm-03_to_nist-sp-800-171-r2-3-3-9
+    since: "0.5.0"
+  - id: mapping--ogrl-lm-03-to-800-53-au-9-a
+    replaced_by: mapping--ogrl-lm-03_to_nist-sp-800-53-r5-au-9_part_a
+    since: "0.5.0"
+  - id: mapping--ogrl-lm-03-to-800-53-au-9-b
+    replaced_by: mapping--ogrl-lm-03_to_nist-sp-800-53-r5-au-9_part_b
+    since: "0.5.0"
+  - id: mapping--ogrl-lm-03-to-soc2-cc6-1
+    replaced_by: mapping--ogrl-lm-03_to_soc2-tsc-2017-cc6.1
+    since: "0.5.0"
+  - id: mapping--ogrl-lm-03-to-soc2-cc7-2
+    replaced_by: mapping--ogrl-lm-03_to_soc2-tsc-2017-cc7.2
+    since: "0.5.0"
+  - id: mapping--ogrl-lm-04-to-800-171r2-3-14-7
+    replaced_by: mapping--ogrl-lm-04_to_nist-sp-800-171-r2-3-14-7
+    since: "0.5.0"
+  - id: mapping--ogrl-lm-04-to-800-171r2-3-3-5
+    replaced_by: mapping--ogrl-lm-04_to_nist-sp-800-171-r2-3-3-5
+    since: "0.5.0"
+  - id: mapping--ogrl-lm-04-to-800-53-au-6-a
+    replaced_by: mapping--ogrl-lm-04_to_nist-sp-800-53-r5-au-6_part_a
+    since: "0.5.0"
+  - id: mapping--ogrl-lm-04-to-800-53-au-6-b
+    replaced_by: mapping--ogrl-lm-04_to_nist-sp-800-53-r5-au-6_part_b
+    since: "0.5.0"
+  - id: mapping--ogrl-lm-04-to-800-53-au-6-c
+    replaced_by: mapping--ogrl-lm-04_to_nist-sp-800-53-r5-au-6_part_c
+    since: "0.5.0"
+  - id: mapping--ogrl-lm-04-to-soc2-cc4-1
+    replaced_by: mapping--ogrl-lm-04_to_soc2-tsc-2017-cc4.1
+    since: "0.5.0"
+  - id: mapping--ogrl-lm-04-to-soc2-cc7-2
+    replaced_by: mapping--ogrl-lm-04_to_soc2-tsc-2017-cc7.2
+    since: "0.5.0"
+  - id: mapping--ogrl-lm-04-to-soc2-cc7-3
+    replaced_by: mapping--ogrl-lm-04_to_soc2-tsc-2017-cc7.3
+    since: "0.5.0"
+  - id: mapping--ogrl-lm-05-to-soc2-pi1-3
+    replaced_by: mapping--ogrl-lm-05_to_soc2-tsc-2017-pi1.3
+    since: "0.5.0"
+  - id: mapping--ogrl-lm-06-to-800-171r2-3-3-4
+    replaced_by: mapping--ogrl-lm-06_to_nist-sp-800-171-r2-3-3-4
+    since: "0.5.0"
+  - id: mapping--ogrl-lm-06-to-800-53-au-5-a
+    replaced_by: mapping--ogrl-lm-06_to_nist-sp-800-53-r5-au-5_part_a
+    since: "0.5.0"
+  - id: mapping--ogrl-lm-06-to-800-53-au-5-b
+    replaced_by: mapping--ogrl-lm-06_to_nist-sp-800-53-r5-au-5_part_b
+    since: "0.5.0"
+  - id: mapping--ogrl-lm-07-to-800-171r2-3-3-7
+    replaced_by: mapping--ogrl-lm-07_to_nist-sp-800-171-r2-3-3-7
+    since: "0.5.0"
+  - id: mapping--ogrl-lm-07-to-800-53-au-8-a
+    replaced_by: mapping--ogrl-lm-07_to_nist-sp-800-53-r5-au-8_part_a
+    since: "0.5.0"
+  - id: mapping--ogrl-lm-07-to-800-53-au-8-b
+    replaced_by: mapping--ogrl-lm-07_to_nist-sp-800-53-r5-au-8_part_b
+    since: "0.5.0"
+  - id: mapping--ogrl-lm-07-to-800-53-sc-45-1-a
+    replaced_by: mapping--ogrl-lm-07_to_nist-sp-800-53-r5-sc-45-1_part_a
+    since: "0.5.0"
+  - id: mapping--ogrl-lm-07-to-800-53-sc-45-1-b
+    replaced_by: mapping--ogrl-lm-07_to_nist-sp-800-53-r5-sc-45-1_part_b
+    since: "0.5.0"
+  - id: mapping--ogrl-lm-08-to-800-171r2-3-3-5
+    replaced_by: mapping--ogrl-lm-08_to_nist-sp-800-171-r2-3-3-5
+    since: "0.5.0"
+  - id: mapping--ogrl-lm-08-to-800-171r2-3-3-6
+    replaced_by: mapping--ogrl-lm-08_to_nist-sp-800-171-r2-3-3-6
+    since: "0.5.0"
+  - id: mapping--ogrl-lm-08-to-800-53-au-6-3
+    replaced_by: mapping--ogrl-lm-08_to_nist-sp-800-53-r5-au-6-3
+    since: "0.5.0"
+  - id: mapping--ogrl-lm-08-to-800-53-au-7-a
+    replaced_by: mapping--ogrl-lm-08_to_nist-sp-800-53-r5-au-7_part_a
+    since: "0.5.0"
+  - id: mapping--ogrl-lm-08-to-800-53-au-7-b
+    replaced_by: mapping--ogrl-lm-08_to_nist-sp-800-53-r5-au-7_part_b
+    since: "0.5.0"
+  - id: mapping--ogrl-pr-01-to-800-53-pt-5
+    replaced_by: mapping--ogrl-pr-01_to_nist-sp-800-53-r5-pt-5
+    since: "0.5.0"
+  - id: mapping--ogrl-pr-01-to-soc2-p1-1
+    replaced_by: mapping--ogrl-pr-01_to_soc2-tsc-2017-p1.1
+    since: "0.5.0"
+  - id: mapping--ogrl-pr-02-to-800-53-pt-4
+    replaced_by: mapping--ogrl-pr-02_to_nist-sp-800-53-r5-pt-4
+    since: "0.5.0"
+  - id: mapping--ogrl-pr-02-to-soc2-p2-1
+    replaced_by: mapping--ogrl-pr-02_to_soc2-tsc-2017-p2.1
+    since: "0.5.0"
+  - id: mapping--ogrl-pr-02-to-soc2-p3-2
+    replaced_by: mapping--ogrl-pr-02_to_soc2-tsc-2017-p3.2
+    since: "0.5.0"
+  - id: mapping--ogrl-pr-03-to-800-53-pt-2
+    replaced_by: mapping--ogrl-pr-03_to_nist-sp-800-53-r5-pt-2
+    since: "0.5.0"
+  - id: mapping--ogrl-pr-03-to-800-53-pt-3
+    replaced_by: mapping--ogrl-pr-03_to_nist-sp-800-53-r5-pt-3
+    since: "0.5.0"
+  - id: mapping--ogrl-pr-03-to-soc2-p3-1
+    replaced_by: mapping--ogrl-pr-03_to_soc2-tsc-2017-p3.1
+    since: "0.5.0"
+  - id: mapping--ogrl-pr-03-to-soc2-p4-1
+    replaced_by: mapping--ogrl-pr-03_to_soc2-tsc-2017-p4.1
+    since: "0.5.0"
+  - id: mapping--ogrl-pr-04-to-800-53-si-12-1
+    replaced_by: mapping--ogrl-pr-04_to_nist-sp-800-53-r5-si-12-1
+    since: "0.5.0"
+  - id: mapping--ogrl-pr-04-to-soc2-p3-1
+    replaced_by: mapping--ogrl-pr-04_to_soc2-tsc-2017-p3.1
+    since: "0.5.0"
+  - id: mapping--ogrl-pr-04-to-soc2-p4-1
+    replaced_by: mapping--ogrl-pr-04_to_soc2-tsc-2017-p4.1
+    since: "0.5.0"
+  - id: mapping--ogrl-pr-05-to-800-53-pm-5-1
+    replaced_by: mapping--ogrl-pr-05_to_nist-sp-800-53-r5-pm-5-1
+    since: "0.5.0"
+  - id: mapping--ogrl-pr-05-to-soc2-p4-1
+    replaced_by: mapping--ogrl-pr-05_to_soc2-tsc-2017-p4.1
+    since: "0.5.0"
+  - id: mapping--ogrl-pr-05-to-soc2-p6-7
+    replaced_by: mapping--ogrl-pr-05_to_soc2-tsc-2017-p6.7
+    since: "0.5.0"
+  - id: mapping--ogrl-pr-06-to-800-53-ac-3-14
+    replaced_by: mapping--ogrl-pr-06_to_nist-sp-800-53-r5-ac-3-14
+    since: "0.5.0"
+  - id: mapping--ogrl-pr-06-to-soc2-p5-1
+    replaced_by: mapping--ogrl-pr-06_to_soc2-tsc-2017-p5.1
+    since: "0.5.0"
+  - id: mapping--ogrl-pr-07-to-800-53-si-18-4
+    replaced_by: mapping--ogrl-pr-07_to_nist-sp-800-53-r5-si-18-4
+    since: "0.5.0"
+  - id: mapping--ogrl-pr-07-to-soc2-p5-2
+    replaced_by: mapping--ogrl-pr-07_to_soc2-tsc-2017-p5.2
+    since: "0.5.0"
+  - id: mapping--ogrl-pr-08-to-800-53-ac-21-a
+    replaced_by: mapping--ogrl-pr-08_to_nist-sp-800-53-r5-ac-21_part_a
+    since: "0.5.0"
+  - id: mapping--ogrl-pr-08-to-soc2-p6-1
+    replaced_by: mapping--ogrl-pr-08_to_soc2-tsc-2017-p6.1
+    since: "0.5.0"
+  - id: mapping--ogrl-pr-09-to-800-53-pm-21
+    replaced_by: mapping--ogrl-pr-09_to_nist-sp-800-53-r5-pm-21
+    since: "0.5.0"
+  - id: mapping--ogrl-pr-09-to-soc2-p6-2
+    replaced_by: mapping--ogrl-pr-09_to_soc2-tsc-2017-p6.2
+    since: "0.5.0"
+  - id: mapping--ogrl-pr-09-to-soc2-p6-7
+    replaced_by: mapping--ogrl-pr-09_to_soc2-tsc-2017-p6.7
+    since: "0.5.0"
+  - id: mapping--ogrl-pr-10-to-800-53-si-18-a
+    replaced_by: mapping--ogrl-pr-10_to_nist-sp-800-53-r5-si-18_part_a
+    since: "0.5.0"
+  - id: mapping--ogrl-pr-10-to-800-53-si-18-b
+    replaced_by: mapping--ogrl-pr-10_to_nist-sp-800-53-r5-si-18_part_b
+    since: "0.5.0"
+  - id: mapping--ogrl-pr-10-to-soc2-p7-1
+    replaced_by: mapping--ogrl-pr-10_to_soc2-tsc-2017-p7.1
+    since: "0.5.0"
+  - id: mapping--ogrl-pr-11-to-800-53-pm-19
+    replaced_by: mapping--ogrl-pr-11_to_nist-sp-800-53-r5-pm-19
+    since: "0.5.0"
+  - id: mapping--ogrl-pr-11-to-800-53-pm-26
+    replaced_by: mapping--ogrl-pr-11_to_nist-sp-800-53-r5-pm-26
+    since: "0.5.0"
+  - id: mapping--ogrl-pr-11-to-soc2-p8-1
+    replaced_by: mapping--ogrl-pr-11_to_soc2-tsc-2017-p8.1
+    since: "0.5.0"
+  - id: mapping--ogrl-ps-01-to-800-171r2-3-10-1
+    replaced_by: mapping--ogrl-ps-01_to_nist-sp-800-171-r2-3-10-1
+    since: "0.5.0"
+  - id: mapping--ogrl-ps-01-to-800-53-pe-2
+    replaced_by: mapping--ogrl-ps-01_to_nist-sp-800-53-r5-pe-2
+    since: "0.5.0"
+  - id: mapping--ogrl-ps-01-to-soc2-cc6-4
+    replaced_by: mapping--ogrl-ps-01_to_soc2-tsc-2017-cc6.4
+    since: "0.5.0"
+  - id: mapping--ogrl-ps-02-to-800-171r2-3-10-1
+    replaced_by: mapping--ogrl-ps-02_to_nist-sp-800-171-r2-3-10-1
+    since: "0.5.0"
+  - id: mapping--ogrl-ps-02-to-800-171r2-3-10-2
+    replaced_by: mapping--ogrl-ps-02_to_nist-sp-800-171-r2-3-10-2
+    since: "0.5.0"
+  - id: mapping--ogrl-ps-02-to-800-171r2-3-10-4
+    replaced_by: mapping--ogrl-ps-02_to_nist-sp-800-171-r2-3-10-4
+    since: "0.5.0"
+  - id: mapping--ogrl-ps-02-to-800-171r2-3-10-5
+    replaced_by: mapping--ogrl-ps-02_to_nist-sp-800-171-r2-3-10-5
+    since: "0.5.0"
+  - id: mapping--ogrl-ps-02-to-800-53-pe-3-a
+    replaced_by: mapping--ogrl-ps-02_to_nist-sp-800-53-r5-pe-3_part_a
+    since: "0.5.0"
+  - id: mapping--ogrl-ps-02-to-800-53-pe-3-b
+    replaced_by: mapping--ogrl-ps-02_to_nist-sp-800-53-r5-pe-3_part_b
+    since: "0.5.0"
+  - id: mapping--ogrl-ps-02-to-800-53-pe-3-e
+    replaced_by: mapping--ogrl-ps-02_to_nist-sp-800-53-r5-pe-3_part_e
+    since: "0.5.0"
+  - id: mapping--ogrl-ps-02-to-800-53-pe-3-f
+    replaced_by: mapping--ogrl-ps-02_to_nist-sp-800-53-r5-pe-3_part_f
+    since: "0.5.0"
+  - id: mapping--ogrl-ps-02-to-800-53-pe-3-g
+    replaced_by: mapping--ogrl-ps-02_to_nist-sp-800-53-r5-pe-3_part_g
+    since: "0.5.0"
+  - id: mapping--ogrl-ps-02-to-soc2-cc6-4
+    replaced_by: mapping--ogrl-ps-02_to_soc2-tsc-2017-cc6.4
+    since: "0.5.0"
+  - id: mapping--ogrl-ps-03-to-800-171r2-3-10-3
+    replaced_by: mapping--ogrl-ps-03_to_nist-sp-800-171-r2-3-10-3
+    since: "0.5.0"
+  - id: mapping--ogrl-ps-03-to-800-171r2-3-10-4
+    replaced_by: mapping--ogrl-ps-03_to_nist-sp-800-171-r2-3-10-4
+    since: "0.5.0"
+  - id: mapping--ogrl-ps-03-to-800-53-pe-3-d
+    replaced_by: mapping--ogrl-ps-03_to_nist-sp-800-53-r5-pe-3_part_d
+    since: "0.5.0"
+  - id: mapping--ogrl-ps-03-to-800-53-pe-8
+    replaced_by: mapping--ogrl-ps-03_to_nist-sp-800-53-r5-pe-8
+    since: "0.5.0"
+  - id: mapping--ogrl-ps-03-to-soc2-cc6-4
+    replaced_by: mapping--ogrl-ps-03_to_soc2-tsc-2017-cc6.4
+    since: "0.5.0"
+  - id: mapping--ogrl-ps-04-to-800-171r2-3-10-2
+    replaced_by: mapping--ogrl-ps-04_to_nist-sp-800-171-r2-3-10-2
+    since: "0.5.0"
+  - id: mapping--ogrl-ps-04-to-800-53-pe-6
+    replaced_by: mapping--ogrl-ps-04_to_nist-sp-800-53-r5-pe-6
+    since: "0.5.0"
+  - id: mapping--ogrl-ps-04-to-soc2-cc6-4
+    replaced_by: mapping--ogrl-ps-04_to_soc2-tsc-2017-cc6.4
+    since: "0.5.0"
+  - id: mapping--ogrl-ps-04-to-soc2-cc7-2
+    replaced_by: mapping--ogrl-ps-04_to_soc2-tsc-2017-cc7.2
+    since: "0.5.0"
+  - id: mapping--ogrl-ps-05-to-800-171r2-3-10-2
+    replaced_by: mapping--ogrl-ps-05_to_nist-sp-800-171-r2-3-10-2
+    since: "0.5.0"
+  - id: mapping--ogrl-ps-05-to-800-53-pe-11
+    replaced_by: mapping--ogrl-ps-05_to_nist-sp-800-53-r5-pe-11
+    since: "0.5.0"
+  - id: mapping--ogrl-ps-05-to-800-53-pe-13
+    replaced_by: mapping--ogrl-ps-05_to_nist-sp-800-53-r5-pe-13
+    since: "0.5.0"
+  - id: mapping--ogrl-ps-05-to-800-53-pe-14
+    replaced_by: mapping--ogrl-ps-05_to_nist-sp-800-53-r5-pe-14
+    since: "0.5.0"
+  - id: mapping--ogrl-ps-05-to-800-53-pe-15
+    replaced_by: mapping--ogrl-ps-05_to_nist-sp-800-53-r5-pe-15
+    since: "0.5.0"
+  - id: mapping--ogrl-ps-05-to-soc2-a1-2
+    replaced_by: mapping--ogrl-ps-05_to_soc2-tsc-2017-a1.2
+    since: "0.5.0"
+  - id: mapping--ogrl-ps-06-to-800-53-pe-16
+    replaced_by: mapping--ogrl-ps-06_to_nist-sp-800-53-r5-pe-16
+    since: "0.5.0"
+  - id: mapping--ogrl-ps-06-to-soc2-cc6-4
+    replaced_by: mapping--ogrl-ps-06_to_soc2-tsc-2017-cc6.4
+    since: "0.5.0"
+  - id: mapping--ogrl-ps-06-to-soc2-cc6-5
+    replaced_by: mapping--ogrl-ps-06_to_soc2-tsc-2017-cc6.5
+    since: "0.5.0"
+  - id: mapping--ogrl-ps-07-to-800-53-ma-2-a
+    replaced_by: mapping--ogrl-ps-07_to_nist-sp-800-53-r5-ma-2_part_a
+    since: "0.5.0"
+  - id: mapping--ogrl-ps-07-to-800-53-ma-2-b
+    replaced_by: mapping--ogrl-ps-07_to_nist-sp-800-53-r5-ma-2_part_b
+    since: "0.5.0"
+  - id: mapping--ogrl-ps-07-to-800-53-ma-2-c
+    replaced_by: mapping--ogrl-ps-07_to_nist-sp-800-53-r5-ma-2_part_c
+    since: "0.5.0"
+  - id: mapping--ogrl-ps-07-to-800-53-ma-2-e
+    replaced_by: mapping--ogrl-ps-07_to_nist-sp-800-53-r5-ma-2_part_e
+    since: "0.5.0"
+  - id: mapping--ogrl-ps-07-to-800-53-ma-2-f
+    replaced_by: mapping--ogrl-ps-07_to_nist-sp-800-53-r5-ma-2_part_f
+    since: "0.5.0"
+  - id: mapping--ogrl-ps-07-to-soc2-a1-2
+    replaced_by: mapping--ogrl-ps-07_to_soc2-tsc-2017-a1.2
+    since: "0.5.0"
+  - id: mapping--ogrl-ps-08-to-800-171r2-3-1-21
+    replaced_by: mapping--ogrl-ps-08_to_nist-sp-800-171-r2-3-1-21
+    since: "0.5.0"
+  - id: mapping--ogrl-ps-08-to-800-171r2-3-8-7
+    replaced_by: mapping--ogrl-ps-08_to_nist-sp-800-171-r2-3-8-7
+    since: "0.5.0"
+  - id: mapping--ogrl-ps-08-to-800-171r2-3-8-8
+    replaced_by: mapping--ogrl-ps-08_to_nist-sp-800-171-r2-3-8-8
+    since: "0.5.0"
+  - id: mapping--ogrl-ps-08-to-800-53-ac-20-2
+    replaced_by: mapping--ogrl-ps-08_to_nist-sp-800-53-r5-ac-20-2
+    since: "0.5.0"
+  - id: mapping--ogrl-ps-08-to-800-53-mp-7-a
+    replaced_by: mapping--ogrl-ps-08_to_nist-sp-800-53-r5-mp-7_part_a
+    since: "0.5.0"
+  - id: mapping--ogrl-ps-08-to-800-53-mp-7-b
+    replaced_by: mapping--ogrl-ps-08_to_nist-sp-800-53-r5-mp-7_part_b
+    since: "0.5.0"
+  - id: mapping--ogrl-ps-09-to-800-171r2-3-8-1
+    replaced_by: mapping--ogrl-ps-09_to_nist-sp-800-171-r2-3-8-1
+    since: "0.5.0"
+  - id: mapping--ogrl-ps-09-to-800-171r2-3-8-2
+    replaced_by: mapping--ogrl-ps-09_to_nist-sp-800-171-r2-3-8-2
+    since: "0.5.0"
+  - id: mapping--ogrl-ps-09-to-800-53-mp-2
+    replaced_by: mapping--ogrl-ps-09_to_nist-sp-800-53-r5-mp-2
+    since: "0.5.0"
+  - id: mapping--ogrl-ps-09-to-800-53-mp-4-a
+    replaced_by: mapping--ogrl-ps-09_to_nist-sp-800-53-r5-mp-4_part_a
+    since: "0.5.0"
+  - id: mapping--ogrl-ps-09-to-800-53-mp-4-b
+    replaced_by: mapping--ogrl-ps-09_to_nist-sp-800-53-r5-mp-4_part_b
+    since: "0.5.0"
+  - id: mapping--ogrl-ps-10-to-800-171r2-3-8-4
+    replaced_by: mapping--ogrl-ps-10_to_nist-sp-800-171-r2-3-8-4
+    since: "0.5.0"
+  - id: mapping--ogrl-ps-10-to-800-53-mp-3-a
+    replaced_by: mapping--ogrl-ps-10_to_nist-sp-800-53-r5-mp-3_part_a
+    since: "0.5.0"
+  - id: mapping--ogrl-ps-10-to-800-53-mp-3-b
+    replaced_by: mapping--ogrl-ps-10_to_nist-sp-800-53-r5-mp-3_part_b
+    since: "0.5.0"
+  - id: mapping--ogrl-ps-11-to-800-171r2-3-8-5
+    replaced_by: mapping--ogrl-ps-11_to_nist-sp-800-171-r2-3-8-5
+    since: "0.5.0"
+  - id: mapping--ogrl-ps-11-to-800-171r2-3-8-6
+    replaced_by: mapping--ogrl-ps-11_to_nist-sp-800-171-r2-3-8-6
+    since: "0.5.0"
+  - id: mapping--ogrl-ps-11-to-800-53-mp-5-a
+    replaced_by: mapping--ogrl-ps-11_to_nist-sp-800-53-r5-mp-5_part_a
+    since: "0.5.0"
+  - id: mapping--ogrl-ps-11-to-800-53-mp-5-b
+    replaced_by: mapping--ogrl-ps-11_to_nist-sp-800-53-r5-mp-5_part_b
+    since: "0.5.0"
+  - id: mapping--ogrl-ps-11-to-800-53-mp-5-c
+    replaced_by: mapping--ogrl-ps-11_to_nist-sp-800-53-r5-mp-5_part_c
+    since: "0.5.0"
+  - id: mapping--ogrl-ps-11-to-800-53-mp-5-d
+    replaced_by: mapping--ogrl-ps-11_to_nist-sp-800-53-r5-mp-5_part_d
+    since: "0.5.0"
+  - id: mapping--ogrl-ps-11-to-800-53-sc-28-1
+    replaced_by: mapping--ogrl-ps-11_to_nist-sp-800-53-r5-sc-28-1
+    since: "0.5.0"
+  - id: mapping--ogrl-ps-12-to-800-171r2-3-10-6
+    replaced_by: mapping--ogrl-ps-12_to_nist-sp-800-171-r2-3-10-6
+    since: "0.5.0"
+  - id: mapping--ogrl-ps-12-to-800-53-pe-17-a
+    replaced_by: mapping--ogrl-ps-12_to_nist-sp-800-53-r5-pe-17_part_a
+    since: "0.5.0"
+  - id: mapping--ogrl-ps-12-to-800-53-pe-17-b
+    replaced_by: mapping--ogrl-ps-12_to_nist-sp-800-53-r5-pe-17_part_b
+    since: "0.5.0"
+  - id: mapping--ogrl-ps-12-to-800-53-pe-17-c
+    replaced_by: mapping--ogrl-ps-12_to_nist-sp-800-53-r5-pe-17_part_c
+    since: "0.5.0"
+  - id: mapping--ogrl-ps-12-to-800-53-pe-17-d
+    replaced_by: mapping--ogrl-ps-12_to_nist-sp-800-53-r5-pe-17_part_d
+    since: "0.5.0"
+  - id: mapping--ogrl-ra-01-to-800-171-03-11-02
+    replaced_by: mapping--ogrl-vm-01_to_nist-sp-800-171-r3-03-11-02
+    since: "0.3.0"
+  - id: mapping--ogrl-ra-01-to-800-53-ra-5-a
+    replaced_by: mapping--ogrl-vm-01_to_nist-sp-800-53-r5-ra-5_part_a
+    since: "0.3.0"
+  - id: mapping--ogrl-ra-01-to-800-53-ra-5-d
+    replaced_by: mapping--ogrl-vm-01_to_nist-sp-800-53-r5-ra-5_part_d
+    since: "0.3.0"
+  - id: mapping--ogrl-ra-01-to-800-53-ra-5-e
+    replaced_by: mapping--ogrl-vm-01_to_nist-sp-800-53-r5-ra-5_part_e
+    since: "0.3.0"
+  - id: mapping--ogrl-ra-01-to-soc2-cc3-2
+    replaced_by: mapping--ogrl-vm-01_to_soc2-tsc-2017-cc3.2
+    since: "0.3.0"
+  - id: mapping--ogrl-ra-01-to-soc2-cc7-1
+    replaced_by: mapping--ogrl-vm-01_to_soc2-tsc-2017-cc7.1
+    since: "0.3.0"
+  - id: mapping--ogrl-rm-01-to-800-53-pm-9-a-1
+    replaced_by: mapping--ogrl-rm-01_to_nist-sp-800-53-r5-pm-9_part_a-1
+    since: "0.5.0"
+  - id: mapping--ogrl-rm-01-to-800-53-pm-9-c
+    replaced_by: mapping--ogrl-rm-01_to_nist-sp-800-53-r5-pm-9_part_c
+    since: "0.5.0"
+  - id: mapping--ogrl-rm-01-to-soc2-cc3-1
+    replaced_by: mapping--ogrl-rm-01_to_soc2-tsc-2017-cc3.1
+    since: "0.5.0"
+  - id: mapping--ogrl-rm-01-to-soc2-cc3-2
+    replaced_by: mapping--ogrl-rm-01_to_soc2-tsc-2017-cc3.2
+    since: "0.5.0"
+  - id: mapping--ogrl-rm-01-to-soc2-cc9-1
+    replaced_by: mapping--ogrl-rm-01_to_soc2-tsc-2017-cc9.1
+    since: "0.5.0"
+  - id: mapping--ogrl-rm-02-to-800-171r2-3-11-1
+    replaced_by: mapping--ogrl-rm-02_to_nist-sp-800-171-r2-3-11-1
+    since: "0.5.0"
+  - id: mapping--ogrl-rm-02-to-800-53-ra-3-a-1
+    replaced_by: mapping--ogrl-rm-02_to_nist-sp-800-53-r5-ra-3_part_a-1
+    since: "0.5.0"
+  - id: mapping--ogrl-rm-02-to-800-53-ra-3-a-2
+    replaced_by: mapping--ogrl-rm-02_to_nist-sp-800-53-r5-ra-3_part_a-2
+    since: "0.5.0"
+  - id: mapping--ogrl-rm-02-to-800-53-ra-3-c
+    replaced_by: mapping--ogrl-rm-02_to_nist-sp-800-53-r5-ra-3_part_c
+    since: "0.5.0"
+  - id: mapping--ogrl-rm-02-to-800-53-ra-3-e
+    replaced_by: mapping--ogrl-rm-02_to_nist-sp-800-53-r5-ra-3_part_e
+    since: "0.5.0"
+  - id: mapping--ogrl-rm-02-to-800-53-ra-3-f
+    replaced_by: mapping--ogrl-rm-02_to_nist-sp-800-53-r5-ra-3_part_f
+    since: "0.5.0"
+  - id: mapping--ogrl-rm-02-to-soc2-cc3-1
+    replaced_by: mapping--ogrl-rm-02_to_soc2-tsc-2017-cc3.1
+    since: "0.5.0"
+  - id: mapping--ogrl-rm-02-to-soc2-cc3-2
+    replaced_by: mapping--ogrl-rm-02_to_soc2-tsc-2017-cc3.2
+    since: "0.5.0"
+  - id: mapping--ogrl-rm-03-to-800-53-ra-3-a-1
+    replaced_by: mapping--ogrl-rm-03_to_nist-sp-800-53-r5-ra-3_part_a-1
+    since: "0.5.0"
+  - id: mapping--ogrl-rm-03-to-soc2-cc3-3
+    replaced_by: mapping--ogrl-rm-03_to_soc2-tsc-2017-cc3.3
+    since: "0.5.0"
+  - id: mapping--ogrl-rm-04-to-800-53-ra-7
+    replaced_by: mapping--ogrl-rm-04_to_nist-sp-800-53-r5-ra-7
+    since: "0.5.0"
+  - id: mapping--ogrl-rm-04-to-soc2-cc3-2
+    replaced_by: mapping--ogrl-rm-04_to_soc2-tsc-2017-cc3.2
+    since: "0.5.0"
+  - id: mapping--ogrl-rm-04-to-soc2-cc9-1
+    replaced_by: mapping--ogrl-rm-04_to_soc2-tsc-2017-cc9.1
+    since: "0.5.0"
+  - id: mapping--ogrl-rm-05-to-800-53-ra-3-f
+    replaced_by: mapping--ogrl-rm-05_to_nist-sp-800-53-r5-ra-3_part_f
+    since: "0.5.0"
+  - id: mapping--ogrl-rm-05-to-soc2-cc3-4
+    replaced_by: mapping--ogrl-rm-05_to_soc2-tsc-2017-cc3.4
+    since: "0.5.0"
+  - id: mapping--ogrl-rm-06-to-soc2-cc9-1
+    replaced_by: mapping--ogrl-rm-06_to_soc2-tsc-2017-cc9.1
+    since: "0.5.0"
+  - id: mapping--ogrl-sc-01-to-800-171-03-13-08
+    replaced_by: mapping--ogrl-cr-01_to_nist-sp-800-171-r3-03-13-08
+    since: "0.3.0"
+  - id: mapping--ogrl-sc-01-to-800-53-sc-28
+    replaced_by: mapping--ogrl-cr-01_to_nist-sp-800-53-r5-sc-28
+    since: "0.3.0"
+  - id: mapping--ogrl-sc-01-to-800-53-sc-8
+    replaced_by: mapping--ogrl-cr-01_to_nist-sp-800-53-r5-sc-8
+    since: "0.3.0"
+  - id: mapping--ogrl-sc-01-to-iso27001-a-8-24
+    replaced_by: mapping--ogrl-cr-01_to_iso-iec-27001-2022-a-8-24
+    since: "0.3.0"
+  - id: mapping--ogrl-sc-01-to-soc2-cc6-7
+    replaced_by: mapping--ogrl-cr-01_to_soc2-tsc-2017-cc6.7
+    since: "0.3.0"
+  - id: mapping--ogrl-sd-01-to-800-171r2-3-13-2
+    replaced_by: mapping--ogrl-sd-01_to_nist-sp-800-171-r2-3-13-2
+    since: "0.5.0"
+  - id: mapping--ogrl-sd-01-to-800-53-sa-3-a
+    replaced_by: mapping--ogrl-sd-01_to_nist-sp-800-53-r5-sa-3_part_a
+    since: "0.5.0"
+  - id: mapping--ogrl-sd-01-to-800-53-sa-3-b
+    replaced_by: mapping--ogrl-sd-01_to_nist-sp-800-53-r5-sa-3_part_b
+    since: "0.5.0"
+  - id: mapping--ogrl-sd-01-to-800-53-sa-3-d
+    replaced_by: mapping--ogrl-sd-01_to_nist-sp-800-53-r5-sa-3_part_d
+    since: "0.5.0"
+  - id: mapping--ogrl-sd-01-to-800-53-sa-8
+    replaced_by: mapping--ogrl-sd-01_to_nist-sp-800-53-r5-sa-8
+    since: "0.5.0"
+  - id: mapping--ogrl-sd-01-to-soc2-cc5-2
+    replaced_by: mapping--ogrl-sd-01_to_soc2-tsc-2017-cc5.2
+    since: "0.5.0"
+  - id: mapping--ogrl-sd-01-to-soc2-cc8-1
+    replaced_by: mapping--ogrl-sd-01_to_soc2-tsc-2017-cc8.1
+    since: "0.5.0"
+  - id: mapping--ogrl-sd-02-to-800-53-sa-11-4
+    replaced_by: mapping--ogrl-sd-02_to_nist-sp-800-53-r5-sa-11-4
+    since: "0.5.0"
+  - id: mapping--ogrl-sd-02-to-soc2-cc8-1
+    replaced_by: mapping--ogrl-sd-02_to_soc2-tsc-2017-cc8.1
+    since: "0.5.0"
+  - id: mapping--ogrl-sd-03-to-800-53-sa-11-1
+    replaced_by: mapping--ogrl-sd-03_to_nist-sp-800-53-r5-sa-11-1
+    since: "0.5.0"
+  - id: mapping--ogrl-sd-03-to-soc2-cc7-1
+    replaced_by: mapping--ogrl-sd-03_to_soc2-tsc-2017-cc7.1
+    since: "0.5.0"
+  - id: mapping--ogrl-sd-03-to-soc2-cc8-1
+    replaced_by: mapping--ogrl-sd-03_to_soc2-tsc-2017-cc8.1
+    since: "0.5.0"
+  - id: mapping--ogrl-sd-04-to-800-53-sa-10-b
+    replaced_by: mapping--ogrl-sd-04_to_nist-sp-800-53-r5-sa-10_part_b
+    since: "0.5.0"
+  - id: mapping--ogrl-sd-04-to-800-53-sa-10-c
+    replaced_by: mapping--ogrl-sd-04_to_nist-sp-800-53-r5-sa-10_part_c
+    since: "0.5.0"
+  - id: mapping--ogrl-sd-04-to-soc2-cc8-1
+    replaced_by: mapping--ogrl-sd-04_to_soc2-tsc-2017-cc8.1
+    since: "0.5.0"
+  - id: mapping--ogrl-sd-05-to-800-53-pl-2-a-5
+    replaced_by: mapping--ogrl-sd-05_to_nist-sp-800-53-r5-pl-2_part_a-5
+    since: "0.5.0"
+  - id: mapping--ogrl-sd-05-to-800-53-sa-5-d
+    replaced_by: mapping--ogrl-sd-05_to_nist-sp-800-53-r5-sa-5_part_d
+    since: "0.5.0"
+  - id: mapping--ogrl-sd-05-to-soc2-pi1-1
+    replaced_by: mapping--ogrl-sd-05_to_soc2-tsc-2017-pi1.1
+    since: "0.5.0"
+  - id: mapping--ogrl-sd-06-to-800-53-si-10
+    replaced_by: mapping--ogrl-sd-06_to_nist-sp-800-53-r5-si-10
+    since: "0.5.0"
+  - id: mapping--ogrl-sd-06-to-soc2-pi1-2
+    replaced_by: mapping--ogrl-sd-06_to_soc2-tsc-2017-pi1.2
+    since: "0.5.0"
+  - id: mapping--ogrl-sd-07-to-800-53-si-11-a
+    replaced_by: mapping--ogrl-sd-07_to_nist-sp-800-53-r5-si-11_part_a
+    since: "0.5.0"
+  - id: mapping--ogrl-sd-07-to-800-53-si-11-b
+    replaced_by: mapping--ogrl-sd-07_to_nist-sp-800-53-r5-si-11_part_b
+    since: "0.5.0"
+  - id: mapping--ogrl-sd-07-to-soc2-pi1-3
+    replaced_by: mapping--ogrl-sd-07_to_soc2-tsc-2017-pi1.3
+    since: "0.5.0"
+  - id: mapping--ogrl-sd-08-to-800-53-si-15
+    replaced_by: mapping--ogrl-sd-08_to_nist-sp-800-53-r5-si-15
+    since: "0.5.0"
+  - id: mapping--ogrl-sd-08-to-soc2-pi1-4
+    replaced_by: mapping--ogrl-sd-08_to_soc2-tsc-2017-pi1.4
+    since: "0.5.0"
+  - id: mapping--ogrl-tp-01-to-800-53-sa-9-b
+    replaced_by: mapping--ogrl-tp-01_to_nist-sp-800-53-r5-sa-9_part_b
+    since: "0.5.0"
+  - id: mapping--ogrl-tp-01-to-800-53-sr-2-a
+    replaced_by: mapping--ogrl-tp-01_to_nist-sp-800-53-r5-sr-2_part_a
+    since: "0.5.0"
+  - id: mapping--ogrl-tp-01-to-soc2-cc9-2
+    replaced_by: mapping--ogrl-tp-01_to_soc2-tsc-2017-cc9.2
+    since: "0.5.0"
+  - id: mapping--ogrl-tp-02-to-800-53-sr-6
+    replaced_by: mapping--ogrl-tp-02_to_nist-sp-800-53-r5-sr-6
+    since: "0.5.0"
+  - id: mapping--ogrl-tp-02-to-soc2-cc9-2
+    replaced_by: mapping--ogrl-tp-02_to_soc2-tsc-2017-cc9.2
+    since: "0.5.0"
+  - id: mapping--ogrl-tp-03-to-800-53-sa-4
+    replaced_by: mapping--ogrl-tp-03_to_nist-sp-800-53-r5-sa-4
+    since: "0.5.0"
+  - id: mapping--ogrl-tp-03-to-800-53-sr-3-b
+    replaced_by: mapping--ogrl-tp-03_to_nist-sp-800-53-r5-sr-3_part_b
+    since: "0.5.0"
+  - id: mapping--ogrl-tp-03-to-soc2-c1-1
+    replaced_by: mapping--ogrl-tp-03_to_soc2-tsc-2017-c1.1
+    since: "0.5.0"
+  - id: mapping--ogrl-tp-03-to-soc2-cc9-2
+    replaced_by: mapping--ogrl-tp-03_to_soc2-tsc-2017-cc9.2
+    since: "0.5.0"
+  - id: mapping--ogrl-tp-03-to-soc2-p6-4
+    replaced_by: mapping--ogrl-tp-03_to_soc2-tsc-2017-p6.4
+    since: "0.5.0"
+  - id: mapping--ogrl-tp-03-to-soc2-p6-5
+    replaced_by: mapping--ogrl-tp-03_to_soc2-tsc-2017-p6.5
+    since: "0.5.0"
+  - id: mapping--ogrl-tp-04-to-800-53-sa-9-c
+    replaced_by: mapping--ogrl-tp-04_to_nist-sp-800-53-r5-sa-9_part_c
+    since: "0.5.0"
+  - id: mapping--ogrl-tp-04-to-soc2-cc4-1
+    replaced_by: mapping--ogrl-tp-04_to_soc2-tsc-2017-cc4.1
+    since: "0.5.0"
+  - id: mapping--ogrl-tp-04-to-soc2-cc9-2
+    replaced_by: mapping--ogrl-tp-04_to_soc2-tsc-2017-cc9.2
+    since: "0.5.0"
+  - id: mapping--ogrl-vm-01-to-800-171-03-11-02
+    replaced_by: mapping--ogrl-vm-01_to_nist-sp-800-171-r3-03-11-02
+    since: "0.5.0"
+  - id: mapping--ogrl-vm-01-to-800-171r2-3-11-2
+    replaced_by: mapping--ogrl-vm-01_to_nist-sp-800-171-r2-3-11-2
+    since: "0.5.0"
+  - id: mapping--ogrl-vm-01-to-800-171r2-3-11-3
+    replaced_by: mapping--ogrl-vm-01_to_nist-sp-800-171-r2-3-11-3
+    since: "0.5.0"
+  - id: mapping--ogrl-vm-01-to-800-53-ra-5-a
+    replaced_by: mapping--ogrl-vm-01_to_nist-sp-800-53-r5-ra-5_part_a
+    since: "0.5.0"
+  - id: mapping--ogrl-vm-01-to-800-53-ra-5-d
+    replaced_by: mapping--ogrl-vm-01_to_nist-sp-800-53-r5-ra-5_part_d
+    since: "0.5.0"
+  - id: mapping--ogrl-vm-01-to-800-53-ra-5-e
+    replaced_by: mapping--ogrl-vm-01_to_nist-sp-800-53-r5-ra-5_part_e
+    since: "0.5.0"
+  - id: mapping--ogrl-vm-01-to-soc2-cc3-2
+    replaced_by: mapping--ogrl-vm-01_to_soc2-tsc-2017-cc3.2
+    since: "0.5.0"
+  - id: mapping--ogrl-vm-01-to-soc2-cc7-1
+    replaced_by: mapping--ogrl-vm-01_to_soc2-tsc-2017-cc7.1
+    since: "0.5.0"
+  - id: mapping--ogrl-vm-02-to-800-171r2-3-11-3
+    replaced_by: mapping--ogrl-vm-02_to_nist-sp-800-171-r2-3-11-3
+    since: "0.5.0"
+  - id: mapping--ogrl-vm-02-to-800-171r2-3-14-1
+    replaced_by: mapping--ogrl-vm-02_to_nist-sp-800-171-r2-3-14-1
+    since: "0.5.0"
+  - id: mapping--ogrl-vm-02-to-800-53-si-2-a
+    replaced_by: mapping--ogrl-vm-02_to_nist-sp-800-53-r5-si-2_part_a
+    since: "0.5.0"
+  - id: mapping--ogrl-vm-02-to-800-53-si-2-b
+    replaced_by: mapping--ogrl-vm-02_to_nist-sp-800-53-r5-si-2_part_b
+    since: "0.5.0"
+  - id: mapping--ogrl-vm-02-to-800-53-si-2-c
+    replaced_by: mapping--ogrl-vm-02_to_nist-sp-800-53-r5-si-2_part_c
+    since: "0.5.0"
+  - id: mapping--ogrl-vm-02-to-800-53-si-2-d
+    replaced_by: mapping--ogrl-vm-02_to_nist-sp-800-53-r5-si-2_part_d
+    since: "0.5.0"
+  - id: mapping--ogrl-vm-02-to-soc2-cc7-1
+    replaced_by: mapping--ogrl-vm-02_to_soc2-tsc-2017-cc7.1
+    since: "0.5.0"
+  - id: mapping--ogrl-vm-02-to-soc2-cc8-1
+    replaced_by: mapping--ogrl-vm-02_to_soc2-tsc-2017-cc8.1
+    since: "0.5.0"
+  - id: mapping--ogrl-vm-03-to-800-171r2-3-14-2
+    replaced_by: mapping--ogrl-vm-03_to_nist-sp-800-171-r2-3-14-2
+    since: "0.5.0"
+  - id: mapping--ogrl-vm-03-to-800-171r2-3-14-4
+    replaced_by: mapping--ogrl-vm-03_to_nist-sp-800-171-r2-3-14-4
+    since: "0.5.0"
+  - id: mapping--ogrl-vm-03-to-800-171r2-3-14-5
+    replaced_by: mapping--ogrl-vm-03_to_nist-sp-800-171-r2-3-14-5
+    since: "0.5.0"
+  - id: mapping--ogrl-vm-03-to-800-53-si-3-a
+    replaced_by: mapping--ogrl-vm-03_to_nist-sp-800-53-r5-si-3_part_a
+    since: "0.5.0"
+  - id: mapping--ogrl-vm-03-to-800-53-si-3-b
+    replaced_by: mapping--ogrl-vm-03_to_nist-sp-800-53-r5-si-3_part_b
+    since: "0.5.0"
+  - id: mapping--ogrl-vm-03-to-800-53-si-3-c-1
+    replaced_by: mapping--ogrl-vm-03_to_nist-sp-800-53-r5-si-3_part_c-1
+    since: "0.5.0"
+  - id: mapping--ogrl-vm-03-to-800-53-si-3-c-2
+    replaced_by: mapping--ogrl-vm-03_to_nist-sp-800-53-r5-si-3_part_c-2
+    since: "0.5.0"
+  - id: mapping--ogrl-vm-03-to-soc2-cc6-8
+    replaced_by: mapping--ogrl-vm-03_to_soc2-tsc-2017-cc6.8
+    since: "0.5.0"
+  - id: mapping--ogrl-vm-04-to-800-171r2-3-14-3
+    replaced_by: mapping--ogrl-vm-04_to_nist-sp-800-171-r2-3-14-3
+    since: "0.5.0"
+  - id: mapping--ogrl-vm-04-to-800-53-si-5-a
+    replaced_by: mapping--ogrl-vm-04_to_nist-sp-800-53-r5-si-5_part_a
+    since: "0.5.0"
+  - id: mapping--ogrl-vm-04-to-800-53-si-5-c
+    replaced_by: mapping--ogrl-vm-04_to_nist-sp-800-53-r5-si-5_part_c
+    since: "0.5.0"
+  - id: mapping--ogrl-vm-04-to-800-53-si-5-d
+    replaced_by: mapping--ogrl-vm-04_to_nist-sp-800-53-r5-si-5_part_d
+    since: "0.5.0"
+  - id: mapping--ogrl-vm-04-to-soc2-cc7-1
+    replaced_by: mapping--ogrl-vm-04_to_soc2-tsc-2017-cc7.1
+    since: "0.5.0"
+  - id: mapping--ogrl-vm-05-to-800-53-ca-8
+    replaced_by: mapping--ogrl-vm-05_to_nist-sp-800-53-r5-ca-8
+    since: "0.5.0"
+  - id: mapping--ogrl-vm-05-to-soc2-cc4-1
+    replaced_by: mapping--ogrl-vm-05_to_soc2-tsc-2017-cc4.1
+    since: "0.5.0"
+  - id: mapping--ogrl-vm-05-to-soc2-cc7-1
+    replaced_by: mapping--ogrl-vm-05_to_soc2-tsc-2017-cc7.1
+    since: "0.5.0"
+  - id: mapping--ogrl-vm-06-to-800-171r2-3-1-18
+    replaced_by: mapping--ogrl-vm-06_to_nist-sp-800-171-r2-3-1-18
+    since: "0.5.0"
+  - id: mapping--ogrl-vm-06-to-800-171r2-3-1-19
+    replaced_by: mapping--ogrl-vm-06_to_nist-sp-800-171-r2-3-1-19
+    since: "0.5.0"
+  - id: mapping--ogrl-vm-06-to-800-53-ac-19-a
+    replaced_by: mapping--ogrl-vm-06_to_nist-sp-800-53-r5-ac-19_part_a
+    since: "0.5.0"
+  - id: mapping--ogrl-vm-06-to-800-53-ac-19-b
+    replaced_by: mapping--ogrl-vm-06_to_nist-sp-800-53-r5-ac-19_part_b
+    since: "0.5.0"
+  - id: mapping--ogrl-vm-06-to-soc2-cc6-1
+    replaced_by: mapping--ogrl-vm-06_to_soc2-tsc-2017-cc6.1
+    since: "0.5.0"
+  - id: mapping--ogrl-vm-06-to-soc2-cc6-7
+    replaced_by: mapping--ogrl-vm-06_to_soc2-tsc-2017-cc6.7
+    since: "0.5.0"
+  - id: mapping--ogrl-vm-07-to-800-171r2-3-13-12
+    replaced_by: mapping--ogrl-vm-07_to_nist-sp-800-171-r2-3-13-12
+    since: "0.5.0"
+  - id: mapping--ogrl-vm-07-to-800-53-sc-15-a
+    replaced_by: mapping--ogrl-vm-07_to_nist-sp-800-53-r5-sc-15_part_a
+    since: "0.5.0"
+  - id: mapping--ogrl-vm-07-to-800-53-sc-15-b
+    replaced_by: mapping--ogrl-vm-07_to_nist-sp-800-53-r5-sc-15_part_b
+    since: "0.5.0"
+  - id: mapping--ogrl-vm-08-to-800-171r2-3-13-13
+    replaced_by: mapping--ogrl-vm-08_to_nist-sp-800-171-r2-3-13-13
+    since: "0.5.0"
+  - id: mapping--ogrl-vm-08-to-800-53-sc-18-a
+    replaced_by: mapping--ogrl-vm-08_to_nist-sp-800-53-r5-sc-18_part_a
+    since: "0.5.0"
+  - id: mapping--ogrl-vm-08-to-800-53-sc-18-b
+    replaced_by: mapping--ogrl-vm-08_to_nist-sp-800-53-r5-sc-18_part_b
+    since: "0.5.0"
+  - id: mapping--ogrl-vm-09-to-800-171r2-3-13-14
+    replaced_by: mapping--ogrl-vm-09_to_nist-sp-800-171-r2-3-13-14
+    since: "0.5.0"
+  - id: requirement--soc2-tsc-2017-a1-1
+    replaced_by: requirement--soc2-tsc-2017-a1.1
+    since: "0.5.0"
+  - id: requirement--soc2-tsc-2017-a1-2
+    replaced_by: requirement--soc2-tsc-2017-a1.2
+    since: "0.5.0"
+  - id: requirement--soc2-tsc-2017-a1-3
+    replaced_by: requirement--soc2-tsc-2017-a1.3
+    since: "0.5.0"
+  - id: requirement--soc2-tsc-2017-c1-1
+    replaced_by: requirement--soc2-tsc-2017-c1.1
+    since: "0.5.0"
+  - id: requirement--soc2-tsc-2017-c1-2
+    replaced_by: requirement--soc2-tsc-2017-c1.2
+    since: "0.5.0"
+  - id: requirement--soc2-tsc-2017-cc1-1
+    replaced_by: requirement--soc2-tsc-2017-cc1.1
+    since: "0.5.0"
+  - id: requirement--soc2-tsc-2017-cc1-2
+    replaced_by: requirement--soc2-tsc-2017-cc1.2
+    since: "0.5.0"
+  - id: requirement--soc2-tsc-2017-cc1-3
+    replaced_by: requirement--soc2-tsc-2017-cc1.3
+    since: "0.5.0"
+  - id: requirement--soc2-tsc-2017-cc1-4
+    replaced_by: requirement--soc2-tsc-2017-cc1.4
+    since: "0.5.0"
+  - id: requirement--soc2-tsc-2017-cc1-5
+    replaced_by: requirement--soc2-tsc-2017-cc1.5
+    since: "0.5.0"
+  - id: requirement--soc2-tsc-2017-cc2-1
+    replaced_by: requirement--soc2-tsc-2017-cc2.1
+    since: "0.5.0"
+  - id: requirement--soc2-tsc-2017-cc2-2
+    replaced_by: requirement--soc2-tsc-2017-cc2.2
+    since: "0.5.0"
+  - id: requirement--soc2-tsc-2017-cc2-3
+    replaced_by: requirement--soc2-tsc-2017-cc2.3
+    since: "0.5.0"
+  - id: requirement--soc2-tsc-2017-cc3-1
+    replaced_by: requirement--soc2-tsc-2017-cc3.1
+    since: "0.5.0"
+  - id: requirement--soc2-tsc-2017-cc3-2
+    replaced_by: requirement--soc2-tsc-2017-cc3.2
+    since: "0.5.0"
+  - id: requirement--soc2-tsc-2017-cc3-3
+    replaced_by: requirement--soc2-tsc-2017-cc3.3
+    since: "0.5.0"
+  - id: requirement--soc2-tsc-2017-cc3-4
+    replaced_by: requirement--soc2-tsc-2017-cc3.4
+    since: "0.5.0"
+  - id: requirement--soc2-tsc-2017-cc4-1
+    replaced_by: requirement--soc2-tsc-2017-cc4.1
+    since: "0.5.0"
+  - id: requirement--soc2-tsc-2017-cc4-2
+    replaced_by: requirement--soc2-tsc-2017-cc4.2
+    since: "0.5.0"
+  - id: requirement--soc2-tsc-2017-cc5-1
+    replaced_by: requirement--soc2-tsc-2017-cc5.1
+    since: "0.5.0"
+  - id: requirement--soc2-tsc-2017-cc5-2
+    replaced_by: requirement--soc2-tsc-2017-cc5.2
+    since: "0.5.0"
+  - id: requirement--soc2-tsc-2017-cc5-3
+    replaced_by: requirement--soc2-tsc-2017-cc5.3
+    since: "0.5.0"
+  - id: requirement--soc2-tsc-2017-cc6-1
+    replaced_by: requirement--soc2-tsc-2017-cc6.1
+    since: "0.5.0"
+  - id: requirement--soc2-tsc-2017-cc6-2
+    replaced_by: requirement--soc2-tsc-2017-cc6.2
+    since: "0.5.0"
+  - id: requirement--soc2-tsc-2017-cc6-3
+    replaced_by: requirement--soc2-tsc-2017-cc6.3
+    since: "0.5.0"
+  - id: requirement--soc2-tsc-2017-cc6-4
+    replaced_by: requirement--soc2-tsc-2017-cc6.4
+    since: "0.5.0"
+  - id: requirement--soc2-tsc-2017-cc6-5
+    replaced_by: requirement--soc2-tsc-2017-cc6.5
+    since: "0.5.0"
+  - id: requirement--soc2-tsc-2017-cc6-6
+    replaced_by: requirement--soc2-tsc-2017-cc6.6
+    since: "0.5.0"
+  - id: requirement--soc2-tsc-2017-cc6-7
+    replaced_by: requirement--soc2-tsc-2017-cc6.7
+    since: "0.5.0"
+  - id: requirement--soc2-tsc-2017-cc6-8
+    replaced_by: requirement--soc2-tsc-2017-cc6.8
+    since: "0.5.0"
+  - id: requirement--soc2-tsc-2017-cc7-1
+    replaced_by: requirement--soc2-tsc-2017-cc7.1
+    since: "0.5.0"
+  - id: requirement--soc2-tsc-2017-cc7-2
+    replaced_by: requirement--soc2-tsc-2017-cc7.2
+    since: "0.5.0"
+  - id: requirement--soc2-tsc-2017-cc7-3
+    replaced_by: requirement--soc2-tsc-2017-cc7.3
+    since: "0.5.0"
+  - id: requirement--soc2-tsc-2017-cc7-4
+    replaced_by: requirement--soc2-tsc-2017-cc7.4
+    since: "0.5.0"
+  - id: requirement--soc2-tsc-2017-cc7-5
+    replaced_by: requirement--soc2-tsc-2017-cc7.5
+    since: "0.5.0"
+  - id: requirement--soc2-tsc-2017-cc8-1
+    replaced_by: requirement--soc2-tsc-2017-cc8.1
+    since: "0.5.0"
+  - id: requirement--soc2-tsc-2017-cc9-1
+    replaced_by: requirement--soc2-tsc-2017-cc9.1
+    since: "0.5.0"
+  - id: requirement--soc2-tsc-2017-cc9-2
+    replaced_by: requirement--soc2-tsc-2017-cc9.2
+    since: "0.5.0"
+  - id: requirement--soc2-tsc-2017-p1-1
+    replaced_by: requirement--soc2-tsc-2017-p1.1
+    since: "0.5.0"
+  - id: requirement--soc2-tsc-2017-p2-1
+    replaced_by: requirement--soc2-tsc-2017-p2.1
+    since: "0.5.0"
+  - id: requirement--soc2-tsc-2017-p3-1
+    replaced_by: requirement--soc2-tsc-2017-p3.1
+    since: "0.5.0"
+  - id: requirement--soc2-tsc-2017-p3-2
+    replaced_by: requirement--soc2-tsc-2017-p3.2
+    since: "0.5.0"
+  - id: requirement--soc2-tsc-2017-p4-1
+    replaced_by: requirement--soc2-tsc-2017-p4.1
+    since: "0.5.0"
+  - id: requirement--soc2-tsc-2017-p4-2
+    replaced_by: requirement--soc2-tsc-2017-p4.2
+    since: "0.5.0"
+  - id: requirement--soc2-tsc-2017-p4-3
+    replaced_by: requirement--soc2-tsc-2017-p4.3
+    since: "0.5.0"
+  - id: requirement--soc2-tsc-2017-p5-1
+    replaced_by: requirement--soc2-tsc-2017-p5.1
+    since: "0.5.0"
+  - id: requirement--soc2-tsc-2017-p5-2
+    replaced_by: requirement--soc2-tsc-2017-p5.2
+    since: "0.5.0"
+  - id: requirement--soc2-tsc-2017-p6-1
+    replaced_by: requirement--soc2-tsc-2017-p6.1
+    since: "0.5.0"
+  - id: requirement--soc2-tsc-2017-p6-2
+    replaced_by: requirement--soc2-tsc-2017-p6.2
+    since: "0.5.0"
+  - id: requirement--soc2-tsc-2017-p6-3
+    replaced_by: requirement--soc2-tsc-2017-p6.3
+    since: "0.5.0"
+  - id: requirement--soc2-tsc-2017-p6-4
+    replaced_by: requirement--soc2-tsc-2017-p6.4
+    since: "0.5.0"
+  - id: requirement--soc2-tsc-2017-p6-5
+    replaced_by: requirement--soc2-tsc-2017-p6.5
+    since: "0.5.0"
+  - id: requirement--soc2-tsc-2017-p6-6
+    replaced_by: requirement--soc2-tsc-2017-p6.6
+    since: "0.5.0"
+  - id: requirement--soc2-tsc-2017-p6-7
+    replaced_by: requirement--soc2-tsc-2017-p6.7
+    since: "0.5.0"
+  - id: requirement--soc2-tsc-2017-p7-1
+    replaced_by: requirement--soc2-tsc-2017-p7.1
+    since: "0.5.0"
+  - id: requirement--soc2-tsc-2017-p8-1
+    replaced_by: requirement--soc2-tsc-2017-p8.1
+    since: "0.5.0"
+  - id: requirement--soc2-tsc-2017-pi1-1
+    replaced_by: requirement--soc2-tsc-2017-pi1.1
+    since: "0.5.0"
+  - id: requirement--soc2-tsc-2017-pi1-2
+    replaced_by: requirement--soc2-tsc-2017-pi1.2
+    since: "0.5.0"
+  - id: requirement--soc2-tsc-2017-pi1-3
+    replaced_by: requirement--soc2-tsc-2017-pi1.3
+    since: "0.5.0"
+  - id: requirement--soc2-tsc-2017-pi1-4
+    replaced_by: requirement--soc2-tsc-2017-pi1.4
+    since: "0.5.0"
+  - id: requirement--soc2-tsc-2017-pi1-5
+    replaced_by: requirement--soc2-tsc-2017-pi1.5
+    since: "0.5.0"
+  - id: test--ogrl-au-01-audit-logging
+    replaced_by: test--ogrl-lm-01-audit-logging
+    since: "0.3.0"
+  - id: test--ogrl-au-02-security-monitoring
+    replaced_by: test--ogrl-lm-02-security-monitoring
+    since: "0.3.0"
+  - id: test--ogrl-ia-01-mfa-enforcement
+    replaced_by: test--ogrl-ac-05-mfa-enforcement
+    since: "0.3.0"
+  - id: test--ogrl-ia-02-secret-hygiene
+    replaced_by: test--ogrl-ac-06-secret-hygiene
+    since: "0.3.0"
+  - id: test--ogrl-ra-01-vuln-scanning
+    replaced_by: test--ogrl-vm-01-vuln-scanning
+    since: "0.3.0"
+  - id: test--ogrl-sc-01-encryption
+    replaced_by: test--ogrl-cr-01-encryption
+    since: "0.3.0"
 version: "0.5.2"
