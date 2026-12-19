@@ -1,13 +1,15 @@
 {
   "$schema": "https://raw.githubusercontent.com/googleapis/release-please/main/schemas/config.json",
+  "last-release-sha": "976dd5e5e54bb346ea233fa682ff1564799ee9a3",
   "packages": {
     ".": {
       "release-type": "node",
       "package-name": "ogrl-library",
-      "tag-prefix": "library-v",
       "changelog-path": "CHANGELOG.md",
-      "include-component-in-tag": false,
-      "include-v-in-tag": false
+      "include-component-in-tag": true,
+      "include-v-in-tag": true,
+      "component": "library",
+      "tag-separator": "-"
     }
   }
 }
