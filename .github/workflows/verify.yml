@@ -26,6 +26,12 @@ jobs:
           chmod +x "$HOME/.local/bin/ogrl"
           echo "$HOME/.local/bin" >> "$GITHUB_PATH"
           rm -f "${archive}" "${archive}.sha256"
+      - name: library/bundle.yaml version matches package.json
+        run: |
+          PKG_VERSION="$(python3 -c "import json; print(json.load(open('package.json'))['version'])")"
+          BUNDLE_VERSION="$(sed -nE 's/^version: "(.*)"$/\1/p' library/bundle.yaml)"
+          echo "package.json: ${PKG_VERSION}  library/bundle.yaml: ${BUNDLE_VERSION}"
+          test "$PKG_VERSION" = "$BUNDLE_VERSION"
       - name: Print ogrl version
         run: ogrl --version
       - name: Lint library (YAML 1.2 + RFC 0001 §7.20)

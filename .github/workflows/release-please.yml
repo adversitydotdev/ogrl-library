@@ -23,6 +23,24 @@ jobs:
           config-file: release-please-config.json
           manifest-file: .release-please-manifest.json
 
+      # `ogrl fmt` strips comments, so release-please's x-release-please-version
+      # markers cannot live in library/bundle.yaml. Sync it on the release PR instead.
+      - uses: actions/checkout@v4
+        if: ${{ steps.release.outputs.pr }}
+        with:
+          ref: ${{ fromJSON(steps.release.outputs.pr).headBranchName }}
+          token: ${{ secrets.RELEASE_PLEASE_TOKEN }}
+      - name: Sync library/bundle.yaml version on the release PR
+        if: ${{ steps.release.outputs.pr }}
+        run: |
+          VERSION="$(python3 -c "import json; print(json.load(open('package.json'))['version'])")"
+          sed -i -E "s/^version: \".*\"$/version: \"${VERSION}\"/" library/bundle.yaml
+          if git diff --quiet; then exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -am "chore: sync library/bundle.yaml version to ${VERSION}"
+          git push
+
   publish:
     name: Deploy after release
     needs: release-please

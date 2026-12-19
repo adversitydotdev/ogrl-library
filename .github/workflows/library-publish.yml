@@ -31,6 +31,12 @@ jobs:
           echo "Tag: library-v${TAG_VERSION}"
           echo "package.json: ${PKG_VERSION}"
           test "$TAG_VERSION" = "$PKG_VERSION"
+      - name: library/bundle.yaml version matches package.json
+        run: |
+          PKG_VERSION="$(python3 -c "import json; print(json.load(open('package.json'))['version'])")"
+          BUNDLE_VERSION="$(sed -nE 's/^version: "(.*)"$/\1/p' library/bundle.yaml)"
+          echo "package.json: ${PKG_VERSION}  library/bundle.yaml: ${BUNDLE_VERSION}"
+          test "$PKG_VERSION" = "$BUNDLE_VERSION"
       - uses: actions/setup-node@v4
         with:
           node-version: "22"
