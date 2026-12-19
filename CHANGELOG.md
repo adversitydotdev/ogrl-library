@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.5.1](https://github.com/adversitydotdev/ogrl-library/compare/0.5.0...0.5.1) (2026-12-19)
+
+
+### Bug Fixes
+
+* **ci:** invoke deploy via pnpm run deploy in library-publish ([#15](https://github.com/adversitydotdev/ogrl-library/issues/15)) ([01860e9](https://github.com/adversitydotdev/ogrl-library/commit/01860e9ef4feeac3e77e41f87e945468d5a6e0bb))
+
 ## [0.5.0](https://github.com/adversitydotdev/ogrl-library/compare/0.4.1...0.5.0) (2026-12-14)
 
 
