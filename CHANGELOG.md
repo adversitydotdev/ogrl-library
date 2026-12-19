@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.5.2](https://github.com/adversitydotdev/ogrl-library/compare/library-v0.5.1...library-v0.5.2) (2026-12-19)
+
+
+### Bug Fixes
+
+* **release:** tag library-v{version} and keep bundle.yaml version in sync ([#17](https://github.com/adversitydotdev/ogrl-library/issues/17)) ([81bedc8](https://github.com/adversitydotdev/ogrl-library/commit/81bedc8aee6d97300bb29e4a87fa6496f17d1db2))
+
 ## [0.5.1](https://github.com/adversitydotdev/ogrl-library/compare/0.5.0...0.5.1) (2026-12-19)
 
 
