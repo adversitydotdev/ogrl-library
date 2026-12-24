@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.6.0](https://github.com/adversitydotdev/ogrl-library/compare/library-v0.5.2...library-v0.6.0) (2026-12-24)
+
+
+### Features
+
+* record renamed IDs in the manifest (replacements) ([#20](https://github.com/adversitydotdev/ogrl-library/issues/20)) ([cd81c75](https://github.com/adversitydotdev/ogrl-library/commit/cd81c753587b743929b4342e91a733ebd08e3375))
+
 ## [0.5.2](https://github.com/adversitydotdev/ogrl-library/compare/library-v0.5.1...library-v0.5.2) (2026-12-19)
 
 
