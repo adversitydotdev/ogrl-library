@@ -7,7 +7,7 @@
 
 * record renamed IDs in the manifest (replacements) ([#20](https://github.com/adversitydotdev/ogrl-library/issues/20)) ([cd81c75](https://github.com/adversitydotdev/ogrl-library/commit/cd81c753587b743929b4342e91a733ebd08e3375))
 
-## [0.5.2](https://github.com/adversitydotdev/ogrl-library/compare/library-v0.5.1...library-v0.5.2) (2026-12-19)
+## [0.5.2](https://github.com/adversitydotdev/ogrl-library/compare/0.5.1...library-v0.5.2) (2026-12-19)
 
 
 ### Bug Fixes
@@ -21,7 +21,7 @@
 
 * **ci:** invoke deploy via pnpm run deploy in library-publish ([#15](https://github.com/adversitydotdev/ogrl-library/issues/15)) ([01860e9](https://github.com/adversitydotdev/ogrl-library/commit/01860e9ef4feeac3e77e41f87e945468d5a6e0bb))
 
-## [0.5.0](https://github.com/adversitydotdev/ogrl-library/compare/0.4.1...0.5.0) (2026-12-14)
+## [0.5.0](https://github.com/adversitydotdev/ogrl-library/compare/library-v0.4.1...0.5.0) (2026-12-14)
 
 
 ### Features
