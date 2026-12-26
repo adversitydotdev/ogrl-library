@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.6.1](https://github.com/adversitydotdev/ogrl-library/compare/library-v0.6.0...library-v0.6.1) (2026-12-25)
+
+
+### Bug Fixes
+
+* changelog compare tags and bump ogrl-rs CI pin to v0.4.8 ([#22](https://github.com/adversitydotdev/ogrl-library/issues/22)) ([e51cbfd](https://github.com/adversitydotdev/ogrl-library/commit/e51cbfd55f017b75b5e550c73b9e4721beed0be0))
+
 ## [0.6.0](https://github.com/adversitydotdev/ogrl-library/compare/library-v0.5.2...library-v0.6.0) (2026-12-24)
 
 
